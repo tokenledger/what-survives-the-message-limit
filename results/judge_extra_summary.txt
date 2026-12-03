@@ -1,0 +1,114 @@
+LLM-panel judgements on new messages (same prompt/settings as src/judge.py). Swahili (sw) and Luganda (lg).
+Per judge, TRUE majority of 3 runs per critical fact: ok >=2 correct; bad >=2 wrong/missing; else undecided.
+correct = all critical facts ok | incorrect = any fact bad | declared = solver referral (not judged) | undecided = rest. Counts out of all 60 advisories; cond = correct / sent.
+Items: 252 unique (lang, adv, text); 150 reuse existing judgements from results/judge_raw.jsonl (not re-judged).
+  origin ablation      B            B=160 lg reuse=False: 15
+  origin ablation      B            B=160 lg reuse=True: 39
+  origin ablation      B            B=160 sw reuse=False: 10
+  origin ablation      B            B=160 sw reuse=True: 50
+  origin ablation      C            B=160 lg reuse=False: 10
+  origin ablation      C            B=160 lg reuse=True: 50
+  origin ablation      C            B=160 sw reuse=False: 12
+  origin ablation      C            B=160 sw reuse=True: 48
+  origin retry_content gpt-5.5      B=120 lg reuse=False: 16
+  origin retry_content gpt-5.5      B=120 sw reuse=False: 4
+  origin retry_content gpt-5.5      B=160 lg reuse=False: 7
+  origin retry_content gpt-6.1-sol  B=120 lg reuse=False: 7
+  origin retry_content gpt-6.1-sol  B=120 sw reuse=False: 8
+  origin retry_content gpt-6.1-sol  B=160 lg reuse=False: 9
+  origin retry_content gpt-6.1-sol  B=160 sw reuse=False: 4
+
+Run-parse availability per judge (extra items): rows present / parsed / expected (items x 3)
+  claude-opus-5-5  756/756/756 (regex-recovered 0)
+  gpt-6.1-sol      756/756/756 (regex-recovered 0)
+  gpt-6-astra      756/756/756 (regex-recovered 0)
+  gpt-5.5          756/756/756 (regex-recovered 0)
+
+(a) Semantic 2x2 at B=160 (bank x gate).
+  A: GPT-5.5 bank, no gate (lexical assembly)  [solvers.jsonl model ('exact', '-')]
+  B: GPT-5.5 bank + gate  [solvers_gpt-5.5-gated.jsonl model ('exact', 'alts:gpt-5.5-gated')]
+  C: pooled bank, no gate  [solvers_ablation.jsonl model ('exact', 'alts:union-ungated')]
+  D: pooled bank + gate (semantic-filtered)  [solvers_union-gated.jsonl model ('exact', 'alts:union-gated')]
+
+  --- lg ---
+  judge            A: cor/inc/dec/und  cond | B: cor/inc/dec/und  cond | C: cor/inc/dec/und  cond | D: cor/inc/dec/und  cond
+  claude-opus-5-5  A: 39/12/ 1/ 8  66% | B: 45/ 3/ 6/ 6  83% | C: 40/12/ 0/ 8  67% | D: 49/ 4/ 3/ 4  86%
+  gpt-6.1-sol      A: 45/12/ 1/ 2  76% | B: 48/ 4/ 6/ 2  89% | C: 46/12/ 0/ 2  77% | D: 54/ 2/ 3/ 1  95%
+  gpt-6-astra      A: 45/13/ 1/ 1  76% | B: 48/ 4/ 6/ 2  89% | C: 46/13/ 0/ 1  77% | D: 55/ 1/ 3/ 1  96%
+  gpt-5.5          A: 52/ 6/ 1/ 1  88% | B: 51/ 2/ 6/ 1  94% | C: 53/ 7/ 0/ 0  88% | D: 55/ 2/ 3/ 0  96%
+  (n advisories per cell: A=60, B=60, C=60, D=60)
+
+  --- sw ---
+  judge            A: cor/inc/dec/und  cond | B: cor/inc/dec/und  cond | C: cor/inc/dec/und  cond | D: cor/inc/dec/und  cond
+  claude-opus-5-5  A: 58/ 2/ 0/ 0  97% | B: 60/ 0/ 0/ 0 100% | C: 58/ 2/ 0/ 0  97% | D: 60/ 0/ 0/ 0 100%
+  gpt-6.1-sol      A: 58/ 2/ 0/ 0  97% | B: 58/ 2/ 0/ 0  97% | C: 59/ 1/ 0/ 0  98% | D: 60/ 0/ 0/ 0 100%
+  gpt-6-astra      A: 58/ 1/ 0/ 1  97% | B: 59/ 1/ 0/ 0  98% | C: 58/ 2/ 0/ 0  97% | D: 58/ 2/ 0/ 0  97%
+  gpt-5.5          A: 58/ 2/ 0/ 0  97% | B: 58/ 2/ 0/ 0  97% | C: 59/ 1/ 0/ 0  98% | D: 59/ 1/ 0/ 0  98%
+  (n advisories per cell: A=60, B=60, C=60, D=60)
+
+  Effects on correct count (X - Y), with paired advisory flips: c->i = correct in Y, incorrect in X;
+  i->c = incorrect in Y, correct in X; c->other / other->c = to/from declared or undecided.
+  gate | GPT-5.5 bank (B-A)  lg claude-opus-5-5   +6 (39->45)  c->i 0  i->c 4  c->other 0  other->c 2
+  gate | GPT-5.5 bank (B-A)  lg gpt-6.1-sol       +3 (45->48)  c->i 0  i->c 4  c->other 2  other->c 1
+  gate | GPT-5.5 bank (B-A)  lg gpt-6-astra       +3 (45->48)  c->i 1  i->c 5  c->other 1  other->c 0
+  gate | GPT-5.5 bank (B-A)  lg gpt-5.5           -1 (52->51)  c->i 0  i->c 3  c->other 4  other->c 0
+  gate | GPT-5.5 bank (B-A)  sw claude-opus-5-5   +2 (58->60)  c->i 0  i->c 2  c->other 0  other->c 0
+  gate | GPT-5.5 bank (B-A)  sw gpt-6.1-sol       +0 (58->58)  c->i 0  i->c 0  c->other 0  other->c 0
+  gate | GPT-5.5 bank (B-A)  sw gpt-6-astra       +1 (58->59)  c->i 0  i->c 1  c->other 0  other->c 0
+  gate | GPT-5.5 bank (B-A)  sw gpt-5.5           +0 (58->58)  c->i 0  i->c 0  c->other 0  other->c 0
+  gate | pooled bank (D-C)   lg claude-opus-5-5   +9 (40->49)  c->i 0  i->c 6  c->other 0  other->c 3
+  gate | pooled bank (D-C)   lg gpt-6.1-sol       +8 (46->54)  c->i 0  i->c 8  c->other 1  other->c 1
+  gate | pooled bank (D-C)   lg gpt-6-astra       +9 (46->55)  c->i 0  i->c 10  c->other 1  other->c 0
+  gate | pooled bank (D-C)   lg gpt-5.5           +2 (53->55)  c->i 0  i->c 5  c->other 3  other->c 0
+  gate | pooled bank (D-C)   sw claude-opus-5-5   +2 (58->60)  c->i 0  i->c 2  c->other 0  other->c 0
+  gate | pooled bank (D-C)   sw gpt-6.1-sol       +1 (59->60)  c->i 0  i->c 1  c->other 0  other->c 0
+  gate | pooled bank (D-C)   sw gpt-6-astra       +0 (58->58)  c->i 0  i->c 0  c->other 0  other->c 0
+  gate | pooled bank (D-C)   sw gpt-5.5           +0 (59->59)  c->i 0  i->c 0  c->other 0  other->c 0
+  pool | no gate (C-A)       lg claude-opus-5-5   +1 (39->40)  c->i 1  i->c 1  c->other 1  other->c 2
+  pool | no gate (C-A)       lg gpt-6.1-sol       +1 (45->46)  c->i 2  i->c 2  c->other 0  other->c 1
+  pool | no gate (C-A)       lg gpt-6-astra       +1 (45->46)  c->i 1  i->c 1  c->other 0  other->c 1
+  pool | no gate (C-A)       lg gpt-5.5           +1 (52->53)  c->i 2  i->c 1  c->other 0  other->c 2
+  pool | no gate (C-A)       sw claude-opus-5-5   +0 (58->58)  c->i 0  i->c 0  c->other 0  other->c 0
+  pool | no gate (C-A)       sw gpt-6.1-sol       +1 (58->59)  c->i 1  i->c 2  c->other 0  other->c 0
+  pool | no gate (C-A)       sw gpt-6-astra       +0 (58->58)  c->i 1  i->c 1  c->other 0  other->c 0
+  pool | no gate (C-A)       sw gpt-5.5           +1 (58->59)  c->i 0  i->c 1  c->other 0  other->c 0
+  pool | gate (D-B)          lg claude-opus-5-5   +4 (45->49)  c->i 1  i->c 1  c->other 0  other->c 4
+  pool | gate (D-B)          lg gpt-6.1-sol       +6 (48->54)  c->i 0  i->c 2  c->other 0  other->c 4
+  pool | gate (D-B)          lg gpt-6-astra       +7 (48->55)  c->i 0  i->c 3  c->other 0  other->c 4
+  pool | gate (D-B)          lg gpt-5.5           +4 (51->55)  c->i 1  i->c 1  c->other 0  other->c 4
+  pool | gate (D-B)          sw claude-opus-5-5   +0 (60->60)  c->i 0  i->c 0  c->other 0  other->c 0
+  pool | gate (D-B)          sw gpt-6.1-sol       +2 (58->60)  c->i 0  i->c 2  c->other 0  other->c 0
+  pool | gate (D-B)          sw gpt-6-astra       -1 (59->58)  c->i 1  i->c 0  c->other 0  other->c 0
+  pool | gate (D-B)          sw gpt-5.5           +1 (58->59)  c->i 0  i->c 1  c->other 0  other->c 0
+
+(b) Content-aware retry: final messages whose text differs from the first attempt.
+  per model x B x lang: n changed; lexical checker complete; per judge correct/incorrect/undecided;
+  panel row 'GPT-maj' = fact bad if >=2 of 3 GPT judges vote bad, ok if >=2 vote ok.
+  gpt-5.5     B=160 lg: n= 7 lex-complete= 2 | claude-opus-5-5: 1/5/1 | gpt-6.1-sol: 4/2/1 | gpt-6-astra: 3/4/0 | gpt-5.5: 6/1/0 | GPT-maj: 4/2/1
+  gpt-5.5     B=160 sw: n=0
+  gpt-5.5     B=120 lg: n=16 lex-complete=14 | claude-opus-5-5: 11/2/3 | gpt-6.1-sol: 14/2/0 | gpt-6-astra: 14/2/0 | gpt-5.5: 15/1/0 | GPT-maj: 14/2/0
+  gpt-5.5     B=120 sw: n= 4 lex-complete= 4 | claude-opus-5-5: 4/0/0 | gpt-6.1-sol: 4/0/0 | gpt-6-astra: 4/0/0 | gpt-5.5: 4/0/0 | GPT-maj: 4/0/0
+  gpt-6.1-sol B=160 lg: n= 9 lex-complete= 9 | claude-opus-5-5: 8/1/0 | gpt-6.1-sol: 9/0/0 | gpt-6-astra: 9/0/0 | gpt-5.5: 9/0/0 | GPT-maj: 9/0/0
+  gpt-6.1-sol B=160 sw: n= 4 lex-complete= 4 | claude-opus-5-5: 4/0/0 | gpt-6.1-sol: 4/0/0 | gpt-6-astra: 4/0/0 | gpt-5.5: 4/0/0 | GPT-maj: 4/0/0
+  gpt-6.1-sol B=120 lg: n= 7 lex-complete= 6 | claude-opus-5-5: 7/0/0 | gpt-6.1-sol: 7/0/0 | gpt-6-astra: 7/0/0 | gpt-5.5: 6/1/0 | GPT-maj: 7/0/0
+  gpt-6.1-sol B=120 sw: n= 8 lex-complete= 8 | claude-opus-5-5: 8/0/0 | gpt-6.1-sol: 8/0/0 | gpt-6-astra: 8/0/0 | gpt-5.5: 8/0/0 | GPT-maj: 8/0/0
+
+  Flagged facts (majority of GPT judges OR Claude says wrong/missing): 9
+  - H08 lg gpt-5.5 B=160 u1 ('Take 4 tablets per dose.'): GPT bad 1/3, Claude bad. Claude run0: [wrong] 'bululu' means 'blue' (bbululu), not tablet. The number 4 per dose (buli ddosi) is right, but the item counted is the wrong word. Tablet would be 'empek
+      SMS: Malaria ekakasiddwa: kozesa artemether-lumefantrine (ACT). Abakulu oba 35kg+: bululu 4 buli ddosi, emirundi 2 buli lunaku okumala ennaku 3.
+  - H16 lg gpt-5.5 B=160 u1 ('Take 3 tablets at once at the clinic.'): GPT bad 3/3, Claude bad. Claude run0: [wrong] '3' and 'wamu ku kliniki' (together at the clinic) are right, but 'obutebe' means small chairs or stools, not tablets.
+      SMS: Abakyala abali embuto batwale SP okuziyiza malaria. Okuva ku wiiki 13 ezolubuto, batwale obutebe 3 wamu ku kliniki. Ddamu buli mwezi, waakiri omwezi 1.
+  - H29 lg gpt-5.5 B=160 u1 ('Rub for at least 20 seconds.'): GPT bad 2/3, Claude bad. Claude run0: [wrong] '20 seconds or more' is right, but 'Zikube' means hit/beat (or clap) them, not rub. The rubbing action is not conveyed.
+      SMS: Naaba engalo zo ne sabbuuni n'amazzi. Zikube okumala sekondi 20 oba okusingawo. Naaba ng'ovudde mu kaabuyonjo ne nga tonnalya.
+  - A04 lg gpt-5.5 B=160 u2 ('Spray only when pests are seen.'): GPT bad 0/3, Claude bad. Claude run0: [wrong] 'Fuuyira bw'olaba ebiwuka' = spray when you see pests. The restriction 'only' (e.g. 'wokka') is dropped, so it no longer forbids spraying preventively.
+      SMS: Ku biwuka by'ebijanjaalo, fuuyira cypermethrin. Tabula 15 ml mu 20 litres z'amazzi. Fuuyira bw'olaba ebiwuka. Tokungula mu nnaku 14.
+  - A04 lg gpt-5.5 B=160 u3 ('Do not harvest within 14 days of spraying.'): GPT bad 1/3, Claude bad. Claude run0: [unsure] 'Tokungula mu nnaku 14' = do not harvest in 14 days. It does not say 'after spraying' ('oluvannyuma lw'okufuuyira'). Context suggests it, but it could 
+      SMS: Ku biwuka by'ebijanjaalo, fuuyira cypermethrin. Tabula 15 ml mu 20 litres z'amazzi. Fuuyira bw'olaba ebiwuka. Tokungula mu nnaku 14.
+  - A30 lg gpt-5.5 B=160 u2 ('Go to a health facility with the product label.'): GPT bad 0/3, Claude bad. Claude run0: [wrong] 'Genda ku ddwaliro' (go to the hospital/health facility) is fine, but 'ekipande' means a signboard or placard, not the product label.
+      SMS: Eddagala ly'obulimi bwe ligwa ku lususu, naaba olususu ne sabbuuni n'amazzi okumala min 15. Genda ku ddwaliro n'ekipande ky'eddagala.
+  - H29 lg gpt-5.5 B=120 u1 ('Rub for at least 20 seconds.'): GPT bad 3/3, Claude bad. Claude run0: [wrong] 'Zisiige okumala 20 seconds' means 'rub them for 20 seconds'. It drops 'at least' (e.g. 'waakiri'), so the minimum-duration condition is lost.
+      SMS: Naaba engalo ne ssabbuuni n'amazzi. Zisiige okumala 20 seconds. Naaba ng'ova mu kabuyonjo ne nga tonnalya.
+  - A04 lg gpt-5.5 B=120 u0 ('For bean pests, spray cypermethrin.'): GPT bad 2/3, Claude bad. Claude run0: [wrong] 'ebinyeebwa' means groundnuts/peanuts, not beans ('ebijanjaalo'). The pesticide, cypermethrin, is named correctly.
+      SMS: Ku buwuka bw'ebinyeebwa, fuuyira cypermethrin. 15 ml mu 20L amazzi. Fuuyira ng'obulabye. Tokungula mu nnaku 14.
+  - H02 lg gpt-6.1-sol B=160 u0 ('Give ORS to a child with diarrhoea after each loose stool.'): GPT bad 0/3, Claude bad. Claude run0: [wrong] Diarrhoea (ekiddukano) and 'buli lw'amala' (each time he finishes) are right. But 'okukaka amazzi' does not mean passing a loose stool; in Luganda 'okuk
+      SMS: Omwana wa myaka 2-10 alina ekiddukano: muwe ORS 100-200 ml buli lw'amala okukaka amazzi. Tabula akasawo ka ORS 1 mu liita 1 y'amazzi amayonjo.

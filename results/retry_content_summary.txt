@@ -1,0 +1,120 @@
+Content-aware checker+retry vs. existing baselines (deterministic lexical checker).
+comp = complete_delivered (checked complete, right language); silent = fits & !complete_full & !fallback;
+wrong = wrong-language rate; calls = mean LLM calls. n/a = not run in existing results.
+CAVEAT: content-retry feedback uses the same lexical checker that scores outputs; it is optimised
+against the evaluation metric and its semantic correctness (esp. Luganda word choice) is unmeasured.
+
+=== gpt-5.5  B=160 ===
+lang method           n   fits   comp  silent  wrong  calls
+en   prompt          60  96.7%  98.3%    1.7%   0.0%   1.00
+en   retry           60 100.0%  98.3%    1.7%   0.0%   1.03
+en   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.05
+en   exact           60 100.0% 100.0%    0.0%   0.0%   0.00
+en   hybrid          60 100.0% 100.0%    0.0%   0.0%   1.00
+sw   prompt          60 100.0% 100.0%    0.0%   0.0%   1.00
+sw   retry           60 100.0% 100.0%    0.0%   0.0%   1.00
+sw   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.00
+sw   exact           60 100.0% 100.0%    0.0%   0.0%   0.00
+sw   hybrid          60 100.0% 100.0%    0.0%   0.0%   1.00
+lg   prompt          60 100.0%  88.3%   11.7%   0.0%   1.00
+lg   retry           60 100.0%  88.3%   11.7%   0.0%   1.00
+lg   retry_content   60 100.0%  91.7%    8.3%   0.0%   1.28
+lg   exact           60 100.0%  98.3%    0.0%   0.0%   0.00
+lg   hybrid          60 100.0% 100.0%    0.0%   0.0%   1.00
+all  prompt         180  98.9%  95.6%    4.4%   0.0%   1.00
+all  retry          180 100.0%  95.6%    4.4%   0.0%   1.01
+all  retry_content  180 100.0%  97.2%    2.8%   0.0%   1.11
+all  exact          180 100.0%  99.4%    0.0%   0.0%   0.00
+all  hybrid         180 100.0% 100.0%    0.0%   0.0%   1.00
+  content retry transitions (first attempt = prompt output):
+  en   first-attempt failing 3/60 (5.0%); rescued to fit+checked-complete 3/3 (100.0% of failing; 5.0% of all); still failing after 3 retries 0/60 (0.0%)
+  sw   first-attempt failing 0/60 (0.0%); rescued to fit+checked-complete 0/0 (0.0% of failing; 0.0% of all); still failing after 3 retries 0/60 (0.0%)
+  lg   first-attempt failing 7/60 (11.7%); rescued to fit+checked-complete 2/7 (28.6% of failing; 3.3% of all); still failing after 3 retries 5/60 (8.3%)
+  all  first-attempt failing 10/180 (5.6%); rescued to fit+checked-complete 5/10 (50.0% of failing; 2.8% of all); still failing after 3 retries 5/180 (2.8%)
+
+=== gpt-5.5  B=120 ===
+lang method           n   fits   comp  silent  wrong  calls
+en   prompt          60  93.3%  98.3%    1.7%   0.0%   1.00
+en   retry            n/a
+en   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.12
+en   exact           60 100.0%  73.3%    0.0%   0.0%   0.00
+en   hybrid          60 100.0%  93.3%    0.0%   0.0%   1.00
+sw   prompt          60  96.7%  96.7%    3.3%   0.0%   1.00
+sw   retry            n/a
+sw   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.07
+sw   exact           60 100.0%  63.3%    0.0%   0.0%   0.00
+sw   hybrid          60 100.0%  98.3%    0.0%   0.0%   1.00
+lg   prompt          60  93.3%  78.3%   20.0%   0.0%   1.00
+lg   retry            n/a
+lg   retry_content   60 100.0%  95.0%    5.0%   1.7%   1.38
+lg   exact           60 100.0%  73.3%    0.0%   0.0%   0.00
+lg   hybrid          60 100.0%  90.0%    0.0%   0.0%   1.00
+all  prompt         180  94.4%  91.1%    8.3%   0.0%   1.00
+all  retry            n/a
+all  retry_content  180 100.0%  98.3%    1.7%   0.6%   1.19
+all  exact          180 100.0%  70.0%    0.0%   0.0%   0.00
+all  hybrid         180 100.0%  93.9%    0.0%   0.0%   1.00
+  content retry transitions (first attempt = prompt output):
+  en   first-attempt failing 5/60 (8.3%); rescued to fit+checked-complete 5/5 (100.0% of failing; 8.3% of all); still failing after 3 retries 0/60 (0.0%)
+  sw   first-attempt failing 4/60 (6.7%); rescued to fit+checked-complete 4/4 (100.0% of failing; 6.7% of all); still failing after 3 retries 0/60 (0.0%)
+  lg   first-attempt failing 16/60 (26.7%); rescued to fit+checked-complete 13/16 (81.2% of failing; 21.7% of all); still failing after 3 retries 3/60 (5.0%)
+  all  first-attempt failing 25/180 (13.9%); rescued to fit+checked-complete 22/25 (88.0% of failing; 12.2% of all); still failing after 3 retries 3/180 (1.7%)
+
+=== gpt-6.1-sol  B=160 ===
+lang method           n   fits   comp  silent  wrong  calls
+en   prompt          60  90.0% 100.0%    0.0%   0.0%   1.00
+en   retry           60 100.0% 100.0%    0.0%   0.0%   1.10
+en   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.10
+en   exact           60 100.0% 100.0%    0.0%   0.0%   0.00
+en   hybrid          60 100.0% 100.0%    0.0%   0.0%   1.00
+sw   prompt          60  93.3% 100.0%    0.0%   0.0%   1.00
+sw   retry           60 100.0% 100.0%    0.0%   0.0%   1.07
+sw   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.08
+sw   exact           60 100.0% 100.0%    0.0%   0.0%   0.00
+sw   hybrid          60 100.0% 100.0%    0.0%   0.0%   1.00
+lg   prompt          60  93.3%  91.7%    8.3%   0.0%   1.00
+lg   retry           60 100.0%  91.7%    8.3%   0.0%   1.07
+lg   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.18
+lg   exact           60 100.0%  98.3%    0.0%   0.0%   0.00
+lg   hybrid          60 100.0% 100.0%    0.0%   0.0%   1.00
+all  prompt         180  92.2%  97.2%    2.8%   0.0%   1.00
+all  retry          180 100.0%  97.2%    2.8%   0.0%   1.08
+all  retry_content  180 100.0% 100.0%    0.0%   0.0%   1.12
+all  exact          180 100.0%  99.4%    0.0%   0.0%   0.00
+all  hybrid         180 100.0% 100.0%    0.0%   0.0%   1.00
+  content retry transitions (first attempt = prompt output):
+  en   first-attempt failing 6/60 (10.0%); rescued to fit+checked-complete 6/6 (100.0% of failing; 10.0% of all); still failing after 3 retries 0/60 (0.0%)
+  sw   first-attempt failing 4/60 (6.7%); rescued to fit+checked-complete 4/4 (100.0% of failing; 6.7% of all); still failing after 3 retries 0/60 (0.0%)
+  lg   first-attempt failing 9/60 (15.0%); rescued to fit+checked-complete 9/9 (100.0% of failing; 15.0% of all); still failing after 3 retries 0/60 (0.0%)
+  all  first-attempt failing 19/180 (10.6%); rescued to fit+checked-complete 19/19 (100.0% of failing; 10.6% of all); still failing after 3 retries 0/180 (0.0%)
+
+=== gpt-6.1-sol  B=120 ===
+lang method           n   fits   comp  silent  wrong  calls
+en   prompt          60  91.7% 100.0%    0.0%   0.0%   1.00
+en   retry            n/a
+en   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.08
+en   exact           60 100.0%  73.3%    0.0%   0.0%   0.00
+en   hybrid          60 100.0%  95.0%    0.0%   0.0%   1.00
+sw   prompt          60  90.0%  96.7%    3.3%   0.0%   1.00
+sw   retry            n/a
+sw   retry_content   60 100.0% 100.0%    0.0%   0.0%   1.15
+sw   exact           60 100.0%  63.3%    0.0%   0.0%   0.00
+sw   hybrid          60 100.0%  93.3%    0.0%   0.0%   1.00
+lg   prompt          60  95.0%  93.3%    6.7%   0.0%   1.00
+lg   retry            n/a
+lg   retry_content   60 100.0%  98.3%    1.7%   0.0%   1.17
+lg   exact           60 100.0%  73.3%    0.0%   0.0%   0.00
+lg   hybrid          60 100.0%  91.7%    0.0%   0.0%   1.00
+all  prompt         180  92.2%  96.7%    3.3%   0.0%   1.00
+all  retry            n/a
+all  retry_content  180 100.0%  99.4%    0.6%   0.0%   1.13
+all  exact          180 100.0%  70.0%    0.0%   0.0%   0.00
+all  hybrid         180 100.0%  93.3%    0.0%   0.0%   1.00
+  content retry transitions (first attempt = prompt output):
+  en   first-attempt failing 5/60 (8.3%); rescued to fit+checked-complete 5/5 (100.0% of failing; 8.3% of all); still failing after 3 retries 0/60 (0.0%)
+  sw   first-attempt failing 8/60 (13.3%); rescued to fit+checked-complete 8/8 (100.0% of failing; 13.3% of all); still failing after 3 retries 0/60 (0.0%)
+  lg   first-attempt failing 7/60 (11.7%); rescued to fit+checked-complete 6/7 (85.7% of failing; 10.0% of all); still failing after 3 retries 1/60 (1.7%)
+  all  first-attempt failing 20/180 (11.1%); rescued to fit+checked-complete 19/20 (95.0% of failing; 10.6% of all); still failing after 3 retries 1/180 (0.6%)
+
+gpt-5.5: 360 jobs, 0 failed, 54 retry calls (tag=retry_content)
+gpt-6.1-sol: 360 jobs, 0 failed, 46 retry calls (tag=retry_content)

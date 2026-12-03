@@ -1,0 +1,17 @@
+Per-judge outcomes per all 60 advisories (B=160), TRUE majority of 3 runs per fact (ok: >=2 correct; bad: >=2 wrong/missing; else undecided).
+correct = all critical facts ok | incorrect = any fact bad | declared = referral sent (not judged) | undecided = sent, no fact bad, some fact without majority. 'cond' = correct / (sent messages with all 3 runs parsed).
+lexical-assembly             claude-opus-5-5  sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 39/60 incorrect 12 declared 1 undecided 8 | cond 39/59=66%
+lexical-assembly             gpt-5.5          sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 52/60 incorrect 6 declared 1 undecided 1 | cond 52/59=88%
+lexical-assembly             gpt-6-astra      sw: correct 58/60 incorrect 1 declared 0 undecided 1 | cond 58/60=97% || lg: correct 45/60 incorrect 13 declared 1 undecided 1 | cond 45/59=76%
+lexical-assembly             gpt-6.1-sol      sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 45/60 incorrect 12 declared 1 undecided 2 | cond 45/59=76%
+lexical-assembly             sunflower-32b    sw: correct 10/60 incorrect 1 declared 0 undecided 49 | cond 10/59=17% || lg: correct 17/60 incorrect 3 declared 1 undecided 39 | cond 17/58=29%
+semantic-filtered-assembly   claude-opus-5-5  sw: correct 60/60 incorrect 0 declared 0 undecided 0 | cond 60/60=100% || lg: correct 49/60 incorrect 4 declared 3 undecided 4 | cond 49/57=86%
+semantic-filtered-assembly   gpt-5.5          sw: correct 59/60 incorrect 1 declared 0 undecided 0 | cond 59/60=98% || lg: correct 55/60 incorrect 2 declared 3 undecided 0 | cond 55/57=96%
+semantic-filtered-assembly   gpt-6-astra      sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 55/60 incorrect 1 declared 3 undecided 1 | cond 55/57=96%
+semantic-filtered-assembly   gpt-6.1-sol      sw: correct 60/60 incorrect 0 declared 0 undecided 0 | cond 60/60=100% || lg: correct 54/60 incorrect 2 declared 3 undecided 1 | cond 54/57=95%
+semantic-filtered-assembly   sunflower-32b    sw: correct 6/60 incorrect 0 declared 0 undecided 54 | cond 6/24=25% || lg: correct 3/60 incorrect 0 declared 3 undecided 54 | cond 3/13=23%
+gpt61-freeform               claude-opus-5-5  sw: correct 60/60 incorrect 0 declared 0 undecided 0 | cond 60/60=100% || lg: correct 55/60 incorrect 3 declared 0 undecided 2 | cond 55/60=92%
+gpt61-freeform               gpt-5.5          sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 59/60 incorrect 1 declared 0 undecided 0 | cond 59/60=98%
+gpt61-freeform               gpt-6-astra      sw: correct 59/60 incorrect 1 declared 0 undecided 0 | cond 59/60=98% || lg: correct 58/60 incorrect 1 declared 0 undecided 1 | cond 58/60=97%
+gpt61-freeform               gpt-6.1-sol      sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 59/60 incorrect 1 declared 0 undecided 0 | cond 59/60=98%
+gpt61-freeform               sunflower-32b    sw: correct 20/60 incorrect 6 declared 0 undecided 34 | cond 20/60=33% || lg: correct 19/60 incorrect 4 declared 0 undecided 37 | cond 18/58=31%

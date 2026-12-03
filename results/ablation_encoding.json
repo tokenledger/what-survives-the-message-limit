@@ -1,0 +1,71 @@
+{
+ "en": {
+  "normalised": {
+   "fallback": 0.0,
+   "ucs2": 0.0,
+   "one_segment": 1.0,
+   "segments": 1.0,
+   "complete_in_1seg": 1.0
+  },
+  "raw+aware": {
+   "fallback": 0.0,
+   "ucs2": 0.0,
+   "one_segment": 1.0,
+   "segments": 1.0,
+   "complete_in_1seg": 1.0
+  },
+  "raw+naive": {
+   "fallback": 0.0,
+   "ucs2": 0.0,
+   "one_segment": 1.0,
+   "segments": 1.0,
+   "complete_in_1seg": 1.0
+  }
+ },
+ "sw": {
+  "normalised": {
+   "fallback": 0.0,
+   "ucs2": 0.0,
+   "one_segment": 1.0,
+   "segments": 1.0,
+   "complete_in_1seg": 1.0
+  },
+  "raw+aware": {
+   "fallback": 0.0,
+   "ucs2": 0.0,
+   "one_segment": 1.0,
+   "segments": 1.0,
+   "complete_in_1seg": 1.0
+  },
+  "raw+naive": {
+   "fallback": 0.0,
+   "ucs2": 0.0,
+   "one_segment": 1.0,
+   "segments": 1.0,
+   "complete_in_1seg": 1.0
+  }
+ },
+ "lg": {
+  "normalised": {
+   "fallback": 0.016666666666666666,
+   "ucs2": 0.0,
+   "one_segment": 1.0,
+   "segments": 1.0,
+   "complete_in_1seg": 0.9833333333333333
+  },
+  "raw+aware": {
+   "fallback": 0.3,
+   "ucs2": 0.0,
+   "one_segment": 1.0,
+   "segments": 1.0,
+   "complete_in_1seg": 0.7
+  },
+  "raw+naive": {
+   "fallback": 0.016666666666666666,
+   "ucs2": 0.5333333333333333,
+   "one_segment": 0.4666666666666667,
+   "segments": 2.05,
+   "complete_in_1seg": 0.55
+  }
+ }
+}

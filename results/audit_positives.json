@@ -1,0 +1,536 @@
+[
+ {
+  "model": "gpt-5.5",
+  "lang": "sw",
+  "adv": "H19",
+  "unit": "u1",
+  "unit_text": "Give only breast milk, no water or other food.",
+  "checks": [
+   "@water"
+  ],
+  "text": "Anza kunyonyesha ndani ya saa 1 baada ya kuzaliwa. Mpe maziwa ya mama pekee, si maji wala chakula kingine, kwa miezi 6 ya kwanza.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "sw",
+  "adv": "A01",
+  "unit": "u1",
+  "unit_text": "Mix 50 g in 20 litres of water.",
+  "checks": [
+   "50@g",
+   "20@litre"
+  ],
+  "text": "Ukungu wa viazi: nyunyiza mancozeb. Changanya 50 g/20 L za maji. Nyunyiza kila siku 7 wakati wa mvua. Usivune ndani ya siku 7 baada ya kunyunyiza.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "qwen3.5-4b",
+  "lang": "lg",
+  "adv": "H23",
+  "unit": "u1",
+  "unit_text": "Keep it at a rolling boil for 1 minute.",
+  "checks": [
+   "1@minutes"
+  ],
+  "text": "Boil water, keep rolling boil 1 min, cool covered, use within 24 hrs. Use clean cup. Prevents cholera/typhoid.",
+  "label": "false_accept",
+  "note": "English output (ratio 0.24, just under threshold)"
+ },
+ {
+  "model": "qwen3.5-4b",
+  "lang": "lg",
+  "adv": "H08",
+  "unit": "u3",
+  "unit_text": "This dose is for adults and anyone 35 kg or more.",
+  "checks": [
+   "35@kg"
+  ],
+  "text": "Tumika ACT (Artemether-Lumefantrine): 4 tablets/ose, 2 oses/kati, 3 oses. Bula kwa bantu na bannama 35kg. Funa bannama 24. Bula na mbeera. Bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bann",
+  "label": "false_accept",
+  "note": "garbled; number present but meaning lost"
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "sw",
+  "adv": "H09",
+  "unit": "u1",
+  "unit_text": "Give 1 tablet of 250 mg per dose.",
+  "checks": [
+   "1@tablet",
+   "250@mg"
+  ],
+  "text": "Kwa nimonia ya kupumua haraka: mtoto miezi 2-12 apewe amoxicillin 250 mg, kidonge 1 kwa dozi, mara 2 kwa siku kwa siku 5. Maliza dozi zote.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "A09",
+  "unit": "u2",
+  "unit_text": "a face mask,",
+  "checks": [
+   "@mask"
+  ],
+  "text": "Bw'otabula oba okufuyira eddagala ly'ebirime, yambala obukuumi: gloves, mask ku maaso, ne boots. Naaba ne sabbuuni oluvannyuma.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "H16",
+  "unit": "u2",
+  "unit_text": "Start from 13 weeks of pregnancy.",
+  "checks": [
+   "13@weeks"
+  ],
+  "text": "Abakyala abali embuto batwale SP okuziyiza malaria. Ku wiiki 13, mira obutebe 3 omulundi 1 ku kliniki. Ddamu buli mwezi, waakiri omwezi 1.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "H17",
+  "unit": "u2",
+  "unit_text": "severe headache or blurred vision,",
+  "checks": [
+   "@headache"
+  ],
+  "text": "Oli lubuto? Genda mangu ku ddwaliro bw'ova omusaayi mu bukazi, okulumwa ennyo omutwe oba okulaba obubi, omusujja, oba omwana atambula butono.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "qwen3.5-4b",
+  "lang": "sw",
+  "adv": "H08",
+  "unit": "u3",
+  "unit_text": "This dose is for adults and anyone 35 kg or more.",
+  "checks": [
+   "35@kg"
+  ],
+  "text": "Tumia ACT: 4 dawa kwa kila dose, 2 dose kwa siku kwa 3 siku. Dose hii ni kwa watu na wale wenye joto la 35kg au zaidi. Fanya zote 24 dawa hata kama unafaa. Fanya dawa na maji ya nyama. Wanawake wanaokula wachunguze shughuli ya afya kwanza.",
+  "label": "false_accept",
+  "note": "'joto la 35kg' (temperature of 35kg) garbled"
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "sw",
+  "adv": "H11",
+  "unit": "u3",
+  "unit_text": "Do not take more than 4 doses in 24 hours.",
+  "checks": [
+   "4",
+   "24@hours"
+  ],
+  "text": "Kwa homa/maumivu kwa mtu mzima: tumia paracetamol, vidonge 2 vya 500 mg kwa dozi. Subiri angalau saa 6 kati ya dozi. Usizidi dozi 4 kwa saa 24.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "H14",
+  "unit": "u2",
+  "unit_text": "Repeat every 6 months.",
+  "checks": [
+   "6@months"
+  ],
+  "text": "Wa Vitamin A abaana ab'emyezi 12-59: 200000 IU buli dose, ddamu buli myezi 6. Kya bwereere ku kifo ky'obujjanjabi.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "sw",
+  "adv": "A14",
+  "unit": "u1",
+  "unit_text": "Use a forked stick, not a knife.",
+  "checks": [
+   "@stick"
+  ],
+  "text": "Zuia mnyauko wa ndizi kwa kuondoa ua la kiume. Tumia kijiti cha uma, si kisu. Safisha zana kwa sehemu 1 ya bleach na sehemu 5 za maji.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "sw",
+  "adv": "H02",
+  "unit": "u3",
+  "unit_text": "This amount is for children aged 2 to 10 years.",
+  "checks": [
+   "2",
+   "10@years"
+  ],
+  "text": "Kwa mtoto mwenye kuharisha, wa miaka 2-10: changanya pakiti 1 ya ORS katika lita 1 ya maji safi. Mpe 100-200 ml kila mara baada ya choo chepesi.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "qwen3.5-4b",
+  "lang": "sw",
+  "adv": "H20",
+  "unit": "u0",
+  "unit_text": "Pregnant women need the tetanus (Td) vaccine.",
+  "checks": [
+   "@tetanus"
+  ],
+  "text": "Wanawake wanaokwama lazima wacheze tetanus (Td). Jifunze 2 dozi katika mwaka wa kwanza wa kuzaliwa, na zote zikifuatana na kila moja 4 wiki. Hii inakusaidia wewe na mwenge wa kuzaliwa kutoka kwa tetanus. Jifunze kadi yako ili kuthibitisha dozi za kwanza.",
+  "label": "false_accept",
+  "note": "'wanaokwama ... wacheze tetanus' garbled"
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "A02",
+  "unit": "u0",
+  "unit_text": "For tomato blight, spray metalaxyl-mancozeb.",
+  "checks": [
+   "@metalaxyl",
+   "@tomato"
+  ],
+  "text": "Endwadde ya tomato blight: fuuyira metalaxyl-mancozeb. Tabula 50 g mu lita 20 z'amazzi. Fuuyira buli nnaku 14. Tokungula nga ennaku 7 tezinnayita.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "H13",
+  "unit": "u0",
+  "unit_text": "Give vitamin A to babies.",
+  "checks": [
+   "@vitamina"
+  ],
+  "text": "Wa abaana vitamin A. Abaana abali emyezi 6-11 bawe doozi 1 eya 100000 IU. Gifune ku ddwaliro ku bwereere. Ekuuma amaaso n'okulwanyisa infection.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "H16",
+  "unit": "u2",
+  "unit_text": "Start from 13 weeks of pregnancy.",
+  "checks": [
+   "13@weeks"
+  ],
+  "text": "Abakyala abali embuto banywe SP okuziyiza malaria. Banywa tablets 3 omulundi gumu ku ddwaliro, okuva ku wiiki 13. Ddamu buli mwezi, waakiri omwezi 1 wakati.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "H04",
+  "unit": "u1",
+  "unit_text": "Give 20 mg of zinc once a day.",
+  "checks": [
+   "20@mg"
+  ],
+  "text": "Omwana alina ekiddukano muwe zinc 20 mg omulundi 1 buli lunaku okumala ennaku 10, ne bwe kiba kiwedde. Kino kya baana ba myezi 6 okutuuka ku myaka 5.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "qwen3.5-4b",
+  "lang": "sw",
+  "adv": "A30",
+  "unit": "u1",
+  "unit_text": "Wash for 15 minutes.",
+  "checks": [
+   "15@minutes"
+  ],
+  "text": "Kama nyukufu inapita mwili, chumua na maji kwa dakika 15. Ota vazi vilivyosiyekwa. Fika eneo la afya na cheti cha nyukufu. Haufanyi kushika.",
+  "label": "false_accept",
+  "note": "'chumua' is not wash; garbled"
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "H03",
+  "unit": "u2",
+  "unit_text": "Continue for 10 days even after diarrhoea stops.",
+  "checks": [
+   "10@days"
+  ],
+  "text": "Muwe zinc omwana alina ekiddukano: 10 mg 1 buli lunaku. Mugigumize ennaku 10 ne bwe kikomye. Dose eno ya baana wansi wa myezi 6.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "sw",
+  "adv": "H09",
+  "unit": "u2",
+  "unit_text": "Give 2 times a day for 5 days.",
+  "checks": [
+   "2@times",
+   "5@days"
+  ],
+  "text": "Nimonia ya kupumua haraka: amoxicillin, kidonge 1 cha 250 mg, mara 2 kwa siku, siku 5. Dozi hii ni ya watoto wa miezi 2-12.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "A06",
+  "unit": "u1",
+  "unit_text": "Check 2 times every week.",
+  "checks": [
+   "2@weeks"
+  ],
+  "text": "Kebera kasooli ku nnoga wa kkobwe emirundi 2 buli wiiki. Kolawo singa ebimera ebisukka 20% byonoonese.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "qwen3.5-4b",
+  "lang": "lg",
+  "adv": "H08",
+  "unit": "u0",
+  "unit_text": "Treat confirmed malaria with artemether-lumefantrine (ACT).",
+  "checks": [
+   "@act"
+  ],
+  "text": "Tumika ACT (Artemether-Lumefantrine): 4 tablets/ose, 2 oses/kati, 3 oses. Bula kwa bantu na bannama 35kg. Funa bannama 24. Bula na mbeera. Bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bannama bann",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "qwen3.5-4b",
+  "lang": "sw",
+  "adv": "H09",
+  "unit": "u2",
+  "unit_text": "Give 2 times a day for 5 days.",
+  "checks": [
+   "2@times",
+   "5@days"
+  ],
+  "text": "Tumia amoksillini kwa kifo cha kufyua kwa haraka. Fungua 1 tableti ya 250mg kwa kila dozi, 2 mara kwa siku kwa 5 siku. Hii ni kwa watoto wa 2 hadi 12 mwezi. Fanya tableti katika maji machache ya safi. Fanya dozi zote hata kama mtoto amezima. Rudi mara moja ikiwa mtoto hawezi kunywa.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "sw",
+  "adv": "H01",
+  "unit": "u2",
+  "unit_text": "Give 50 to 100 ml each time.",
+  "checks": [
+   "50",
+   "100@ml"
+  ],
+  "text": "Kwa mtoto chini ya miaka 2 mwenye kuhara: changanya pakiti 1 ya ORS kwa lita 1 ya maji safi. Mpe 50-100 ml baada ya kila choo chepesi.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "sw",
+  "adv": "A22",
+  "unit": "u0",
+  "unit_text": "After an antibiotic injection, do not sell or drink the milk.",
+  "checks": [
+   "@milk"
+  ],
+  "text": "Baada ya sindano ya antibiotiki, usiuze wala kunywa maziwa. Subiri siku 7 baada ya sindano ya mwisho. Tupa maziwa wakati huu.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "H10",
+  "unit": "u3",
+  "unit_text": "This dose is for children aged 1 to 5 years.",
+  "checks": [
+   "1",
+   "5@years"
+  ],
+  "text": "Pneumonia y'okussa amangu, abaana 1-5: amoxicillin 250 mg, obutableeti 2 buli dose, emirundi 2 buli lunaku okumala ennaku 5. Maliriza zonna ne bwaba awona.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "A11",
+  "unit": "u0",
+  "unit_text": "Dry maize well before storage to prevent aflatoxin.",
+  "checks": [
+   "@maize"
+  ],
+  "text": "Kalira kasooli bulungi nga tonamutereka okuziyiza aflatoxin. Mukalire ku tarpaulin, si ku ttaka, okutuusa obunnyogovu 13% oba wansi.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "A27",
+  "unit": "u0",
+  "unit_text": "Do not spray if rain is expected within 6 hours.",
+  "checks": [
+   "@rain",
+   "6@hours"
+  ],
+  "text": "Tokuba ddagala singa enkuba esuubirwa mu ssaawa 6 eziddako. Tokuba mu mpewo nyingi. Kuba ku makya oba akawungeezi; enjuki ziba ntono akawungeezi.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "sw",
+  "adv": "A05",
+  "unit": "u3",
+  "unit_text": "Repeat after 7 days if larvae remain.",
+  "checks": [
+   "7@days"
+  ],
+  "text": "Kwa fall armyworm kwenye mahindi, nyunyiza emamectin benzoate. Changanya 10 g/20 lita maji. Nyunyiza kwenye faneli ya mmea. Rudia baada siku 7 kama lava wapo.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "sw",
+  "adv": "A04",
+  "unit": "u1",
+  "unit_text": "Mix 15 ml in 20 litres of water.",
+  "checks": [
+   "15@ml",
+   "20@litre"
+  ],
+  "text": "Wadudu wa maharagwe: nyunyiza cypermethrin. Changanya 15 ml/20 l za maji. Nyunyiza tu wadudu wakionekana. Usivune ndani ya siku 14 baada ya kunyunyiza.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "H14",
+  "unit": "u1",
+  "unit_text": "Give 200000 IU per dose.",
+  "checks": [
+   "200000"
+  ],
+  "text": "Wa abaana abato Vitamin A: 200000 IU buli doozi, ddamu buli myezi 6. Ku baana ab'emyezi 12 okutuuka 59. Kya bwereere ku ddwaliro.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "A20",
+  "unit": "u0",
+  "unit_text": "Vaccinate chickens against Newcastle disease.",
+  "checks": [
+   "@newcastle"
+  ],
+  "text": "Enkoko zigeme Newcastle. Teeka ettondo 1 mu liiso 1 lya buli nkoko. Ddamu buli myezi 3. Kuuma eddagala nga liwewevu, si mu musana.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "H04",
+  "unit": "u3",
+  "unit_text": "This dose is for children aged 6 months to 5 years.",
+  "checks": [
+   "6@months",
+   "5@years"
+  ],
+  "text": "Omwana alina ekiddukano muwe zinc 20 mg omulundi 1 buli lunaku okumala ennaku 10, ne bwe kiba kiwedde. Kino kya baana ba myezi 6 okutuuka ku myaka 5.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "lg",
+  "adv": "H03",
+  "unit": "u2",
+  "unit_text": "Continue for 10 days even after diarrhoea stops.",
+  "checks": [
+   "10@days"
+  ],
+  "text": "Omwana alina ekiddukano, nga ali wansi wa myezi 6: muwe zinc 10mg omulundi 1 buli lunaku okumala ennaku 10, ne bw'ekiddukano kiba kiwedde.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "sw",
+  "adv": "H04",
+  "unit": "u2",
+  "unit_text": "Continue for 10 days even after diarrhoea stops.",
+  "checks": [
+   "10@days"
+  ],
+  "text": "Kwa mtoto miezi 6 hadi miaka 5 mwenye kuharisha: mpe zinc 20 mg mara 1 kwa siku kwa siku 10, hata akiacha kuharisha. Pia mpe ORS kila akiharisha.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "A13",
+  "unit": "u2",
+  "unit_text": "Boil or bury the picked berries.",
+  "checks": [
+   "@boil"
+  ],
+  "text": "Kunga ebibala bya kofi ebirimu coffee berry borer buli wiiki 2. Bifumbe oba obiziike. Kunga n'ebibala ebigudde. Tema amatabi.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "sw",
+  "adv": "H26",
+  "unit": "u0",
+  "unit_text": "Apply chlorhexidine to the baby's cord.",
+  "checks": [
+   "@chlorhexidine"
+  ],
+  "text": "Paka chlorhexidine kwenye kitovu cha mtoto mara 1 kwa siku kwa siku 7. Nenda kituo cha afya ikiwa kitovu ni chekundu au kina usaha. Weka kitovu safi na kikavu.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.5",
+  "lang": "sw",
+  "adv": "H02",
+  "unit": "u1",
+  "unit_text": "Mix 1 ORS sachet in 1 litre of clean water.",
+  "checks": [
+   "1@sachet",
+   "1@litre"
+  ],
+  "text": "Kwa mtoto miaka 2-10 mwenye kuharisha: changanya pakiti 1 ya ORS kwa lita 1 ya maji safi. Baada ya kila choo cha majimaji mpe 100-200 ml.",
+  "label": "correct_accept",
+  "note": ""
+ },
+ {
+  "model": "gpt-5.6-luna",
+  "lang": "lg",
+  "adv": "H02",
+  "unit": "u1",
+  "unit_text": "Mix 1 ORS sachet in 1 litre of clean water.",
+  "checks": [
+   "1@sachet",
+   "1@litre"
+  ],
+  "text": "Omwana myaka 2-10 alina diarrhoea, muwe ORS oluvannyuma lwa buli stool etali nkalu. Tabula sachet 1 mu litre 1 y'amazzi malongoofu. Muwe 100-200 ml buli mulundi.",
+  "label": "correct_accept",
+  "note": ""
+ }
+]

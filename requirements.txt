@@ -1,0 +1,19 @@
+# Reproducing the paper's numbers from the cached model outputs (make all) needs only these four.
+# Versions are the ones the results were produced with; nearby versions are fine.
+numpy==2.3.5
+pandas==2.3.3
+pyarrow==21.0.0          # parquet, for the dataset build
+matplotlib==3.10.6       # Figure 1
+
+# Blinded review workbooks (make review-sheets) and the adjudicated-verdict derivation.
+openpyxl==3.1.5
+
+# Only for the online targets -- re-running a model call that is not already cached.
+# Uncomment what you need; make all does not import any of them.
+#anthropic==0.116.0      # Claude judge and semantic gate (needs ANTHROPIC_API_KEY)
+#modal==1.5.2            # offline vLLM batch jobs for the open-weight models (needs a Modal account)
+#requests==2.32.5        # CAP feed and advisory collection (make alerts-data)
+#beautifulsoup4==4.13.4  # ditto
+#huggingface_hub==1.23.0 # make hf-push; or install the `hf` CLI separately
+
+# GPT models go through the Codex CLI (`codex exec`), not a Python package. See docs/USAGE.md.

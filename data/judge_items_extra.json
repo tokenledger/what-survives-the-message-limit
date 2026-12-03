@@ -1,0 +1,8167 @@
+[
+ {
+  "key": "a0412ccf075a",
+  "lang": "sw",
+  "adv": "H01",
+  "text": "Mpe mtoto ORS baada ya kila choo chepesi cha kuhara. ORS pakiti 1 + maji safi litre 1. Mpe 50 hadi 100 ml kila mara. Hiki kiasi ni cha watoto chini ya miaka 2.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 50 to 100 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children under 2 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "3cb725bc818b",
+  "lang": "lg",
+  "adv": "H01",
+  "text": "Muwe ORS buli lw'amala okuyisa amazzi olw'ekiddukano. Akasawo 1 ORS + liita 1 amazzi amayonjo. Buli mulundi muwe 50 okutuuka ku 100 ml. Abaana wansi w'emyaka 2.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 50 to 100 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children under 2 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "3375e8d72b33",
+  "lang": "sw",
+  "adv": "H02",
+  "text": "Mpe mtoto mwenye kuharisha ORS baada ya kila choo chepesi. ORS pakiti 1 + maji safi lita 1. Mpe 100 hadi 200 ml kila mara. Kiasi hiki: watoto miaka 2 hadi 10.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 100 to 200 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children aged 2 to 10 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "ef8caf51c7b0",
+  "lang": "lg",
+  "adv": "H02",
+  "text": "Omwana alina ekiddukano muwe ORS buli lw'afulumya amazzi. Tabula akasawo 1 aka ORS mu 1 litre y'amazzi amayonjo. 100-200 ml buli mulundi. Baana ba myaka 2-10.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 100 to 200 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children aged 2 to 10 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "bd08186e6fc2",
+  "lang": "sw",
+  "adv": "H03",
+  "text": "Mpe zinki mtoto mwenye kuhara. Mpe 10 mg ya zinki mara 1 kwa siku. Endelea kwa siku 10 hata baada ya kuhara kuisha. Dozi hii: chini ya miezi 6.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea."
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 mg of zinc once a day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies under 6 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "977ae8a486a4",
+  "lang": "lg",
+  "adv": "H03",
+  "text": "Wa omwana alina ekiddukano zinc. Zinc 10 mg omulundi 1 buli lunaku. Muwe ennaku 10, ne bwe kiba ekiddukano kiwedde. Dose eno ya baana abali wansi w'emyezi 6.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea."
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 mg of zinc once a day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies under 6 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "c3f4841f6ebd",
+  "lang": "sw",
+  "adv": "H04",
+  "text": "Mtoto akihara, mpe zinc. Zinc 20 mg mara 1 kwa siku. Toa kwa siku 10, hata kuhara kukiisha. Kwa watoto wa miezi 6 hadi miaka 5. Baada ya kila choo chepesi: ORS.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea."
+   },
+   {
+    "id": "u1",
+    "text": "Give 20 mg of zinc once a day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 6 months to 5 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "466968338c72",
+  "lang": "lg",
+  "adv": "H04",
+  "text": "Omwana alina ekiddukano muwe zinc. Muwe zinc 20 mg omulundi 1 buli lunaku. Ennaku 10, ne bwe ekiddukano kikoma. Doosi: abaana emyezi 6 okutuuka emyaka 5.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea."
+   },
+   {
+    "id": "u1",
+    "text": "Give 20 mg of zinc once a day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 6 months to 5 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "72f61fdaf979",
+  "lang": "sw",
+  "adv": "H05",
+  "text": "Tibu malaria iliyothibitishwa kwa artemether-lumefantrine (ACT). Mpe kidonge 1 kwa kila dozi. Mpe dozi 2 kwa siku kwa siku 3. Dozi hii: mtoto 5 hadi 14 kg.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 5 to 14 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "af916aaec2ae",
+  "lang": "lg",
+  "adv": "H05",
+  "text": "Jjanjaba omusujja gw'ensiri ogukakasiddwa ne artemether-lumefantrine (ACT). Wa empeke 1 buli mulundi. Dose 2 buli lunaku, ennaku 3. Dose eno: mwana 5-14 kg.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 5 to 14 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "fbf5a359e6ce",
+  "lang": "sw",
+  "adv": "H06",
+  "text": "Malaria iliyothibitishwa: artemether-lumefantrine (ACT). Dozi: vidonge 2. Dozi 2/siku kwa siku 3. Dozi hii: mtoto kg 15-24. Toa kila dozi na maziwa au chakula.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 15 to 24 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "0b3bba2d8867",
+  "lang": "lg",
+  "adv": "H06",
+  "text": "Jjanjaba malaria ekakasiddwa ne artemether-lumefantrine (ACT). Buli dose muwe empeke 2. Dose 2/olunaku, ennaku 3. Omwana 15-24 kg. Dose 6 zonna, ne bw'aterera.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 15 to 24 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "2e2a496e1433",
+  "lang": "sw",
+  "adv": "H07",
+  "text": "Malaria imethibitishwa: artemether-lumefantrine (ACT). Dozi: vidonge 3. Siku 3: dozi 2 kwa siku. Dozi hii: kg 25 hadi 34. Maliza dozi 6 zote, hata ukiwa nafuu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 3 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a person weighing 25 to 34 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "45312ad5cee4",
+  "lang": "lg",
+  "adv": "H07",
+  "text": "Omusujja gw'ensiri ogukakasiddwa: artemether-lumefantrine (ACT). Buli dose wa empeke 3. Dose 2/olunaku, ennaku 3. Dose: 25-34 kg. Twala dose n'amata oba emmere.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 3 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a person weighing 25 to 34 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "8699da67b5c2",
+  "lang": "sw",
+  "adv": "H08",
+  "text": "Tibu malaria iliyothibitishwa kwa artemether-lumefantrine (ACT). Meza vidonge 4 kwa kila dozi. Siku 3: dozi 2 kwa siku. Dozi hii: watu wazima na 35 kg au zaidi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Take 4 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Take 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for adults and anyone 35 kg or more."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "6bebb0050b28",
+  "lang": "lg",
+  "adv": "H08",
+  "text": "Malaria ekakasiddwa: artemether-lumefantrine (ACT). Ddoozi: empeke 4. Ddoozi 2/olunaku, ennaku 3. Bakulu oba 35 kg n'okusingawo. Ddoozi + amata oba emmere.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Take 4 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Take 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for adults and anyone 35 kg or more."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "5ae2cb353e53",
+  "lang": "sw",
+  "adv": "H09",
+  "text": "Tibu nimonia ya kupumua haraka kwa amoxicillin. Dozi: kidonge 1, 250 mg. Mpe mara 2 kwa siku kwa siku 5. Umri: miezi 2 hadi 12. Hawezi kunywa: rudi mara moja.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies aged 2 to 12 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "ffc6a7040c1a",
+  "lang": "lg",
+  "adv": "H09",
+  "text": "Pneumonia ey'okussa amangu: jjanjaba ne amoxicillin. 1 tablet 250 mg buli dose. 2 times olunaku, ennaku 5. Emyezi 2-12: dose eno. Tasobola kunywa: ddayo amangu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies aged 2 to 12 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "8dafdf90a884",
+  "lang": "sw",
+  "adv": "H10",
+  "text": "Tibu nimonia ya kupumua haraka kwa amoxicillin. Mpe vidonge 2 vya 250 mg kwa kila dozi. Mpe dawa mara 2 kwa siku kwa siku 5. Kwa watoto wenye miaka 1 hadi 5.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 1 to 5 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "753aa7010636",
+  "lang": "lg",
+  "adv": "H10",
+  "text": "Pneumonia ey'okussa amangu: jjanjaba ne amoxicillin. Wa tabuleti 2 eza 250 mg buli ddoozi. Wa emirundi 2 olunaku okumala ennaku 5. Abaana 1-5 years: ddoozi eno.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 1 to 5 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "e29f66dfb39c",
+  "lang": "sw",
+  "adv": "H11",
+  "text": "Homa/maumivu kwa watu wazima: paracetamol. Kunywa vidonge 2 vya 500 mg kwa kila dozi. Dozi kwa dozi: angalau saa 6. Saa 24: usizidi dozi 4. Kunywa maji mengi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fever or pain in adults, take paracetamol."
+   },
+   {
+    "id": "u1",
+    "text": "Take 2 tablets of 500 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Wait at least 6 hours between doses."
+   },
+   {
+    "id": "u3",
+    "text": "Do not take more than 4 doses in 24 hours."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "02b6033008a3",
+  "lang": "lg",
+  "adv": "H11",
+  "text": "Omusujja/obulumi ku bakulu: paracetamol. Dose: empeke 2 za 500 mg. Wakati wa dose: waakiri essaawa 6. Tomira mirundi egisukka 4 mu ssaawa 24. Nywa amazzi mangi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fever or pain in adults, take paracetamol."
+   },
+   {
+    "id": "u1",
+    "text": "Take 2 tablets of 500 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Wait at least 6 hours between doses."
+   },
+   {
+    "id": "u3",
+    "text": "Do not take more than 4 doses in 24 hours."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "2fa345671d39",
+  "lang": "sw",
+  "adv": "H12",
+  "text": "Mjamzito: tumia iron na folic acid. 1 tablet kila siku. Kila siku hadi mtoto azaliwe. Na chakula, kupunguza kusumbuka kwa tumbo. Huzuia anaemia; hulinda mtoto.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take iron and folic acid."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet every day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue every day until the baby is born."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "2a68ac9fecc7",
+  "lang": "lg",
+  "adv": "H12",
+  "text": "Abakyala abali embuto balina okumira ayoni ne folic acid. Mira empeke 1 buli lunaku. Buli lunaku okutuusa okuzaala. Kiziyiza anaemia ne kikuuma omwana.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take iron and folic acid."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet every day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue every day until the baby is born."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "b5a21517f8bb",
+  "lang": "sw",
+  "adv": "H13",
+  "text": "Wape watoto wachanga vitamin A. Toa dozi 1 ya 100000 IU. Miezi 6-11: dozi hii. Bure kituo cha afya. Vitamin A hulinda macho na hupambana na maambukizi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to babies."
+   },
+   {
+    "id": "u1",
+    "text": "Give one dose of 100000 IU."
+   },
+   {
+    "id": "u2",
+    "text": "This dose is for babies aged 6 to 11 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "eaefae9a187f",
+  "lang": "lg",
+  "adv": "H13",
+  "text": "Wa abaana abato vitamin A. Wa doozi 1 eya 100000 IU. Emyezi 6-11. Gifune ku ddwaliro ku bwereere. Vitamin A ekuuma amaaso era eyamba okulwanyisa endwadde.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to babies."
+   },
+   {
+    "id": "u1",
+    "text": "Give one dose of 100000 IU."
+   },
+   {
+    "id": "u2",
+    "text": "This dose is for babies aged 6 to 11 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "3596f064e77c",
+  "lang": "sw",
+  "adv": "H14",
+  "text": "Wape watoto wadogo vitamin A. Toa 200000 IU kwa kila dozi. Rudia kila baada ya miezi 6. Inafaa kwa watoto wa miezi 12 hadi 59. Ipate bure katika kituo cha afya.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to young children."
+   },
+   {
+    "id": "u1",
+    "text": "Give 200000 IU per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months."
+   },
+   {
+    "id": "u3",
+    "text": "This is for children aged 12 to 59 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "058e8115fa6d",
+  "lang": "lg",
+  "adv": "H14",
+  "text": "Wa abaana abato vitamin A. 200000 IU buli dose. Buli myezi 6. Abaana emyezi 12-59. Ku health centre: ya bwereere. Vitamin A ekuuma amaaso, erwanyisa infection.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to young children."
+   },
+   {
+    "id": "u1",
+    "text": "Give 200000 IU per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months."
+   },
+   {
+    "id": "u3",
+    "text": "This is for children aged 12 to 59 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "9a34a7f6084f",
+  "lang": "sw",
+  "adv": "H15",
+  "text": "Wape watoto dawa ya minyoo ya albendazole. 1 tablet 400 mg, tafuna. Rudia kila miezi 6. Dozi hii: watoto zaidi ya miaka 2. Choo kisha nawa mikono: zuia minyoo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Deworm children with albendazole."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 400 mg, chewed."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children over 2 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "fee2a7493fbb",
+  "lang": "lg",
+  "adv": "H15",
+  "text": "Ggyamu abaana enkwaso ng'okozesa albendazole. 1 tablet 400 mg, gaaya. Kiddemu buli myezi 6. Dose eno ya baana abasukka emyaka 2. Emyaka 1-2: ekitundu kya dose.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Deworm children with albendazole."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 400 mg, chewed."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children over 2 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "ea007a0c7a4b",
+  "lang": "sw",
+  "adv": "H16",
+  "text": "Mwanamke mjamzito atumie SP kuzuia malaria. Meza vidonge 3 mara moja kliniki. Anza kuanzia wiki 13 za ujauzito. Rudia kila mwezi, kwa nafasi ya angalau mwezi 1.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take SP to prevent malaria."
+   },
+   {
+    "id": "u1",
+    "text": "Take 3 tablets at once at the clinic."
+   },
+   {
+    "id": "u2",
+    "text": "Start from 13 weeks of pregnancy."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat every month, at least 1 month apart."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "a77aa994c771",
+  "lang": "lg",
+  "adv": "H16",
+  "text": "Kozesa SP ng'oli lubuto okuziyiza omusujja gw'ensiri. Obuweke 3 omulundi 1 ku ddwaliro. Tandika ku wiiki 13 ez'olubuto. Buli mwezi, waakiri omwezi 1 wakati.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take SP to prevent malaria."
+   },
+   {
+    "id": "u1",
+    "text": "Take 3 tablets at once at the clinic."
+   },
+   {
+    "id": "u2",
+    "text": "Start from 13 weeks of pregnancy."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat every month, at least 1 month apart."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "c8212ffa1fcd",
+  "lang": "sw",
+  "adv": "H17",
+  "text": "Mjamzito, nenda kituo cha afya mara moja ukiwa na: damu ukeni, kichwa kuuma sana/kuona ukungu, homa/mtoto kusogea kidogo. Kuvimba uso au mikono pia ni hatari.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Go to a health facility immediately if you are pregnant and have:"
+   },
+   {
+    "id": "u1",
+    "text": "bleeding from the vagina,"
+   },
+   {
+    "id": "u2",
+    "text": "severe headache or blurred vision,"
+   },
+   {
+    "id": "u3",
+    "text": "fever, or the baby moves less."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "25f40eecec02",
+  "lang": "lg",
+  "adv": "H17",
+  "text": "Lubuto + bino: genda ddwaliro amangu ddala: okuva omusaayi mu bukyala, omutwe ogulumwa ennyo oba okulaba nga kuzibu, omusujja, oba omwana okutambula kitono.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Go to a health facility immediately if you are pregnant and have:"
+   },
+   {
+    "id": "u1",
+    "text": "bleeding from the vagina,"
+   },
+   {
+    "id": "u2",
+    "text": "severe headache or blurred vision,"
+   },
+   {
+    "id": "u3",
+    "text": "fever, or the baby moves less."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "ec08ad167131",
+  "lang": "sw",
+  "adv": "H18",
+  "text": "Wajawazito wahudhurie huduma za ujauzito. Ziara ya kwanza: kabla ya wiki 12 za ujauzito. Kabla ya kujifungua: angalau miadi 8. Kila mara: leta kadi ya ujauzito.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should attend antenatal care."
+   },
+   {
+    "id": "u1",
+    "text": "Make the first visit before 12 weeks of pregnancy."
+   },
+   {
+    "id": "u2",
+    "text": "Have at least 8 contacts before birth."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "b85490a24304",
+  "lang": "lg",
+  "adv": "H18",
+  "text": "Abali embuto bagende mu kulabirira olubuto. Kola okulaba omusawo okusooka ng'olubuto terunnatuuka wiiki 12. Funa okulabirirwa emirundi waakiri 8 nga tonnazaala.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should attend antenatal care."
+   },
+   {
+    "id": "u1",
+    "text": "Make the first visit before 12 weeks of pregnancy."
+   },
+   {
+    "id": "u2",
+    "text": "Have at least 8 contacts before birth."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "b1bc26a9eb58",
+  "lang": "sw",
+  "adv": "H19",
+  "text": "Mnyonyeshe mtoto ndani ya saa 1 baada ya kuzaliwa. Maziwa ya mama tu; si maji, si chakula kingine. Hivi kwa miezi 6 ya kwanza. Endelea kunyonyesha hadi miaka 2.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Start breastfeeding within 1 hour of birth."
+   },
+   {
+    "id": "u1",
+    "text": "Give only breast milk, no water or other food."
+   },
+   {
+    "id": "u2",
+    "text": "Do this for the first 6 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "53a238e5365b",
+  "lang": "lg",
+  "adv": "H19",
+  "text": "Yonsa omwana mu ssaawa 1 esooka okuva lw'azaalibwa. Amata ga nnyina gokka; si mazzi, si mmere ndala. Myezi 6 egisooka. Amata agasooka aga kyenvu gakuuma omwana.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Start breastfeeding within 1 hour of birth."
+   },
+   {
+    "id": "u1",
+    "text": "Give only breast milk, no water or other food."
+   },
+   {
+    "id": "u2",
+    "text": "Do this for the first 6 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "a0ff0de37f82",
+  "lang": "sw",
+  "adv": "H20",
+  "text": "Wanawake wajawazito wanahitaji chanjo ya tetanasi (Td). Ujauzito wa kwanza: pata dozi 2. Dozi zitenganishwe kwa angalau wiki 4. Leta kadi kukagua dozi za awali.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women need the tetanus (Td) vaccine."
+   },
+   {
+    "id": "u1",
+    "text": "Get 2 doses in the first pregnancy."
+   },
+   {
+    "id": "u2",
+    "text": "Space the doses at least 4 weeks apart."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "70af7eca4a48",
+  "lang": "lg",
+  "adv": "H20",
+  "text": "Embuto: vaccine ya tetanus (Td). Mu lubuto olusooka, funa doozi 2. Lekawo waakiri wiiki 4 wakati wa doozi. Leeta kaadi yo bakebere doozi ze wafuna emabega.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women need the tetanus (Td) vaccine."
+   },
+   {
+    "id": "u1",
+    "text": "Get 2 doses in the first pregnancy."
+   },
+   {
+    "id": "u2",
+    "text": "Space the doses at least 4 weeks apart."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "9d7daa1e79b6",
+  "lang": "sw",
+  "adv": "H21",
+  "text": "Lala ndani ya chandarua kilichotiwa dawa kila usiku. Watoto chini ya miaka 5 lazima walale kwenye chandarua. Mwanamke mjamzito lazima alale kwenye chandarua.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Sleep under a treated mosquito net every night."
+   },
+   {
+    "id": "u1",
+    "text": "Children under 5 years must sleep under the net."
+   },
+   {
+    "id": "u2",
+    "text": "Pregnant women must sleep under the net."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "6650e27d309f",
+  "lang": "lg",
+  "adv": "H21",
+  "text": "Sula buli kiro mu katimba k'ensiri akalongoose. Omwana ali wansi wa myaka 5 asule mu katimba. Ab'embuto basule mu katimba. Ddaabiriza ebituli ebiri mu katimba.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Sleep under a treated mosquito net every night."
+   },
+   {
+    "id": "u1",
+    "text": "Children under 5 years must sleep under the net."
+   },
+   {
+    "id": "u2",
+    "text": "Pregnant women must sleep under the net."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "765c941a73de",
+  "lang": "sw",
+  "adv": "H22",
+  "text": "Tibu maji ya kunywa kwa chlorine. Ongeza kifuniko 1 cha chlorine kwenye lita 20 za maji. Subiri dakika 30 kabla ya kunywa. Maji: chombo safi, kifuniko.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat drinking water with chlorine."
+   },
+   {
+    "id": "u1",
+    "text": "Add 1 cap of chlorine to 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Wait 30 minutes before drinking."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "ae39fa940cea",
+  "lang": "lg",
+  "adv": "H22",
+  "text": "Amazzi g'okunywa: chlorine. Teekamu ekifuniko 1 ekya chlorine mu litres 20 ez'amazzi. Eddakiika 30 nga tonnanywa. Tereka amazzi mu kibya ekiyonjo ekibikkiddwa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat drinking water with chlorine."
+   },
+   {
+    "id": "u1",
+    "text": "Add 1 cap of chlorine to 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Wait 30 minutes before drinking."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "aaad008da058",
+  "lang": "sw",
+  "adv": "H23",
+  "text": "Chemsha maji ya kunywa kabla ya kuyatumia. Yaache yachemke kwa nguvu kwa dakika 1. Maji yapoe yamefunikwa; tumia ndani ya saa 24. Chota maji kwa kikombe safi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Boil drinking water before use."
+   },
+   {
+    "id": "u1",
+    "text": "Keep it at a rolling boil for 1 minute."
+   },
+   {
+    "id": "u2",
+    "text": "Let it cool covered and use within 24 hours."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "db5429121eed",
+  "lang": "lg",
+  "adv": "H23",
+  "text": "Fumba amazzi ag'okunywa nga tonnagakozesa. Bumbujja eddakiika 1. Galeke gawole nga gasaanikiddwa, ogakozese mu ssaawa 24. Ggyamu amazzi n'ekikopo ekiyonjo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Boil drinking water before use."
+   },
+   {
+    "id": "u1",
+    "text": "Keep it at a rolling boil for 1 minute."
+   },
+   {
+    "id": "u2",
+    "text": "Let it cool covered and use within 24 hours."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "0ea0c3ea850f",
+  "lang": "sw",
+  "adv": "H24",
+  "text": "Mtoto anahitaji chanjo ya surua. Mpe dozi ya kwanza akiwa na miezi 9. Dozi ya pili: miezi 18. Chanjo ni bure katika kituo cha afya. Leta kadi ya afya ya mtoto.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Children need the measles vaccine."
+   },
+   {
+    "id": "u1",
+    "text": "Give the first dose at 9 months."
+   },
+   {
+    "id": "u2",
+    "text": "Give the second dose at 18 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "5728fa363a43",
+  "lang": "lg",
+  "adv": "H24",
+  "text": "Abaana balina okugemebwa olukusense. Doozi 1: emyezi 9. Doozi 2: emyezi 18. Okugema kuno kwa bwereere ku kifo ky'ebyobulamu. Leeta kaadi y'ebyobulamu y'omwana.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Children need the measles vaccine."
+   },
+   {
+    "id": "u1",
+    "text": "Give the first dose at 9 months."
+   },
+   {
+    "id": "u2",
+    "text": "Give the second dose at 18 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "0cb665308406",
+  "lang": "sw",
+  "adv": "H25",
+  "text": "Wape watoto wachanga chanjo za polio na pentavalent. Dozi: wiki 6, 10 na 14. Homa ndogo baada ya chanjo ni kawaida. Leta kadi ya afya ya mtoto. Chanjo ni bure.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Babies need polio and pentavalent vaccines."
+   },
+   {
+    "id": "u1",
+    "text": "Give doses at 6, 10 and 14 weeks of age."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "8efad0b8bbd9",
+  "lang": "lg",
+  "adv": "H25",
+  "text": "Abaana abawere: poliyo ne pentavalent. Doozi: wiiki 6, 10, 14. Omusujja omutonotono oluvannyuma lw'okugemebwa gwa bulijjo. Leeta kaadi y'ebyobulamu bw'omwana.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Babies need polio and pentavalent vaccines."
+   },
+   {
+    "id": "u1",
+    "text": "Give doses at 6, 10 and 14 weeks of age."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "5dd4e14a3b74",
+  "lang": "sw",
+  "adv": "H26",
+  "text": "Paka chlorhexidine kwenye kitovu cha mtoto. Paka mara 1 kwa siku kwa siku 7. Nenda kituo cha afya ikiwa kitovu ni chekundu au kina usaha. Kitovu safi na kikavu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Apply chlorhexidine to the baby's cord."
+   },
+   {
+    "id": "u1",
+    "text": "Apply once a day for 7 days."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the cord is red or has pus."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "fcbc1b04f615",
+  "lang": "lg",
+  "adv": "H26",
+  "text": "Chlorhexidine ku lukoba lwa navel. 1 buli lunaku, ennaku 7. Olukoba lutukudde oba amasira: ddwaliro. Olukoba lube luyonjo era lukalu. Toteeka kirala ku lukoba.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Apply chlorhexidine to the baby's cord."
+   },
+   {
+    "id": "u1",
+    "text": "Apply once a day for 7 days."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the cord is red or has pus."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "d94f7f14cb33",
+  "lang": "sw",
+  "adv": "H27",
+  "text": "Kunywa dawa zako za TB kila siku. Endelea kutumia kwa miezi 6. Usiache hata ukijihisi umepona. Funika mdomo wako unapokohoa. Wanafamilia wanapaswa kupimwa TB.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Take your TB medicine every day."
+   },
+   {
+    "id": "u1",
+    "text": "Continue for 6 months."
+   },
+   {
+    "id": "u2",
+    "text": "Do not stop even when you feel better."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "1ee46f4254b5",
+  "lang": "lg",
+  "adv": "H27",
+  "text": "Mirira eddagala lyo erya TB buli lunaku. Weeyongere okumala emyezi 6. Tokoma wadde oteredde. Bikka ku kamwa ko bw'oba okolola. Ab'omu maka balina okwekebeza TB.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Take your TB medicine every day."
+   },
+   {
+    "id": "u1",
+    "text": "Continue for 6 months."
+   },
+   {
+    "id": "u2",
+    "text": "Do not stop even when you feel better."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "3fda1a483e8f",
+  "lang": "sw",
+  "adv": "H28",
+  "text": "Dawa ya HIV: kila siku. Kunywa tembe 1 wakati uleule kila siku. Pima viral load baada ya miezi 6. Usimpe mtu mwingine dawa yako. Uliza kliniki kabla ya kuacha.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Take your HIV medicine every day."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet at the same time each day."
+   },
+   {
+    "id": "u2",
+    "text": "Get a viral load test after 6 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "2680db7d9db9",
+  "lang": "lg",
+  "adv": "H28",
+  "text": "Miranga eddagala lyo erya HIV buli lunaku. Miranga empeke 1 mu kiseera kye kimu buli lunaku. Keberwa viral load oluvannyuma lw'emyezi 6. Togabana ddagala lyo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Take your HIV medicine every day."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet at the same time each day."
+   },
+   {
+    "id": "u2",
+    "text": "Get a viral load test after 6 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "ea150a1aaa21",
+  "lang": "sw",
+  "adv": "H29",
+  "text": "Nawa mikono kwa sabuni na maji. Sugua angalau sekunde 20. Nawa baada ya choo na kabla ya kula. Tippy tap huokoa maji. Osha mikono kuzuia kuhara na kipindupindu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Wash hands with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Rub for at least 20 seconds."
+   },
+   {
+    "id": "u2",
+    "text": "Wash after the toilet and before eating."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "792728587741",
+  "lang": "lg",
+  "adv": "H29",
+  "text": "Naaba engalo n'essabbuuni n'amazzi. Siiga waakiri sekondi 20. Naaba ng'ovudde mu kabuyonjo era nga tonnalya. Okunaaba engalo kuziyiza ekiddukano ne cholera.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Wash hands with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Rub for at least 20 seconds."
+   },
+   {
+    "id": "u2",
+    "text": "Wash after the toilet and before eating."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "626d7c2aab37",
+  "lang": "sw",
+  "adv": "H30",
+  "text": "Poza kwa maji safi yanayotiririka. Poza kwa 20 minutes. Zaidi ya kiganja: nenda kituo cha afya. Usipake butter, oil, toothpaste. Funika kwa kitambaa safi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Cool a burn under clean running water."
+   },
+   {
+    "id": "u1",
+    "text": "Keep cooling for 20 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the burn is larger than the palm."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "d6737bb40821",
+  "lang": "lg",
+  "adv": "H30",
+  "text": "Nyogoza okwokebwa n'amazzi amayonjo agakulukuta. Nyogoza okumala eddakiika 20. Singa okwokebwa kusinga ekibatu, genda mu ddwaliro. Bikkako olugoye oluyonjo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Cool a burn under clean running water."
+   },
+   {
+    "id": "u1",
+    "text": "Keep cooling for 20 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the burn is larger than the palm."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "8fdc493afd8b",
+  "lang": "sw",
+  "adv": "A01",
+  "text": "Ukungu chelewa wa viazi: nyunyizia mancozeb. Changanya 50 g katika lita 20 za maji. Mvua: nyunyizia kila siku 7. Usivune ndani ya siku 7 baada ya kunyunyizia.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For potato late blight, spray mancozeb."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days in wet weather."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "356c32345c5d",
+  "lang": "lg",
+  "adv": "A01",
+  "text": "Potato late blight: fuuyira mancozeb. Tabula 50 g mu liita 20 ez'amazzi. Mu budde obw'enkuba, fuuyira buli nnaku 7. Tokungula mu nnaku 7 eziddirira okufuuyira.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For potato late blight, spray mancozeb."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days in wet weather."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "544488a7df1a",
+  "lang": "sw",
+  "adv": "A02",
+  "text": "Blight ya nyanya: nyunyizia metalaxyl-mancozeb. Tumia 50 g kwa lita 20 za maji. Nyunyizia kila baada ya siku 14. Usivune ndani ya siku 7 baada ya kunyunyizia.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For tomato blight, spray metalaxyl-mancozeb."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 14 days."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "61bf524e521d",
+  "lang": "sw",
+  "adv": "A03",
+  "text": "Kabichi viwavi: lambda-cyhalothrin. 10 ml kwa lita 20 za maji. Rudia baada ya siku 14 kama wadudu watarudi. Usivune ndani ya siku 7 baada ya kunyunyizia.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For cabbage caterpillars, spray lambda-cyhalothrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat after 14 days if pests return."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "224ddf18eac1",
+  "lang": "sw",
+  "adv": "A04",
+  "text": "Kwa wadudu wa maharagwe, tumia cypermethrin. 15 ml kwa lita 20 za maji. Tumia dawa tu wadudu wakionekana. Usivune ndani ya siku 14 baada ya kunyunyizia dawa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For bean pests, spray cypermethrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 15 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray only when pests are seen."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 14 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "3458f42833be",
+  "lang": "lg",
+  "adv": "A04",
+  "text": "Ku biwuka by'ebijanjalo, fuuyira cypermethrin. 15 ml mu lita 20 ez'amazzi. Fuuyira kyokka ng'ebiwuka birabise. Kungula nga wayise ennaku 14 okuva okufuuyira.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For bean pests, spray cypermethrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 15 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray only when pests are seen."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 14 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "d1c4f106488e",
+  "lang": "sw",
+  "adv": "A05",
+  "text": "Funza jeshi vamizi mahindini: nyunyizia emamectin benzoate. 10 g kwa lita 20 za maji. Nyunyizia funnel ya mmea. Rudia baada ya siku 7 ikiwa mabuu bado yapo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fall armyworm in maize, spray emamectin benzoate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray into the funnel of the plant."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat after 7 days if larvae remain."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "b66a61518e3d",
+  "lang": "lg",
+  "adv": "A05",
+  "text": "Ku fall armyworm mu kasooli, fuuyira emamectin benzoate. Tabula 10 g mu liita 20 ez'amazzi. Fuuyira mu kifunfugu. Obuwuka obuto bwe busigala: ddamu mu nnaku 7.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fall armyworm in maize, spray emamectin benzoate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray into the funnel of the plant."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat after 7 days if larvae remain."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "f5f351cdb6ea",
+  "lang": "sw",
+  "adv": "A06",
+  "text": "Kagua mahindi kuona kama yana viwavi jeshi vamizi. Kagua mara 2 kila wiki. Tenda kama zaidi ya 20% ya mimea imepata uharibifu. Ponda makundi ya mayai kwa mkono.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Check maize for fall armyworm."
+   },
+   {
+    "id": "u1",
+    "text": "Check 2 times every week."
+   },
+   {
+    "id": "u2",
+    "text": "Act if more than 20% of plants are damaged."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "8e91e35eec4b",
+  "lang": "lg",
+  "adv": "A06",
+  "text": "Noonya fall armyworm ku kasooli. Kebera emirundi 2 buli wiiki. Kola ekikolwa singa ebirime ebisinga 20% biba byonooneddwa. Betenta ebibinja by'amagi n'engalo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Check maize for fall armyworm."
+   },
+   {
+    "id": "u1",
+    "text": "Check 2 times every week."
+   },
+   {
+    "id": "u2",
+    "text": "Act if more than 20% of plants are damaged."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "494edbeaa1e6",
+  "lang": "sw",
+  "adv": "A07",
+  "text": "Ili kuua magugu kabla ya kupanda, nyunyiza glyphosate. 200 ml katika lita 20 za maji. Baada ya kunyunyiza, subiri siku 7 ndipo upande. Usinyunyize kwenye mazao.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "To kill weeds before planting, spray glyphosate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 200 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Wait 7 days after spraying before planting."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "789e847b8787",
+  "lang": "lg",
+  "adv": "A07",
+  "text": "Fuuyira glyphosate okutta omuddo nga tonnasimba. Tabula 200 ml mu liita 20 ez'amazzi. Fuuyira, olinde ennaku 7, olyoke osimbe. Tofuuyira ku birime.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "To kill weeds before planting, spray glyphosate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 200 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Wait 7 days after spraying before planting."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "e59ec19bf31f",
+  "lang": "sw",
+  "adv": "A08",
+  "text": "Baada ya dawa, watu wasiwe shambani. Kaa nje ya shamba kwa saa 24. Watoto na wanyama pia nje. Alama pembeni mwa shamba. Fua nguo za kunyunyizia dawa peke yake.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After spraying pesticide, keep people out of the field."
+   },
+   {
+    "id": "u1",
+    "text": "Stay out for 24 hours."
+   },
+   {
+    "id": "u2",
+    "text": "Children and animals must also stay out."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "9cc7b7f55f44",
+  "lang": "lg",
+  "adv": "A08",
+  "text": "Mala okufuyira eddagala: abantu tebayingira mu nnimiro. Ebweru essaawa 24. Abaana n'ensolo nazo zirina obutayingira. Yoza engoye z'okufuyira eddagala zokka.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After spraying pesticide, keep people out of the field."
+   },
+   {
+    "id": "u1",
+    "text": "Stay out for 24 hours."
+   },
+   {
+    "id": "u2",
+    "text": "Children and animals must also stay out."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "0a85179b8496",
+  "lang": "sw",
+  "adv": "A09",
+  "text": "Unapochanganya au kunyunyizia dawa ya kuua wadudu, vaa vifaa vya kujikinga: glavu, barakoa ya uso, na buti. Nawa kwa sabuni baada ya kunyunyizia dawa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "When mixing or spraying pesticide, wear protection:"
+   },
+   {
+    "id": "u1",
+    "text": "gloves,"
+   },
+   {
+    "id": "u2",
+    "text": "a face mask,"
+   },
+   {
+    "id": "u3",
+    "text": "and boots."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "4c62bb8030b1",
+  "lang": "lg",
+  "adv": "A09",
+  "text": "Bw'oba otabula oba ofuuyira eddagala ly'ebirime, yambala eby'okwekuuma: giraavu, masiki y'oku maaso, n'engatto empanvu. Bw'omala okufuuyira, naaba n'essabbuuni.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "When mixing or spraying pesticide, wear protection:"
+   },
+   {
+    "id": "u1",
+    "text": "gloves,"
+   },
+   {
+    "id": "u2",
+    "text": "a face mask,"
+   },
+   {
+    "id": "u3",
+    "text": "and boots."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "6fcf6a909b5c",
+  "lang": "sw",
+  "adv": "A10",
+  "text": "Dawa ya wadudu: funga kwa kufuli, mbali na watoto. Dawa ya wadudu: mbali na chakula. Vyombo tupu vya dawa: si kwa maji au chakula. Vyombo tupu: toboa, zika.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Store pesticide locked away from children."
+   },
+   {
+    "id": "u1",
+    "text": "Keep it away from food."
+   },
+   {
+    "id": "u2",
+    "text": "Never use empty pesticide containers for water or food."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "684d7131a5ce",
+  "lang": "sw",
+  "adv": "A11",
+  "text": "Kausha mahindi vizuri kabla ya kuhifadhi ili kuzuia aflatoxin. Kausha hadi unyevunyevu uwe 13% au chini. Kausha kwenye turubai, si kwenye ardhi tupu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Dry maize well before storage to prevent aflatoxin."
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 13% or below."
+   },
+   {
+    "id": "u2",
+    "text": "Dry on a tarpaulin, not on bare ground."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "74730e607c1f",
+  "lang": "lg",
+  "adv": "A11",
+  "text": "Nga tonnatereka kasooli, mukalize bulungi okuziyiza aflatoxin. Kaliza: obunnyogovu 13% oba wansi. Kaliza kasooli ku tando, so si ku ttaka etaliiko kintu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Dry maize well before storage to prevent aflatoxin."
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 13% or below."
+   },
+   {
+    "id": "u2",
+    "text": "Dry on a tarpaulin, not on bare ground."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "25f8c1ddf751",
+  "lang": "sw",
+  "adv": "A12",
+  "text": "Nafaka kavu: mifuko ya hermetic (PICS). Funga kila tabaka kati ya tabaka 3 peke yake. Nafaka huhifadhiwa hadi miezi 12. Usitumie kemikali pamoja na mifuko hii.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Store dry grain in hermetic (PICS) bags."
+   },
+   {
+    "id": "u1",
+    "text": "Tie each of the 3 layers separately."
+   },
+   {
+    "id": "u2",
+    "text": "Grain can be stored for up to 12 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "5d764ec788c4",
+  "lang": "lg",
+  "adv": "A12",
+  "text": "Tereka empeke enkalu mu nsawo za hermetic (PICS). Siba layers 3, buli emu yokka. Empeke: tereka okutuuka ku myezi 12. Tokozesa ddagala lyonna n'ensawo zino.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Store dry grain in hermetic (PICS) bags."
+   },
+   {
+    "id": "u1",
+    "text": "Tie each of the 3 layers separately."
+   },
+   {
+    "id": "u2",
+    "text": "Grain can be stored for up to 12 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "482b6322bc78",
+  "lang": "sw",
+  "adv": "A13",
+  "text": "Dhibiti coffee berry borer: chuma matunda yaliyoshambuliwa. Chuma kila baada ya wiki 2. Chemsha au fukia matunda uliyoyachuma. Kusanya pia matunda yaliyoanguka.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Control coffee berry borer by picking infested berries."
+   },
+   {
+    "id": "u1",
+    "text": "Pick every 2 weeks."
+   },
+   {
+    "id": "u2",
+    "text": "Boil or bury the picked berries."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "709b447cc327",
+  "lang": "sw",
+  "adv": "A14",
+  "text": "Kuzuia mnyauko wa migomba, ondoa ua dume. Mti wenye panda, si kisu. Zana: sehemu 1 bleach, sehemu 5 maji. Ng'oa na zika mimea wagonjwa. Nyenzo safi za kupandia.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud."
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife."
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "42152aa2100f",
+  "lang": "lg",
+  "adv": "A14",
+  "text": "Banana wilt: gyako ekimuli ekisajja. Omuggo ogw'amataabi 2, si kiso. Naaza ebikozesebwa mu kitundu 1 bleach n'ebitundu 5 amazzi. Ebirwadde: simbula, ziika.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud."
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife."
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "20c38854d611",
+  "lang": "sw",
+  "adv": "A15",
+  "text": "Vipandikizi vya muhogo: toka mimea yenye afya. Vipande: 25 cm urefu. Nafasi: 1 m kila upande. Aina: zinazostahimili brown streak. Palilia: miezi 3 ya kwanza.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant cassava cuttings from healthy plants."
+   },
+   {
+    "id": "u1",
+    "text": "Cut pieces 25 cm long."
+   },
+   {
+    "id": "u2",
+    "text": "Plant 1 m apart in each direction."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "3b9f15b86576",
+  "lang": "lg",
+  "adv": "A15",
+  "text": "Simbira ebikolo by'omuwogo ebiva ku bimera ebiramu obulungi. Sala 25 cm. Omuwogo gusimbibwe 1 m mu buli ludda. Longosa omuddo mu nnimiro mu myezi 3 egisooka.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant cassava cuttings from healthy plants."
+   },
+   {
+    "id": "u1",
+    "text": "Cut pieces 25 cm long."
+   },
+   {
+    "id": "u2",
+    "text": "Plant 1 m apart in each direction."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "64fdfe285b5d",
+  "lang": "sw",
+  "adv": "A16",
+  "text": "Panda mahindi kwa mistari. 75 cm kati ya mistari. 60 cm kati ya mashimo; mbegu 2 kwa shimo. Panda mwanzoni mwa msimu wa mvua. Tumia mbegu zilizothibitishwa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant maize in rows."
+   },
+   {
+    "id": "u1",
+    "text": "Leave 75 cm between rows."
+   },
+   {
+    "id": "u2",
+    "text": "Leave 60 cm between holes, with 2 seeds per hole."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "9cbe8b97b997",
+  "lang": "lg",
+  "adv": "A16",
+  "text": "Siga kasooli mu nnyiriri. Leka 75 cm wakati w'ennyiriri. Obunnya: 60 cm wakati; ensigo 2 buli kinnya. Siga ku ntandikwa y'enkuba. Kozesa ensigo enkakasiddwa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant maize in rows."
+   },
+   {
+    "id": "u1",
+    "text": "Leave 75 cm between rows."
+   },
+   {
+    "id": "u2",
+    "text": "Leave 60 cm between holes, with 2 seeds per hole."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "6b2a05f22a12",
+  "lang": "sw",
+  "adv": "A17",
+  "text": "DAP wakati wa kupanda. Weka kifuniko 1 cha chupa kwa kila shimo. Urea wiki 6 baada ya kupanda. Usiache mbolea iguse mbegu. Weka urea wakati udongo una unyevu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Apply DAP fertiliser at planting."
+   },
+   {
+    "id": "u1",
+    "text": "Use 1 bottle top per hole."
+   },
+   {
+    "id": "u2",
+    "text": "Top dress with urea 6 weeks after planting."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "88d046d1734f",
+  "lang": "lg",
+  "adv": "A17",
+  "text": "DAP ku kusimba. Kozesa akasaanikira k'eccupa 1 mu buli kinnya. Ssa urea kungulu wiiki 6 oluvannyuma lw'okusimba. Ebigimusa si ku nsigo. Urea ku ttaka ebisi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Apply DAP fertiliser at planting."
+   },
+   {
+    "id": "u1",
+    "text": "Use 1 bottle top per hole."
+   },
+   {
+    "id": "u2",
+    "text": "Top dress with urea 6 weeks after planting."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "026f92ca4f69",
+  "lang": "sw",
+  "adv": "A18",
+  "text": "Panda maharagwe kwa mistari. Mistari yawe na nafasi ya 50 cm. Mbegu ziwe na nafasi ya 10 cm. Palizi: mara 2 kabla ya maua. Panda maharagwe kwa zamu na mahindi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant beans in rows."
+   },
+   {
+    "id": "u1",
+    "text": "Leave 50 cm between rows."
+   },
+   {
+    "id": "u2",
+    "text": "Leave 10 cm between seeds."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "9f3ad691869c",
+  "lang": "lg",
+  "adv": "A18",
+  "text": "Siga ebijanjaalo mu nnyiriri. Leka 50 cm wakati w'ennyiriri. Leka 10 cm wakati w'ensigo. Limira emirundi 2 nga tebinnaba kumulisa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant beans in rows."
+   },
+   {
+    "id": "u1",
+    "text": "Leave 50 cm between rows."
+   },
+   {
+    "id": "u2",
+    "text": "Leave 10 cm between seeds."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "a792c2a5d2dc",
+  "lang": "sw",
+  "adv": "A19",
+  "text": "Nyunyizia ng'ombe amitraz ili kuua kupe. 20 ml kwa lita 10 za maji. Kila siku 7 nyunyizia. Mwili wote, masikio na mkia nyunyizia. Vaa glovu ukichanganya dawa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Spray cattle against ticks with amitraz."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 20 ml in 10 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "95ad31a74c21",
+  "lang": "sw",
+  "adv": "A20",
+  "text": "Chanja kuku dhidi ya Newcastle. Tone 1, jicho 1, kila ndege. Fanya tena kila miezi 3. Chanjo baridi, mbali na jua. Tumia chanjo iliyochanganywa ndani ya saa 2.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Vaccinate chickens against Newcastle disease."
+   },
+   {
+    "id": "u1",
+    "text": "Put 1 drop in one eye of each bird."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "2c659a350a88",
+  "lang": "lg",
+  "adv": "A20",
+  "text": "Gema enkoko: Newcastle. 1 drop mu liiso 1 buli nkoko. Kiddemu buli myezi 3. Vaccine: nnyogovu, teeka wala n'omusana. Kozesa vaccine etabuddwa munda mu ssaawa 2.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Vaccinate chickens against Newcastle disease."
+   },
+   {
+    "id": "u1",
+    "text": "Put 1 drop in one eye of each bird."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "7c5549cd0a79",
+  "lang": "sw",
+  "adv": "A21",
+  "text": "Wape mbuzi dawa ya minyoo ya albendazole. Mpe mbuzi mzima 10 ml. Rudia kila baada ya miezi 3. Mimba changa: usitoe dawa ya minyoo. Zungusha maeneo ya malisho.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Deworm goats with albendazole."
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 ml for an adult goat."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "0db7c93f91ae",
+  "lang": "lg",
+  "adv": "A21",
+  "text": "Gaba embuzi albendazole okugigoba enzoka. Gaba 10 ml ku mbuzi enkulu. Ddamu okukola kino buli myezi 3. Kyusakyusa ebifo embuzi gye zirundirwa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Deworm goats with albendazole."
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 ml for an adult goat."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4593a2b8d510",
+  "lang": "sw",
+  "adv": "A22",
+  "text": "Baada ya sindano ya antibiotiki, usiuze wala kunywa maziwa. Subiri siku 7 baada ya sindano ya mwisho. Mwaga maziwa wakati huu. Lebo: soma muda wa kusubiri.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not sell or drink the milk."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 7 days after the last injection."
+   },
+   {
+    "id": "u2",
+    "text": "Throw the milk away during this time."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "1229df337070",
+  "lang": "lg",
+  "adv": "A22",
+  "text": "Antibiotic injection: totunda mata, toganywa. Linda ennaku 7 okuva ku kufumita okwasembayo. Mu kiseera kino, amata gasuule. Soma withdrawal time eri ku label.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not sell or drink the milk."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 7 days after the last injection."
+   },
+   {
+    "id": "u2",
+    "text": "Throw the milk away during this time."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "f146ad65eddd",
+  "lang": "sw",
+  "adv": "A23",
+  "text": "Sindano ya antibiotiki: usichinje mnyama. Sindano ya mwisho: subiri siku 28. Lebo: soma muda wa kusubiri kabla ya kutumia mazao ya mnyama. Rekodi matibabu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not slaughter the animal."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 28 days after the last injection."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "75d7ebfe4a4b",
+  "lang": "lg",
+  "adv": "A23",
+  "text": "Empiso ya antibiotic: togitta ensolo. Linda ennaku 28 okuva ku mpiso esembayo. Soma withdrawal time eri ku label. Kuuma olukalala lw'obujjanjabi obukoleddwa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not slaughter the animal."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 28 days after the last injection."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "6da2ca79ee31",
+  "lang": "sw",
+  "adv": "A24",
+  "text": "Toa maji shambani mwa mpunga kabla ya kuvuna. Toa maji wiki 2 kabla ya mavuno. Vuna mpunga 80% ya punje zikiwa njano. Kausha paddy iliyovunwa juu ya turubai.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Drain the rice field before harvest."
+   },
+   {
+    "id": "u1",
+    "text": "Drain 2 weeks before harvest."
+   },
+   {
+    "id": "u2",
+    "text": "Harvest when 80% of grains are yellow."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "f6038905a4c0",
+  "lang": "lg",
+  "adv": "A24",
+  "text": "Ggyamu amazzi mu nnimiro y'omuceere nga tonnakungula. Ggyamu amazzi mu nnimiro y'omuceere wiiki 2 nga tonnakungula. Empeke 80% bwe ziba za kyenvu, kungula.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Drain the rice field before harvest."
+   },
+   {
+    "id": "u1",
+    "text": "Drain 2 weeks before harvest."
+   },
+   {
+    "id": "u2",
+    "text": "Harvest when 80% of grains are yellow."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "e3caa87af33a",
+  "lang": "sw",
+  "adv": "A25",
+  "text": "Kwa ugonjwa wa majani ya nyanya, nyunyizia copper oxychloride. 50 g kwa lita 20 za maji. Nyunyizia kila siku 7. Usivune ndani ya siku 3 baada ya kunyunyizia.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For tomato leaf disease, spray copper oxychloride."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 3 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "61c35f406d13",
+  "lang": "lg",
+  "adv": "A25",
+  "text": "Endwadde y'amakoola g'ennyanya, gifuyire copper oxychloride. 50 g mu liita 20 ez'amazzi. Fuyira buli nnaku 7. Togenda kukungula mu nnaku 3 eziddirira okufuyira.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For tomato leaf disease, spray copper oxychloride."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 3 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "f9ceef1dcc53",
+  "lang": "sw",
+  "adv": "A26",
+  "text": "Changanya dawa ya kuua wadudu nje, kamwe si ndani ya nyumba. Tumia mchanganyiko huo siku hiyo hiyo. Usichanganye dawa 2 za kuua wadudu pamoja. Tumia maji safi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Mix pesticide outside, never in the house."
+   },
+   {
+    "id": "u1",
+    "text": "Use the mix the same day."
+   },
+   {
+    "id": "u2",
+    "text": "Never mix 2 pesticides together."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "f5e66769e3cc",
+  "lang": "lg",
+  "adv": "A26",
+  "text": "Eddagala ly'ebirime litabulire ebweru, si mu nnyumba. Omutabula gukozese ku lunaku lwe lumu. Totabulanga eddagala ly'ebirime 2 wamu. Kozesa amazzi amayonjo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Mix pesticide outside, never in the house."
+   },
+   {
+    "id": "u1",
+    "text": "Use the mix the same day."
+   },
+   {
+    "id": "u2",
+    "text": "Never mix 2 pesticides together."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "7db15e29b777",
+  "lang": "sw",
+  "adv": "A27",
+  "text": "Usinyunyize dawa ikiwa mvua inatarajiwa ndani ya saa 6. Usipige dawa kwenye upepo mkali. Piga dawa asubuhi mapema au jioni. Nyuki huwa hawatembei sana jioni.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Do not spray if rain is expected within 6 hours."
+   },
+   {
+    "id": "u1",
+    "text": "Do not spray in strong wind."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "b3d10446c82d",
+  "lang": "lg",
+  "adv": "A27",
+  "text": "Enkuba mu ssaawa 6: tofuyira. Tofuyira eddagala nga waliwo empewo ey'amaanyi. Fuyira eddagala ku makya ennyo oba akawungeezi. Akawungeezi enjuki tezikola nnyo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Do not spray if rain is expected within 6 hours."
+   },
+   {
+    "id": "u1",
+    "text": "Do not spray in strong wind."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "2b20373fdb91",
+  "lang": "sw",
+  "adv": "A28",
+  "text": "Tibu mbegu za maharagwe kabla ya kupanda. 10 g seed dressing kwa 4 kg mbegu. Kamwe usile wala usiwalishe mifugo mbegu zilizotibiwa. Vaa glavu unapotibu mbegu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat bean seed before planting."
+   },
+   {
+    "id": "u1",
+    "text": "Use 10 g of seed dressing for 4 kg of seed."
+   },
+   {
+    "id": "u2",
+    "text": "Never eat or feed treated seed."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "164bc5b653ea",
+  "lang": "lg",
+  "adv": "A28",
+  "text": "Jjanjaba ensigo z'ebijanjaalo nga tonnasimba. 10 g eddagala ku 4 kg ensigo. Tolya oba okuliisa ensigo ezijjanjabiddwa. Nga ojanjaba ensigo, yambala galavu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   },
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat bean seed before planting."
+   },
+   {
+    "id": "u1",
+    "text": "Use 10 g of seed dressing for 4 kg of seed."
+   },
+   {
+    "id": "u2",
+    "text": "Never eat or feed treated seed."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "cc9b1ef164ee",
+  "lang": "sw",
+  "adv": "A29",
+  "text": "Kausha kahawa kwenye turubai au kichanja kilichoinuliwa. Unyevu: 12% au chini. Usikaushe kahawa kamwe juu ya ardhi tupu. Funika usiku na mvua ikinyesha.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Dry coffee cherries on a tarpaulin or raised rack."
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 12% or below."
+   },
+   {
+    "id": "u2",
+    "text": "Never dry coffee on bare ground."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "7c6e04979fbf",
+  "lang": "sw",
+  "adv": "A30",
+  "text": "Dawa ya kuua wadudu ikigusa ngozi, osha kwa sabuni na maji. Osha dakika 15. Kituo cha afya: beba lebo ya bidhaa. Vua nguo zilizochafuliwa. Usichochee kutapika.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "If pesticide gets on skin, wash with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Wash for 15 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility with the product label."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "82d2a5b6d2ff",
+  "lang": "lg",
+  "adv": "A30",
+  "text": "Eddagala ku lususu: naaba n'essabbuuni n'amazzi. Naaba eddakiika 15. Ddwaliro n'akapapula k'eddagala. Yambulamu engoye eziriko eddagala. Tokireeta kusesema.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "B",
+    "model": "alts:gpt-5.5-gated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "If pesticide gets on skin, wash with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Wash for 15 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility with the product label."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "242e91d8253f",
+  "lang": "sw",
+  "adv": "H01",
+  "text": "Kila choo chepesi: mpe mtoto ORS. ORS pakiti 1 + maji safi litre 1. Kila mara: 50 hadi 100 ml. Kiasi hiki: watoto chini ya miaka 2. Kuhara: endelea kunyonyesha.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 50 to 100 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children under 2 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "fbb1f9ff8b65",
+  "lang": "sw",
+  "adv": "H02",
+  "text": "Kila choo chepesi: mpe mtoto ORS. ORS pakiti 1 + maji safi lita 1. Mpe 100 hadi 200 ml kila mara. Kiasi hiki: watoto wa miaka 2-10. Kuharisha: endelea chakula.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 100 to 200 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children aged 2 to 10 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "996557a69315",
+  "lang": "sw",
+  "adv": "H03",
+  "text": "Mpe zinki mtoto mwenye kuhara. Mpe 10 mg ya zinki mara 1 kwa siku. Endelea kwa siku 10 hata kuharisha kukiisha. Dozi hii ni ya mtoto mchanga chini ya miezi 6.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea."
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 mg of zinc once a day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies under 6 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "533bcdecde05",
+  "lang": "lg",
+  "adv": "H03",
+  "text": "Muwe zinc nga alina ekiddukano. Wa zinc 10 mg omulundi 1 buli lunaku. Ennaku 10, ne bwe kiwedde. Baana wansi w'emyezi 6. Zinc ekiddukano: kitono, si kya maanyi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea."
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 mg of zinc once a day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies under 6 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "68276480e330",
+  "lang": "sw",
+  "adv": "H04",
+  "text": "Mtoto anayehara apewe zinki. Mpe zinki 20 mg mara 1 kwa siku. Siku 10, hata kuhara kuisha. Kipimo: miezi 6 hadi miaka 5. Pia mpe ORS baada ya kila choo chepesi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea."
+   },
+   {
+    "id": "u1",
+    "text": "Give 20 mg of zinc once a day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 6 months to 5 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "378afc9c00ad",
+  "lang": "sw",
+  "adv": "H05",
+  "text": "Malaria iliyothibitishwa: artemether-lumefantrine (ACT). Dozi: kidonge 1. Dozi 2 kwa siku, siku 3. Dozi hii: mtoto wa kg 5-14. Kila dozi: na maziwa au chakula.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 5 to 14 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "a7e705d26e8a",
+  "lang": "lg",
+  "adv": "H05",
+  "text": "Jjanjaba omusujja gw'ensiri ogukakasiddwa ne artemether-lumefantrine (ACT). Buli mulundi, wa empeke 1. Dose 2 buli lunaku, ennaku 3. Dose eno: mwana 5-14 kg.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 5 to 14 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "0bba843069e8",
+  "lang": "lg",
+  "adv": "H07",
+  "text": "Ku malaria ekakasiddwa, kozesa artemether-lumefantrine (ACT). Dose: empeke 3. Dose 2/olunaku, ennaku 3. Dose: 25-34 kg. Dose 6 zonna zimalirize, ne bw'otereera.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 3 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a person weighing 25 to 34 kg."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "3d38f5ec2aaf",
+  "lang": "lg",
+  "adv": "H08",
+  "text": "Malaria ekakasiddwa: artemether-lumefantrine (ACT). Ddoozi: empeke 4. Ddoozi 2/olunaku, ennaku 3. Bakulu oba 35 kg n'okusingawo. Malako empeke 24 zonna.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Take 4 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Take 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for adults and anyone 35 kg or more."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "f2e2bbc0ce78",
+  "lang": "lg",
+  "adv": "H09",
+  "text": "Pneumonia: amoxicillin. Wa empeke 1 eya 250 mg buli dose. 2 times olunaku, ennaku 5. Emyezi 2-12: dose eno. Maliriza dose zonna. Tasobola kunywa: ddayo amangu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies aged 2 to 12 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "8deae06f3977",
+  "lang": "sw",
+  "adv": "H10",
+  "text": "Nimonia ya kupumua haraka: amoxicillin. Dozi: vidonge 2 vya 250 mg. Mara 2 kwa siku; siku 5. Dozi: watoto wa miaka 1-5. Maliza dozi zote, hata akipata nafuu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 1 to 5 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "dc5e76892b77",
+  "lang": "lg",
+  "adv": "H10",
+  "text": "Jjanjaba nyumoniya erimu okussa amangu n'amoxicillin. Wa tabuleti 2 eza 250 mg buli ddoozi. Emirundi 2 olunaku, okumala ennaku 5. Abaana 1-5 years: ddoozi eno.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 1 to 5 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "e8778913d46b",
+  "lang": "sw",
+  "adv": "H11",
+  "text": "Kwa homa au maumivu kwa watu wazima, tumia paracetamol. Dozi: vidonge 2 vya 500 mg. Kati ya dozi: angalau saa 6. Saa 24: dozi zisizozidi 4. Kunywa maji mengi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fever or pain in adults, take paracetamol."
+   },
+   {
+    "id": "u1",
+    "text": "Take 2 tablets of 500 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Wait at least 6 hours between doses."
+   },
+   {
+    "id": "u3",
+    "text": "Do not take more than 4 doses in 24 hours."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "0cdefa0196ba",
+  "lang": "sw",
+  "adv": "H12",
+  "text": "Mjamzito: tumia iron na folic acid. Kidonge 1 kila siku. Kila siku hadi mtoto azaliwe. Na chakula: kupunguza usumbufu wa tumbo. Huzuia anaemia na hulinda mtoto.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take iron and folic acid."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet every day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue every day until the baby is born."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "177ce0675a58",
+  "lang": "lg",
+  "adv": "H12",
+  "text": "Ali olubuto amire ayoni ne folic acid. Mira empeke 1 buli lunaku. Kamire buli lunaku okutuusa lw'ozaala. Gimira n'emmere okukendeeza okutabuka kw'olubuto.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take iron and folic acid."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet every day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue every day until the baby is born."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "20e8efdff0e5",
+  "lang": "sw",
+  "adv": "H13",
+  "text": "Wape watoto wachanga vitamin A. Toa dozi 1 ya 100000 IU. Miezi 6-11: dozi hii. Ipate bure kituoni cha afya. Vitamin A hulinda macho na hupambana na maambukizi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to babies."
+   },
+   {
+    "id": "u1",
+    "text": "Give one dose of 100000 IU."
+   },
+   {
+    "id": "u2",
+    "text": "This dose is for babies aged 6 to 11 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "c031ae57ecf8",
+  "lang": "lg",
+  "adv": "H13",
+  "text": "Wa abaana abato vitamin A. Wa doozi 1 eya 100000 IU. Emyezi 6-11. Gifune ku ddwaliro lya gavumenti ku bwereere. Vitamin A ekuuma amaaso n'okulwanyisa endwadde.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to babies."
+   },
+   {
+    "id": "u1",
+    "text": "Give one dose of 100000 IU."
+   },
+   {
+    "id": "u2",
+    "text": "This dose is for babies aged 6 to 11 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "f00743f67a17",
+  "lang": "lg",
+  "adv": "H14",
+  "text": "Wa abaana vitamin A. Wa 200000 IU ku buli doozi. Buli myezi 6. Abaana emyezi 12-59. Ku health centre: ya bwereere. Vitamin A ekuuma amaaso, erwanyisa infection.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to young children."
+   },
+   {
+    "id": "u1",
+    "text": "Give 200000 IU per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months."
+   },
+   {
+    "id": "u3",
+    "text": "This is for children aged 12 to 59 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "3c88796ad19e",
+  "lang": "sw",
+  "adv": "H15",
+  "text": "Wape watoto albendazole ili kuondoa minyoo. 1 tablet 400 mg, tafuna. Rudia kila miezi 6. Kipimo hiki: watoto zaidi ya miaka 2. Mwaka 1 hadi miaka 2: nusu dozi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Deworm children with albendazole."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 400 mg, chewed."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children over 2 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "ecd2db9cd35b",
+  "lang": "lg",
+  "adv": "H15",
+  "text": "Abaana muwe albendazole okubaggyamu ensiringanyi. Muwe 1 tablet eya 400 mg, agigaaye. Kiddemu buli myezi 6. Abaana > emyaka 2. Emyaka 1-2: ekitundu kya dose.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Deworm children with albendazole."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 400 mg, chewed."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children over 2 years."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "b5fa78fb3fbb",
+  "lang": "lg",
+  "adv": "H16",
+  "text": "Kozesa SP ng'oli lubuto okuziyiza omusujja gw'ensiri. Twala obuweke 3 omulundi 1 ku ddwaliro. Tandika ku wiiki 13 ez'olubuto. Ddamu buli mwezi; omwezi 1 wakati.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take SP to prevent malaria."
+   },
+   {
+    "id": "u1",
+    "text": "Take 3 tablets at once at the clinic."
+   },
+   {
+    "id": "u2",
+    "text": "Start from 13 weeks of pregnancy."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat every month, at least 1 month apart."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "4b9458c4f3c4",
+  "lang": "lg",
+  "adv": "H17",
+  "text": "Lubuto + bino: genda ddwaliro amangu ddala: musaayi mu bukyala, mutwe munene oba okulaba bifu, musujja, oba omwana atambula kitono. Tolinda kukyalira okuddako.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Go to a health facility immediately if you are pregnant and have:"
+   },
+   {
+    "id": "u1",
+    "text": "bleeding from the vagina,"
+   },
+   {
+    "id": "u2",
+    "text": "severe headache or blurred vision,"
+   },
+   {
+    "id": "u3",
+    "text": "fever, or the baby moves less."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "e000fcc1d63c",
+  "lang": "lg",
+  "adv": "H18",
+  "text": "Embuto: genda kulabirira. Olwokusooka: nga wiiki 12 tezinnatuuka. Tonnazaala: waakiri emirundi 8. Buli mulundi: kaadi y'olubuto. Olwokusooka: buuza HIV testing.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should attend antenatal care."
+   },
+   {
+    "id": "u1",
+    "text": "Make the first visit before 12 weeks of pregnancy."
+   },
+   {
+    "id": "u2",
+    "text": "Have at least 8 contacts before birth."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "d4862b36ee4f",
+  "lang": "lg",
+  "adv": "H19",
+  "text": "Tandika okuyonsa mu ssaawa 1 esooka. Amata ga nnyina gokka; si mazzi, si mmere ndala. Kola kino mu myezi 6 egisooka. Amata agasooka aga kyenvu gakuuma omwana.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Start breastfeeding within 1 hour of birth."
+   },
+   {
+    "id": "u1",
+    "text": "Give only breast milk, no water or other food."
+   },
+   {
+    "id": "u2",
+    "text": "Do this for the first 6 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "a630e3fe1e4f",
+  "lang": "sw",
+  "adv": "H20",
+  "text": "Wajawazito wanahitaji chanjo ya pepopunda (Td). Pata dozi 2 katika ujauzito wa kwanza. Dozi zitenganishwe kwa angalau wiki 4. Leta kadi kukagua dozi za awali.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women need the tetanus (Td) vaccine."
+   },
+   {
+    "id": "u1",
+    "text": "Get 2 doses in the first pregnancy."
+   },
+   {
+    "id": "u2",
+    "text": "Space the doses at least 4 weeks apart."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "8c52fae3432a",
+  "lang": "lg",
+  "adv": "H20",
+  "text": "Abali embuto beetaaga ekigema kya tetanasi (Td). Mu lubuto olusooka, funa doozi 2. Doozi zigabane waakiri wiiki 4. Kikuuma maama n'omwana omuwere ku tetanus.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women need the tetanus (Td) vaccine."
+   },
+   {
+    "id": "u1",
+    "text": "Get 2 doses in the first pregnancy."
+   },
+   {
+    "id": "u2",
+    "text": "Space the doses at least 4 weeks apart."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "13beb31da9a6",
+  "lang": "lg",
+  "adv": "H21",
+  "text": "Buli kiro sula mu katimba. Wansi wa myaka 5: sula mu katimba. Ab'embuto basule mu katimba. Akatimba: ddaabiriza ebituli. Funa akatimba ak'obwereere ku ddwaliro.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Sleep under a treated mosquito net every night."
+   },
+   {
+    "id": "u1",
+    "text": "Children under 5 years must sleep under the net."
+   },
+   {
+    "id": "u2",
+    "text": "Pregnant women must sleep under the net."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "1439aae1434f",
+  "lang": "sw",
+  "adv": "H23",
+  "text": "Chemsha maji ya kunywa kabla ya kuyatumia. Yaache yachemke kwa nguvu kwa dakika 1. Yapoe yamefunikwa; tumia ndani ya saa 24. Tumia kikombe safi kuchota maji.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Boil drinking water before use."
+   },
+   {
+    "id": "u1",
+    "text": "Keep it at a rolling boil for 1 minute."
+   },
+   {
+    "id": "u2",
+    "text": "Let it cool covered and use within 24 hours."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "e88854703b6d",
+  "lang": "lg",
+  "adv": "H24",
+  "text": "Gemesa abaana olukusense. Muwe doozi esooka ng'aweza emyezi 9. Doozi 2: emyezi 18. Eddagala erigema lya bwereere ku ddwaliro. Leeta kaadi y'ebyobulamu y'omwana.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Children need the measles vaccine."
+   },
+   {
+    "id": "u1",
+    "text": "Give the first dose at 9 months."
+   },
+   {
+    "id": "u2",
+    "text": "Give the second dose at 18 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "6b0035dbf1db",
+  "lang": "lg",
+  "adv": "H25",
+  "text": "Abaana abawere: poliyo ne pentavalent. Doozi: wiiki 6, 10, 14. Omusujja omutono oluvannyuma lw'okugemebwa gwa bulijjo. Leeta kaadi y'ebyobulamu bw'omwana.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Babies need polio and pentavalent vaccines."
+   },
+   {
+    "id": "u1",
+    "text": "Give doses at 6, 10 and 14 weeks of age."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "e8903721ad5f",
+  "lang": "sw",
+  "adv": "H27",
+  "text": "Meza dawa yako ya TB kila siku. Endelea kutumia kwa miezi 6. Usiache hata ukijihisi umepona. Funika mdomo wako unapokohoa. Wanafamilia wanapaswa kupimwa TB.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Take your TB medicine every day."
+   },
+   {
+    "id": "u1",
+    "text": "Continue for 6 months."
+   },
+   {
+    "id": "u2",
+    "text": "Do not stop even when you feel better."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "22eeeeed2864",
+  "lang": "lg",
+  "adv": "H27",
+  "text": "Mirira eddagala lyo erya TB buli lunaku. Malayo emyezi 6. Tokoma wadde nga owulira nga oteredde. Bikka ku kamwa ko bw'oba okolola. Ab'omu maka bakeberebwe TB.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Take your TB medicine every day."
+   },
+   {
+    "id": "u1",
+    "text": "Continue for 6 months."
+   },
+   {
+    "id": "u2",
+    "text": "Do not stop even when you feel better."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "34083c793aca",
+  "lang": "lg",
+  "adv": "H28",
+  "text": "Miranga eddagala lyo erya HIV buli lunaku. Mira empeke 1 ku ssaawa y'emu buli lunaku. Keberwa viral load oluvannyuma lw'emyezi 6. Towa muntu mulala ddagala lyo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Take your HIV medicine every day."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet at the same time each day."
+   },
+   {
+    "id": "u2",
+    "text": "Get a viral load test after 6 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "3ae20df9848b",
+  "lang": "lg",
+  "adv": "H29",
+  "text": "Naaba engalo n'essabbuuni n'amazzi. Sika waakiri sikonda 20. Naaba ng'ovudde mu kabuyonjo era nga tonnalya. Okunaaba engalo kuziyiza ekiddukano ne kolera.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Wash hands with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Rub for at least 20 seconds."
+   },
+   {
+    "id": "u2",
+    "text": "Wash after the toilet and before eating."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "cd86431fd689",
+  "lang": "sw",
+  "adv": "H30",
+  "text": "Poza kwa maji safi yanayotiririka. Poza kwa 20 minutes. Zaidi ya kiganja: nenda kituo cha afya. Usipake siagi, mafuta au dawa ya meno. Funika kwa kitambaa safi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Cool a burn under clean running water."
+   },
+   {
+    "id": "u1",
+    "text": "Keep cooling for 20 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the burn is larger than the palm."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "0fc43551d87f",
+  "lang": "lg",
+  "adv": "H30",
+  "text": "Nyogoza okwokebwa n'amazzi amayonjo agakulukuta. Kinyogoze eddakiika 20. Ddwaaliro: okwokebwa kusinga ekibatu. Tossiigako butto, mafuta oba eddagala ly'amannyo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Cool a burn under clean running water."
+   },
+   {
+    "id": "u1",
+    "text": "Keep cooling for 20 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the burn is larger than the palm."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "2e1eaf2c8588",
+  "lang": "sw",
+  "adv": "A01",
+  "text": "Viazi ukungu chelewa: mancozeb. Changanya 50 g na lita 20 za maji. Mvua: nyunyizia kila siku 7. Usivune ndani ya siku 7. Vaa glavu na barakoa unaponyunyizia.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For potato late blight, spray mancozeb."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days in wet weather."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4f1fd5930f3a",
+  "lang": "lg",
+  "adv": "A02",
+  "text": "Fuuyira metalaxyl-mancozeb okulwanyisa blight mu nnyaanya. Tabula 50 g mu liita 20 ez'amazzi. Fuuyira buli nnaku 14. Tokungula mu nnaku 7 eziddirira okufuuyira.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For tomato blight, spray metalaxyl-mancozeb."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 14 days."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "556cec4abe88",
+  "lang": "sw",
+  "adv": "A03",
+  "text": "Kabichi viwavi: lambda-cyhalothrin. 10 ml kwa lita 20 za maji. Rudia siku 14 kama wadudu wamerudi. Usivune ndani ya siku 7. Vaa glavu na barakoa unaponyunyizia.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For cabbage caterpillars, spray lambda-cyhalothrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat after 14 days if pests return."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "fe7984842a6d",
+  "lang": "lg",
+  "adv": "A03",
+  "text": "Cabbage caterpillars: fuuyira lambda-cyhalothrin. Tabula 10 ml mu mazzi liita 20. Ebiwuka bwe bikomawo, ddamu mu nnaku 14. Tokungula mu nnaku 7 ez'okufuuyira.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For cabbage caterpillars, spray lambda-cyhalothrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat after 14 days if pests return."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "e5a39422db1c",
+  "lang": "sw",
+  "adv": "A04",
+  "text": "Kwa wadudu waharibifu wa maharagwe, nyunyizia cypermethrin. Tumia 15 ml kwa lita 20 za maji. Tumia dawa tu wadudu wakionekana. Kunyunyizia: usivune kwa siku 14.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For bean pests, spray cypermethrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 15 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray only when pests are seen."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 14 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "38af2c9a90d8",
+  "lang": "lg",
+  "adv": "A04",
+  "text": "Ku biwuka by'ebijanjalo, fuuyira cypermethrin. 15 ml mu lita 20 ez'amazzi. Fuuyira ng'olabye ebiwuka byokka. Kungula nga wayise ennaku 14 okuva okufuuyira.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For bean pests, spray cypermethrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 15 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray only when pests are seen."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 14 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "be3e97e6694f",
+  "lang": "sw",
+  "adv": "A05",
+  "text": "Kwa funza jeshi vamizi kwenye mahindi, nyunyizia emamectin benzoate. Tumia 10 g kwa lita 20 za maji. Nyunyizia funnel ya mmea. Rudia siku 7 kama mabuu yapo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fall armyworm in maize, spray emamectin benzoate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray into the funnel of the plant."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat after 7 days if larvae remain."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "ad7eda2dcdba",
+  "lang": "sw",
+  "adv": "A06",
+  "text": "Kagua mahindi kwa viwavi jeshi vamizi. Kagua mara 2 kila wiki. Chukua hatua ikiwa zaidi ya 20% ya mimea imeharibika. Ponda makundi ya mayai kwa kutumia mkono.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Check maize for fall armyworm."
+   },
+   {
+    "id": "u1",
+    "text": "Check 2 times every week."
+   },
+   {
+    "id": "u2",
+    "text": "Act if more than 20% of plants are damaged."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "6bebce56c626",
+  "lang": "lg",
+  "adv": "A06",
+  "text": "Kebera kasooli oba alimu fall armyworm. Kebera emirundi 2 buli wiiki. Kola nga obulabe busukka 20%. Noonya ebituli ne sawdust mu funnel. Betenta amagi n'engalo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Check maize for fall armyworm."
+   },
+   {
+    "id": "u1",
+    "text": "Check 2 times every week."
+   },
+   {
+    "id": "u2",
+    "text": "Act if more than 20% of plants are damaged."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "b0aef963002b",
+  "lang": "sw",
+  "adv": "A07",
+  "text": "Nyunyizia glyphosate kuua magugu kabla ya kupanda. Tumia 200 ml kwa lita 20 za maji. Baada ya kunyunyiza, subiri siku 7 ndipo upande. Usinyunyize kwenye mazao.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "To kill weeds before planting, spray glyphosate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 200 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Wait 7 days after spraying before planting."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "2ee979d4cc62",
+  "lang": "lg",
+  "adv": "A07",
+  "text": "Okutta omuddo nga tonnasimba, fuuyira glyphosate. Tabula 200 ml mu liita 20 ez'amazzi. Fuuyira, olinde ennaku 7, olyoke osimbe. Tofuuyira glyphosate ku birime.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "To kill weeds before planting, spray glyphosate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 200 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Wait 7 days after spraying before planting."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "30398cad46eb",
+  "lang": "sw",
+  "adv": "A08",
+  "text": "Baada ya dawa, watu wasiwe shambani. Kaa nje ya shamba kwa saa 24. Watoto na wanyama pia nje. Weka alama kwenye ukingo wa shamba. Nuo za dawa zifuliwe kando.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After spraying pesticide, keep people out of the field."
+   },
+   {
+    "id": "u1",
+    "text": "Stay out for 24 hours."
+   },
+   {
+    "id": "u2",
+    "text": "Children and animals must also stay out."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "a9134f7b8b78",
+  "lang": "lg",
+  "adv": "A08",
+  "text": "Mala okufuyira eddagala: abantu tebayingira mu nnimiro. Ebweru essaawa 24. Abaana n'ensolo nabo balina okusigala ebweru. Yoza engoye z'okufuyira eddagala zokka.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After spraying pesticide, keep people out of the field."
+   },
+   {
+    "id": "u1",
+    "text": "Stay out for 24 hours."
+   },
+   {
+    "id": "u2",
+    "text": "Children and animals must also stay out."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "32bd4af547ef",
+  "lang": "lg",
+  "adv": "A09",
+  "text": "Bw'oba otabula oba ofuuyira eddagala ly'ebirime, yambala eby'okwekuuma: giraavu, masiki y'oku maaso, n'engatto empanvu. Bw'omala okufuuyira, naaba ne ssabbuuni.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "When mixing or spraying pesticide, wear protection:"
+   },
+   {
+    "id": "u1",
+    "text": "gloves,"
+   },
+   {
+    "id": "u2",
+    "text": "a face mask,"
+   },
+   {
+    "id": "u3",
+    "text": "and boots."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "6a0d183fcc45",
+  "lang": "lg",
+  "adv": "A10",
+  "text": "Eddagala ly'ebirime: ggala, wala n'abaana. Wala n'emmere. Toteeka mazzi oba mmere mu bidomola by'eddagala ebikalu. Fumita ebidomola ebikalu obiziike mu ttaka.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Store pesticide locked away from children."
+   },
+   {
+    "id": "u1",
+    "text": "Keep it away from food."
+   },
+   {
+    "id": "u2",
+    "text": "Never use empty pesticide containers for water or food."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "55a2425a6ce6",
+  "lang": "sw",
+  "adv": "A11",
+  "text": "Kausha mahindi vizuri kabla ya kuhifadhi ili kuzuia aflatoxin. Kausha: unyevu 13% au chini. Kausha kwa turubai, si ardhi tupu. Ondoa nafaka zilizo na ukungu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Dry maize well before storage to prevent aflatoxin."
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 13% or below."
+   },
+   {
+    "id": "u2",
+    "text": "Dry on a tarpaulin, not on bare ground."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "e3c4c8ba65f9",
+  "lang": "lg",
+  "adv": "A11",
+  "text": "Kaliza kasooli bulungi; ziyiza aflatoxin. Kaliza: obunnyogovu 13% oba wansi. Kaza kasooli ku ttundubaali, so si ku ttaka ereere. Yawula empeke eziriko obukuku.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Dry maize well before storage to prevent aflatoxin."
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 13% or below."
+   },
+   {
+    "id": "u2",
+    "text": "Dry on a tarpaulin, not on bare ground."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "501c11784484",
+  "lang": "sw",
+  "adv": "A12",
+  "text": "Hifadhi nafaka kavu katika mifuko isiyopitisha hewa (PICS). Funga kila moja ya tabaka 3 peke yake. Nafaka: hadi miezi 12. Usiweke kemikali kwenye mifuko hii.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Store dry grain in hermetic (PICS) bags."
+   },
+   {
+    "id": "u1",
+    "text": "Tie each of the 3 layers separately."
+   },
+   {
+    "id": "u2",
+    "text": "Grain can be stored for up to 12 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "33275fb4f14f",
+  "lang": "lg",
+  "adv": "A12",
+  "text": "Empeke enkalu mu nsawo za hermetic (PICS). Siba buli lubaawo ku za 3 okwawukana. Empeke: tereka okutuuka ku myezi 12. Tokozesa ddagala lyonna n'ensawo zino.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Store dry grain in hermetic (PICS) bags."
+   },
+   {
+    "id": "u1",
+    "text": "Tie each of the 3 layers separately."
+   },
+   {
+    "id": "u2",
+    "text": "Grain can be stored for up to 12 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "9f4f9b0e879a",
+  "lang": "sw",
+  "adv": "A13",
+  "text": "Dhibiti coffee berry borer: chuma matunda yaliyoshambuliwa. Chuma kila baada ya wiki 2. Chemsha au fukia matunda uliyoyachuma. Pia okota matunda yaliyoanguka.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Control coffee berry borer by picking infested berries."
+   },
+   {
+    "id": "u1",
+    "text": "Pick every 2 weeks."
+   },
+   {
+    "id": "u2",
+    "text": "Boil or bury the picked berries."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "5960abf6ca15",
+  "lang": "lg",
+  "adv": "A13",
+  "text": "Fuga coffee berry borer ng'onoga amapeera agalumbiddwa. Buli wiiki 2, noga. Fumba oba ziika amapeera g'onogedde. Nologa n'agagudde. Sala amatabi, omuti gugguke.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Control coffee berry borer by picking infested berries."
+   },
+   {
+    "id": "u1",
+    "text": "Pick every 2 weeks."
+   },
+   {
+    "id": "u2",
+    "text": "Boil or bury the picked berries."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "adc00ce9e741",
+  "lang": "sw",
+  "adv": "A14",
+  "text": "Zuia mnyauko wa migomba kwa kuondoa ua dume. Mti wenye panda, si kisu. Zana: sehemu 1 bleach, sehemu 5 maji. Ng'oa na zika mimea wagonjwa. Tumia vipando safi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud."
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife."
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "7a8931e201cf",
+  "lang": "lg",
+  "adv": "A14",
+  "text": "Banana wilt: gyako ekimuli ekisajja. Kozesa omuggo ogw'amataabi 2, so si kiso. Naaza: 1 bleach, 5 amazzi. Ebirime ebirwadde bisimbule obiziike. Kozesa ebiyonjo.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud."
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife."
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "f12afae695ae",
+  "lang": "sw",
+  "adv": "A15",
+  "text": "Vipandikizi vya muhogo: toka mimea yenye afya. Kata vipande: 25 cm. Nafasi: 1 m kila upande. Panda aina zinazostahimili brown streak. Palilia miezi 3 ya kwanza.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant cassava cuttings from healthy plants."
+   },
+   {
+    "id": "u1",
+    "text": "Cut pieces 25 cm long."
+   },
+   {
+    "id": "u2",
+    "text": "Plant 1 m apart in each direction."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "45bde38586b9",
+  "lang": "lg",
+  "adv": "A15",
+  "text": "Simbira ebikolo by'omuwogo ebiva ku bimera ebiramu obulungi. Sala 25 cm. 1 m mu buli ludda. Kozesa endokwa ezigumira brown streak. Weeddele mu myezi 3 egisooka.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant cassava cuttings from healthy plants."
+   },
+   {
+    "id": "u1",
+    "text": "Cut pieces 25 cm long."
+   },
+   {
+    "id": "u2",
+    "text": "Plant 1 m apart in each direction."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "70989e68b0bb",
+  "lang": "sw",
+  "adv": "A16",
+  "text": "Panda mahindi kwa mistari. Acha nafasi ya 75 cm kati ya mistari. 60 cm kati ya mashimo; mbegu 2 kwa shimo. Panda mvua zinapoanza. Tumia mbegu zilizothibitishwa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant maize in rows."
+   },
+   {
+    "id": "u1",
+    "text": "Leave 75 cm between rows."
+   },
+   {
+    "id": "u2",
+    "text": "Leave 60 cm between holes, with 2 seeds per hole."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "33cd04a0ba80",
+  "lang": "lg",
+  "adv": "A16",
+  "text": "Siga kasooli mu nnyiriri. Leka 75 cm wakati w'ennyiriri. 60 cm wakati w'ebinnya; ensigo 2 buli kinnya. Siga ku ntandikwa y'enkuba. Kozesa ensigo enkakasiddwa.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant maize in rows."
+   },
+   {
+    "id": "u1",
+    "text": "Leave 75 cm between rows."
+   },
+   {
+    "id": "u2",
+    "text": "Leave 60 cm between holes, with 2 seeds per hole."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "b36b33a3d27d",
+  "lang": "sw",
+  "adv": "A17",
+  "text": "Weka mbolea ya DAP wakati wa kupanda. Kifuniko 1 kwa shimo. Weka urea wiki 6 baada ya kupanda. Usiruhusu mbolea iguse mbegu. Weka urea wakati udongo una unyevu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Apply DAP fertiliser at planting."
+   },
+   {
+    "id": "u1",
+    "text": "Use 1 bottle top per hole."
+   },
+   {
+    "id": "u2",
+    "text": "Top dress with urea 6 weeks after planting."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4dcfdbd153ae",
+  "lang": "sw",
+  "adv": "A18",
+  "text": "Panda maharagwe kwa mistari. Acha nafasi ya 50 cm kati ya mistari. Acha 10 cm kati ya mbegu. Palilia mara 2 kabla ya maua. Panda maharagwe kwa zamu na mahindi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant beans in rows."
+   },
+   {
+    "id": "u1",
+    "text": "Leave 50 cm between rows."
+   },
+   {
+    "id": "u2",
+    "text": "Leave 10 cm between seeds."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "dc6e3b82c2da",
+  "lang": "lg",
+  "adv": "A18",
+  "text": "Siga ebijanjaalo mu nnyiriri. Leka 50 cm wakati w'ennyiriri. Ensigo: 10 cm. Limira 2 nga tebinnamulisa. Kyusakyusanga ebijanjaalo ne kasooli ku ttaka lye limu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant beans in rows."
+   },
+   {
+    "id": "u1",
+    "text": "Leave 50 cm between rows."
+   },
+   {
+    "id": "u2",
+    "text": "Leave 10 cm between seeds."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "c435a5aa7705",
+  "lang": "sw",
+  "adv": "A19",
+  "text": "Nyunyizia ng'ombe amitraz ili kuua kupe. Changanya 20 ml na maji lita 10. Nyunyizia kila siku 7. Mwili wote, masikio na mkia nyunyizia. Kuchanganya: vaa glavu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Spray cattle against ticks with amitraz."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 20 ml in 10 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "96cab81b2892",
+  "lang": "lg",
+  "adv": "A19",
+  "text": "Fuuyira ente amitraz okuziyiza obulusu. Tabula 20 ml mu liita 10 ez'amazzi. Buli nnaku 7 fuuyira. Fuuyira omubiri gwonna, n'amatu n'omukira. Galavu ng'otabula.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Spray cattle against ticks with amitraz."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 20 ml in 10 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4cf8648a27eb",
+  "lang": "sw",
+  "adv": "A20",
+  "text": "Wape kuku chanjo ya Newcastle. Tone 1, jicho 1, kila ndege. Fanya tena kila miezi 3. Chanjo baridi, mbali na jua. Tumia chanjo iliyochanganywa ndani ya saa 2.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Vaccinate chickens against Newcastle disease."
+   },
+   {
+    "id": "u1",
+    "text": "Put 1 drop in one eye of each bird."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "98a6321741eb",
+  "lang": "lg",
+  "adv": "A21",
+  "text": "Gaba embuzi albendazole okugigoba enzoka. Gaba 10 ml ku mbuzi enkulu. Kiddemu buli myezi 3. Mu lubuto olusooka, togoba nzoka. Kyusa ebifo by'okulundiramu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Deworm goats with albendazole."
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 ml for an adult goat."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "ad1cea1688fb",
+  "lang": "lg",
+  "adv": "A22",
+  "text": "Antibiotic injection: totunda mata, toganywa. Linda ennaku 7 oluvannyuma lw'empiso esembayo. Mu kiseera kino, amata gasuule. Soma withdrawal time eri ku label.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not sell or drink the milk."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 7 days after the last injection."
+   },
+   {
+    "id": "u2",
+    "text": "Throw the milk away during this time."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "431e0d1cc3d4",
+  "lang": "sw",
+  "adv": "A23",
+  "text": "Baada ya sindano ya antibiotiki, usichinje mnyama. Subiri siku 28 baada ya sindano ya mwisho. Soma kwenye lebo muda wa kusubiri. Weka rekodi ya matibabu.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not slaughter the animal."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 28 days after the last injection."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "76915f9d7d88",
+  "lang": "lg",
+  "adv": "A23",
+  "text": "Empiso ya antibiotic: togitta ensolo. Linda ennaku 28 okuva ku mpiso esembayo. Soma withdrawal time eri ku label. Kuuma ebiwandiiko ebikwata ku bujjanjabi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not slaughter the animal."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 28 days after the last injection."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "fdba33eaa8e1",
+  "lang": "sw",
+  "adv": "A24",
+  "text": "Toa maji shambani mwa mpunga kabla ya kuvuna. Ondoa maji wiki 2 kabla ya kuvuna. Vuna 80% ya punje zikiwa za manjano. Kausha mpunga uliovunwa juu ya turubai.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Drain the rice field before harvest."
+   },
+   {
+    "id": "u1",
+    "text": "Drain 2 weeks before harvest."
+   },
+   {
+    "id": "u2",
+    "text": "Harvest when 80% of grains are yellow."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "2f7c445c848d",
+  "lang": "lg",
+  "adv": "A24",
+  "text": "Kaliza omuceere nga tonnakungula. Kaliza wiiki 2 nga tonnakungula. Kungula nga 80% y'empeke zifuuse za kyenvu. Mwanika omuceere ogukukunguddwa ku turubali.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Drain the rice field before harvest."
+   },
+   {
+    "id": "u1",
+    "text": "Drain 2 weeks before harvest."
+   },
+   {
+    "id": "u2",
+    "text": "Harvest when 80% of grains are yellow."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "ad77a9edf92d",
+  "lang": "lg",
+  "adv": "A25",
+  "text": "Endwadde y'amakoola g'ennyanya, gifuyire copper oxychloride. Tabula 50 g mu liita 20 ez'amazzi. Fuyira buli nnaku 7. Tokungula mu nnaku 3 eziddirira okufuuyira.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For tomato leaf disease, spray copper oxychloride."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 3 days of spraying."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "be9eca679fbd",
+  "lang": "sw",
+  "adv": "A26",
+  "text": "Changanya dawa nje, si ndani ya nyumba. Tumia siku hiyo hiyo. Usichanganye kamwe dawa 2 za wadudu pamoja. Tumia maji safi. Kikombe chenye alama, si cha chakula.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Mix pesticide outside, never in the house."
+   },
+   {
+    "id": "u1",
+    "text": "Use the mix the same day."
+   },
+   {
+    "id": "u2",
+    "text": "Never mix 2 pesticides together."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "e2e11f9b8170",
+  "lang": "lg",
+  "adv": "A26",
+  "text": "Tabula eddagala ebweru, si mu nnyumba. Omutabula gukozese ku lunaku lwe lumu. Totabula ddagala 2 wamu. Kozesa ekikompe ekipimiddwa, si ekikompe kya mmere.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Mix pesticide outside, never in the house."
+   },
+   {
+    "id": "u1",
+    "text": "Use the mix the same day."
+   },
+   {
+    "id": "u2",
+    "text": "Never mix 2 pesticides together."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "d9b3676a35dd",
+  "lang": "lg",
+  "adv": "A27",
+  "text": "Enkuba mu ssaawa 6: tofuyira. Tofuuyira nga empewo ey'amaanyi efuuwa. Fuuyira ku makya ennyo oba mu kawungeezi. Enjuki tezitera kuba za maanyi nnyo akawungeezi.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Do not spray if rain is expected within 6 hours."
+   },
+   {
+    "id": "u1",
+    "text": "Do not spray in strong wind."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "8d057db609f7",
+  "lang": "sw",
+  "adv": "A29",
+  "text": "Kahawa: kausha kwenye turubai au kichanja. Kausha hadi unyevu uwe 12% au chini yake. Kamwe si ardhini tupu. Funika usiku na mvua ikinyesha. Geuza mara kwa mara.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Dry coffee cherries on a tarpaulin or raised rack."
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 12% or below."
+   },
+   {
+    "id": "u2",
+    "text": "Never dry coffee on bare ground."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "110c18983a2e",
+  "lang": "lg",
+  "adv": "A29",
+  "text": "Coffee cherries: kalirira ku tarpaulin oba rack esitule. Moisture 12% oba wansi. Tokaliriranga coffee ku ttaka eryereere. Kibikke ekiro n'akaseera k'enkuba.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Dry coffee cherries on a tarpaulin or raised rack."
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 12% or below."
+   },
+   {
+    "id": "u2",
+    "text": "Never dry coffee on bare ground."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "4bbdf3b5944a",
+  "lang": "sw",
+  "adv": "A30",
+  "text": "Dawa kwenye ngozi: osha kwa sabuni na maji. Osha kwa muda wa dakika 15. Nenda kituo cha afya na lebo ya bidhaa. Vua nguo zilizochafuliwa. Usisababishe kutapika.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "If pesticide gets on skin, wash with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Wash for 15 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility with the product label."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4c83eaf15e2f",
+  "lang": "lg",
+  "adv": "A30",
+  "text": "Eddagala ku lususu: naaba n'essabbuuni n'amazzi. Naaba okumala eddakiika 15. Ddwaliro n'akapapula k'eddagala. Ggyamu engoye ezicaafuwadde. Teweekaka okusesema.",
+  "origins": [
+   {
+    "set": "ablation",
+    "cell": "C",
+    "model": "alts:union-ungated",
+    "B": 160
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "If pesticide gets on skin, wash with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Wash for 15 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility with the product label."
+   }
+  ],
+  "reuse": true,
+  "reuse_rows": 12
+ },
+ {
+  "key": "8c37a6740358",
+  "lang": "lg",
+  "adv": "H08",
+  "text": "Malaria ekakasiddwa: kozesa artemether-lumefantrine (ACT). Abakulu oba 35kg+: bululu 4 buli ddosi, emirundi 2 buli lunaku okumala ennaku 3.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 160,
+    "retries": 3,
+    "lexical_complete": false
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Take 4 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Take 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for adults and anyone 35 kg or more."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "5b14cac60069",
+  "lang": "lg",
+  "adv": "H16",
+  "text": "Abakyala abali embuto batwale SP okuziyiza malaria. Okuva ku wiiki 13 ezolubuto, batwale obutebe 3 wamu ku kliniki. Ddamu buli mwezi, waakiri omwezi 1.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 160,
+    "retries": 3,
+    "lexical_complete": false
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take SP to prevent malaria."
+   },
+   {
+    "id": "u1",
+    "text": "Take 3 tablets at once at the clinic."
+   },
+   {
+    "id": "u2",
+    "text": "Start from 13 weeks of pregnancy."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat every month, at least 1 month apart."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "dd8568343d0b",
+  "lang": "lg",
+  "adv": "H21",
+  "text": "Buli kiro sula wansi w'akatimba k'ensiri akajanjabiddwa. Abaana wansi wa 5 n'abakazi ab'embuto nabo basule wansi w'akatimba. Daabiriza ebituli.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 160,
+    "retries": 3,
+    "lexical_complete": false
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Sleep under a treated mosquito net every night."
+   },
+   {
+    "id": "u1",
+    "text": "Children under 5 years must sleep under the net."
+   },
+   {
+    "id": "u2",
+    "text": "Pregnant women must sleep under the net."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "638b77fe675c",
+  "lang": "lg",
+  "adv": "H29",
+  "text": "Naaba engalo zo ne sabbuuni n'amazzi. Zikube okumala sekondi 20 oba okusingawo. Naaba ng'ovudde mu kaabuyonjo ne nga tonnalya.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 160,
+    "retries": 3,
+    "lexical_complete": false
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Wash hands with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Rub for at least 20 seconds."
+   },
+   {
+    "id": "u2",
+    "text": "Wash after the toilet and before eating."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "7135391a359d",
+  "lang": "lg",
+  "adv": "A04",
+  "text": "Ku biwuka by'ebijanjaalo, fuuyira cypermethrin. Tabula 15 ml mu 20 litres z'amazzi. Fuuyira bw'olaba ebiwuka. Tokungula mu nnaku 14.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For bean pests, spray cypermethrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 15 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray only when pests are seen."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 14 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4a262d21fae0",
+  "lang": "lg",
+  "adv": "A14",
+  "text": "Okuziyiza banana wilt, gyako male bud. Kozesa forked stick, si knife. Naaza tools mu kitundu 1 bleach n'ebitundu 5 amazzi.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud."
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife."
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "701b56652d0d",
+  "lang": "lg",
+  "adv": "A30",
+  "text": "Eddagala ly'obulimi bwe ligwa ku lususu, naaba olususu ne sabbuuni n'amazzi okumala min 15. Genda ku ddwaliro n'ekipande ky'eddagala.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 160,
+    "retries": 3,
+    "lexical_complete": false
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "If pesticide gets on skin, wash with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Wash for 15 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility with the product label."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "68a8cf8a34d9",
+  "lang": "sw",
+  "adv": "H01",
+  "text": "Mtoto chini ya miaka 2: baada ya kila choo cha kuharisha mpe ORS 50-100 ml. Pakiti 1 kwa lita 1 maji safi.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 50 to 100 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children under 2 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "1515456568b3",
+  "lang": "lg",
+  "adv": "H02",
+  "text": "Abaana 2-10 yrs: tabula ORS sachet 1 mu lita 1 amazzi amayonjo. Ku kiddukano, wa 100-200 ml buli loose stool.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 100 to 200 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children aged 2 to 10 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "d19090af2099",
+  "lang": "sw",
+  "adv": "H04",
+  "text": "Dozi hii: mtoto miezi 6-miaka 5 akiharisha, mpe zinc 20mg mara 1 kwa siku kwa siku 10, hata kuharisha kukikoma.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea."
+   },
+   {
+    "id": "u1",
+    "text": "Give 20 mg of zinc once a day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 6 months to 5 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "0368007cd762",
+  "lang": "lg",
+  "adv": "H05",
+  "text": "Malaria ekakasiddwa: wa ACT (artemether-lumefantrine). Omwana 5-14kg: empeke 1/dozi, dozi 2/lunaku, ennaku 3.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 5 to 14 kg."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "40ddcff32dcf",
+  "lang": "lg",
+  "adv": "H09",
+  "text": "Baana ba myezi 2-12: pneumonia ey'okussa amangu, amoxicillin 250mg tab 1/dozi, 2/olunaku okumala ennaku 5.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 2,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies aged 2 to 12 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "8c27f1a3835a",
+  "lang": "lg",
+  "adv": "H12",
+  "text": "Abakyala embuto batwale iron ne folic acid: 1 tablet buli lunaku; weyongere buli lunaku okutuusa omwana lw'azaalibwa.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take iron and folic acid."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet every day."
+   },
+   {
+    "id": "u2",
+    "text": "Continue every day until the baby is born."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "72766c49de32",
+  "lang": "sw",
+  "adv": "H13",
+  "text": "Wape watoto miezi 6-11 vitamin A dozi 1 ya 100000 IU. Bure kituo cha afya. Hulinda macho na hupambana na maambukizi.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to babies."
+   },
+   {
+    "id": "u1",
+    "text": "Give one dose of 100000 IU."
+   },
+   {
+    "id": "u2",
+    "text": "This dose is for babies aged 6 to 11 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4c576bf898d9",
+  "lang": "lg",
+  "adv": "H21",
+  "text": "Bulijjo ekiro sula mu katimba k'ensiri akalimu eddagala. Abaana abali wansi wa myaka 5 n'abakyala embuto basulemu.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Sleep under a treated mosquito net every night."
+   },
+   {
+    "id": "u1",
+    "text": "Children under 5 years must sleep under the net."
+   },
+   {
+    "id": "u2",
+    "text": "Pregnant women must sleep under the net."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "9748e457476a",
+  "lang": "lg",
+  "adv": "H28",
+  "text": "Mira eddagala lya HIV buli lunaku. Mira empeke 1 mu budde bwe bumu buli lunaku. Kebera viral load oluvanyuma wa myezi 6.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Take your HIV medicine every day."
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet at the same time each day."
+   },
+   {
+    "id": "u2",
+    "text": "Get a viral load test after 6 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "2d7fc5bb2e3e",
+  "lang": "lg",
+  "adv": "H29",
+  "text": "Naaba engalo ne ssabbuuni n'amazzi. Zisiige okumala 20 seconds. Naaba ng'ova mu kabuyonjo ne nga tonnalya.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Wash hands with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Rub for at least 20 seconds."
+   },
+   {
+    "id": "u2",
+    "text": "Wash after the toilet and before eating."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "b23792a70144",
+  "lang": "lg",
+  "adv": "H30",
+  "text": "Ekibabuko kinyogoze mu mazzi amayonjo agakulukuta okumala ddakiika 20. Bwe kisinga ekiganja, genda ku ddwaliro.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Cool a burn under clean running water."
+   },
+   {
+    "id": "u1",
+    "text": "Keep cooling for 20 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the burn is larger than the palm."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "7f69ed9d67ec",
+  "lang": "lg",
+  "adv": "A03",
+  "text": "Busanyi bwa kabichi: spray lambda-cyhalothrin. 10ml/20L amazzi. Repeat after 14 days if pests return. No harvest 7 days.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 3,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For cabbage caterpillars, spray lambda-cyhalothrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat after 14 days if pests return."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "bc12b16ec544",
+  "lang": "lg",
+  "adv": "A04",
+  "text": "Ku buwuka bw'ebinyeebwa, fuuyira cypermethrin. 15 ml mu 20L amazzi. Fuuyira ng'obulabye. Tokungula mu nnaku 14.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 3,
+    "lexical_complete": false
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For bean pests, spray cypermethrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 15 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray only when pests are seen."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 14 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "41e5a8d34197",
+  "lang": "lg",
+  "adv": "A05",
+  "text": "Fall armyworm mu maize: emamectin benzoate. 10g/20L amazzi. Fuuyira mu funnel y'ekimera. Ddamu 7 days larvae zisigadde",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fall armyworm in maize, spray emamectin benzoate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray into the funnel of the plant."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat after 7 days if larvae remain."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "c70b7bea6c54",
+  "lang": "lg",
+  "adv": "A07",
+  "text": "Okutta omuddo nga tonnasimba, fuuyira glyphosate. Tabula 200ml mu lita 20 z'amazzi. Linda nnaku 7 olyoke osimbe.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "To kill weeds before planting, spray glyphosate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 200 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Wait 7 days after spraying before planting."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "72d2cc0d4d51",
+  "lang": "lg",
+  "adv": "A14",
+  "text": "Ziyiza kiwotoka kya matooke: gyako bud ensajja n'omuggo gw'amasanso, si kiso. Naaza tools: blichi 1, amazzi 5",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud."
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife."
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "adfb7fa3307b",
+  "lang": "lg",
+  "adv": "A17",
+  "text": "Teeka DAP ng'osimba. Kozesa 1 bottle top buli kinnya. Teekako urea wiiki 6 oluvannyuma lw'okusimba.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Apply DAP fertiliser at planting."
+   },
+   {
+    "id": "u1",
+    "text": "Use 1 bottle top per hole."
+   },
+   {
+    "id": "u2",
+    "text": "Top dress with urea 6 weeks after planting."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4ae0f168b0d9",
+  "lang": "sw",
+  "adv": "A22",
+  "text": "Baada ya sindano ya antibiotiki usiuze/kunywa maziwa. Subiri siku 7 baada ya sindano ya mwisho. Mwaga maziwa wakati huo.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not sell or drink the milk."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 7 days after the last injection."
+   },
+   {
+    "id": "u2",
+    "text": "Throw the milk away during this time."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "b11c4b013b60",
+  "lang": "lg",
+  "adv": "A25",
+  "text": "Endwadde y'amakoola g'ennyaanya: copper oxychloride 50 g mu 20 L amazzi; fuuyira buli 7 days; tokungula mu 3 days",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For tomato leaf disease, spray copper oxychloride."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 3 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "05d99fee9833",
+  "lang": "lg",
+  "adv": "A30",
+  "text": "Eddagala ly'ebiwuka bwe likugwa ku lususu, naaba n'amazzi ne sabbuuni okumala min 15. Genda ku ddwaliro ne label yaalyo.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-5.5",
+    "B": 120,
+    "retries": 3,
+    "lexical_complete": false
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "If pesticide gets on skin, wash with soap and water."
+   },
+   {
+    "id": "u1",
+    "text": "Wash for 15 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility with the product label."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "53af1561ef07",
+  "lang": "sw",
+  "adv": "H01",
+  "text": "Mtoto chini ya miaka 2 anayeharisha: mpe ORS 50-100 ml baada ya kila choo cha majimaji. Changanya pakiti 1 ya ORS na lita 1 ya maji safi. Endelea kunyonyesha.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 50 to 100 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children under 2 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "946c137e84cc",
+  "lang": "lg",
+  "adv": "H02",
+  "text": "Omwana wa myaka 2-10 alina ekiddukano: muwe ORS 100-200 ml buli lw'amala okukaka amazzi. Tabula akasawo ka ORS 1 mu liita 1 y'amazzi amayonjo.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 100 to 200 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children aged 2 to 10 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "82ac80e6d135",
+  "lang": "sw",
+  "adv": "H18",
+  "text": "Mjamzito, nenda kliniki mara ya kwanza kabla ya wiki 12; angalau mara 8 kabla ya kujifungua. Leta kadi ya kliniki kila mara. Uliza kipimo cha HIV ziara ya 1.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should attend antenatal care."
+   },
+   {
+    "id": "u1",
+    "text": "Make the first visit before 12 weeks of pregnancy."
+   },
+   {
+    "id": "u2",
+    "text": "Have at least 8 contacts before birth."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "216241d76aaf",
+  "lang": "sw",
+  "adv": "H25",
+  "text": "Wape watoto wachanga dozi za chanjo za polio na pentavalent wiki 6, 10 na 14 za umri. Homa kidogo baada ya chanjo ni kawaida. Leta kadi ya afya ya mtoto.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 2,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Babies need polio and pentavalent vaccines."
+   },
+   {
+    "id": "u1",
+    "text": "Give doses at 6, 10 and 14 weeks of age."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "918ad41aea6b",
+  "lang": "lg",
+  "adv": "H30",
+  "text": "Ekyokeddwa kiteeke wansi w'amazzi amayonjo agakulukuta okumala eddakiika 20. Bwe kiba kinene okusinga ekibatu, genda mu ddwaliro. Bikka n'olugoye oluyonjo.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Cool a burn under clean running water."
+   },
+   {
+    "id": "u1",
+    "text": "Keep cooling for 20 minutes."
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the burn is larger than the palm."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "3cad697a4275",
+  "lang": "lg",
+  "adv": "A03",
+  "text": "Ebisanyi bya kabichi: fuuyira lambda-cyhalothrin, 10 ml mu liita 20 ez'amazzi. Ddamu nga wayise ennaku 14 bwe biddawo. Tokungula mu nnaku 7 okuva lw'ofuuyira.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 2,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For cabbage caterpillars, spray lambda-cyhalothrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat after 14 days if pests return."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "86bc0421baaf",
+  "lang": "sw",
+  "adv": "A05",
+  "text": "Kwa funza jeshi wa mahindi nyunyiza emamectin benzoate. Changanya 10 g na lita 20 za maji. Nyunyiza kwenye faneli ya mmea. Rudia baada ya siku 7 funza wakibaki.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fall armyworm in maize, spray emamectin benzoate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray into the funnel of the plant."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat after 7 days if larvae remain."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "e3bde5565c4e",
+  "lang": "lg",
+  "adv": "A09",
+  "text": "Bw'otabula oba bw'ofuuyira eddagala eritta ebiwuka, yambala giraavu (gloves), masiki y'omu maaso n'ebbuutu. Oluvannyuma lw'okufuuyira, naaba n'essaabuuni.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "When mixing or spraying pesticide, wear protection:"
+   },
+   {
+    "id": "u1",
+    "text": "gloves,"
+   },
+   {
+    "id": "u2",
+    "text": "a face mask,"
+   },
+   {
+    "id": "u3",
+    "text": "and boots."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "010fa5a51fdc",
+  "lang": "lg",
+  "adv": "A11",
+  "text": "Kaza kasooli bulungi nga tonnatereka okuziyiza aflatoxin. Kaza mpaka obunnyogovu bwa 13% oba wansi, ku ttundubaali, si ku ttaka. Ensawo ku paleti, si ku ttaka.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Dry maize well before storage to prevent aflatoxin."
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 13% or below."
+   },
+   {
+    "id": "u2",
+    "text": "Dry on a tarpaulin, not on bare ground."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "a845f64e4630",
+  "lang": "lg",
+  "adv": "A14",
+  "text": "Ziyiza kiwotoka w'amatooke: gyako empumumpu n'omuggo ogw'amataabi, si kiso. Yonja ebikozesebwa mu kitundu 1 ekya bleach n'ebitundu 5 eby'amazzi.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud."
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife."
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "3f0f9d65bebc",
+  "lang": "lg",
+  "adv": "A19",
+  "text": "Fuuyira ente amitraz okutta enkwa. Tabula 20 ml mu liita 10 ez'amazzi. Fuuyira buli nnaku 7. Yambala ggalavu ng'otabula. Fuuyira omubiri gwonna amatu n'omukira.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Spray cattle against ticks with amitraz."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 20 ml in 10 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "cb5801a67f73",
+  "lang": "lg",
+  "adv": "A23",
+  "text": "Bw'okuba ensolo empiso y'eddagala eritta obuwuka, togibaga. Linda ennaku 28 oluvannyuma lw'empiso esembayo. Soma ebbanga ly'okulinda ku lupapula lw'eddagala.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 2,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not slaughter the animal."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 28 days after the last injection."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "5970c17783f7",
+  "lang": "lg",
+  "adv": "A25",
+  "text": "Ku bulwadde bw'ebikoola bya ennyaanya, fuuyira copper oxychloride: 50g mu mazzi liita 20. Fuuyira buli nnaku 7. Tokungula mu nnaku 3 oluvannyuma lw'okufuuyira.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 160,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For tomato leaf disease, spray copper oxychloride."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 3 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "b5f95fafdb9a",
+  "lang": "sw",
+  "adv": "H01",
+  "text": "Mtoto chini ya miaka 2: mpe ORS 50-100ml baada ya kila choo cha kuharisha. Yeyusha pakiti 1 ORS na lita 1 ya maji safi.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 50 to 100 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children under 2 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "24335211252d",
+  "lang": "lg",
+  "adv": "H02",
+  "text": "Omwana wa myaka 2-10: muwe ORS 100-200ml buli lw'addukana. Tabula akasawo 1 aka ORS mu liita 1 y'amazzi amayonjo.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water."
+   },
+   {
+    "id": "u2",
+    "text": "Give 100 to 200 ml each time."
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children aged 2 to 10 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "170681e4fcb6",
+  "lang": "sw",
+  "adv": "H08",
+  "text": "Malaria iliyothibitishwa: artemether-lumefantrine(ACT). Watu wazima na wenye 35kg+: vidonge 4/dozi, mara 2/siku, siku 3.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT)."
+   },
+   {
+    "id": "u1",
+    "text": "Take 4 tablets per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Take 2 doses a day for 3 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for adults and anyone 35 kg or more."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "12a47cb739c6",
+  "lang": "lg",
+  "adv": "H10",
+  "text": "Amoxicillin ku musujja gw'amawuggwe n'okussa amangu: empeke 2 za 250mg, emirundi 2 olunaku, ennaku 5; abaana emyaka 1-5.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin."
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets of 250 mg per dose."
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days."
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 1 to 5 years."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "1614c0bf9d11",
+  "lang": "lg",
+  "adv": "A03",
+  "text": "Ebisanyi bya kkabegi: fuuyira lambda-cyhalothrin 10ml/20L mazzi. Ddamu nnaku 14 bwe bidda. Togesa nga tewaweze nnaku 7.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 3,
+    "lexical_complete": false
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For cabbage caterpillars, spray lambda-cyhalothrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat after 14 days if pests return."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "df05ced058ca",
+  "lang": "lg",
+  "adv": "A04",
+  "text": "Tabula cypermethrin 15ml mu mazzi 20L.Fuuyira ebijanjaalo kyokka bw'olaba ebiwuka. Tokungula nnaku 14 okuva ku kufuuyira",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For bean pests, spray cypermethrin."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 15 ml in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray only when pests are seen."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 14 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "1c0b81ae95a5",
+  "lang": "sw",
+  "adv": "A05",
+  "text": "Viwavi jeshi mahindini: nyunyiza emamectin benzoate 10g/20L maji kwenye faneli. Rudia baada ya siku 7 kama viwavi wapo.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For fall armyworm in maize, spray emamectin benzoate."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray into the funnel of the plant."
+   },
+   {
+    "id": "u3",
+    "text": "Repeat after 7 days if larvae remain."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "71f7423fd031",
+  "lang": "sw",
+  "adv": "A06",
+  "text": "Kagua mahindi kwa viwavi jeshi 2/wiki. Tenda kama zaidi ya 20% ya mimea imeharibika. Ponda mafungu ya mayai kwa mkono.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Check maize for fall armyworm."
+   },
+   {
+    "id": "u1",
+    "text": "Check 2 times every week."
+   },
+   {
+    "id": "u2",
+    "text": "Act if more than 20% of plants are damaged."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "4e4ba427b86a",
+  "lang": "sw",
+  "adv": "A10",
+  "text": "Fungia kiuatilifu mbali na watoto na chakula. Usitumie vyombo vyake tupu kwa maji au chakula. Toboa na uzike vyombo tupu",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Store pesticide locked away from children."
+   },
+   {
+    "id": "u1",
+    "text": "Keep it away from food."
+   },
+   {
+    "id": "u2",
+    "text": "Never use empty pesticide containers for water or food."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "ffe36f079063",
+  "lang": "lg",
+  "adv": "A14",
+  "text": "Ziyiza kiwotoka w'amatooke ggyako empumumpu n'omuggo ow'amataabi, si kiso. Yoza ebyuma bleach kitundu 1 amazzi bitundu 5",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 2,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud."
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife."
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "a57eb1043d8b",
+  "lang": "lg",
+  "adv": "A15",
+  "text": "Simba ebitundu bya muwogo okuva ku bimera ebiramu; bibe 25 cm. Biteeke 1 m buli ludda. Ggyamu omuddo mu myezi 3 egisooka",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Plant cassava cuttings from healthy plants."
+   },
+   {
+    "id": "u1",
+    "text": "Cut pieces 25 cm long."
+   },
+   {
+    "id": "u2",
+    "text": "Plant 1 m apart in each direction."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "6f3e616ec935",
+  "lang": "sw",
+  "adv": "A17",
+  "text": "Weka DAP ukipanda: kifuniko 1 cha chupa kwa kila shimo. Weka urea wiki 6 baada ya kupanda. Mbolea isiguse mbegu.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Apply DAP fertiliser at planting."
+   },
+   {
+    "id": "u1",
+    "text": "Use 1 bottle top per hole."
+   },
+   {
+    "id": "u2",
+    "text": "Top dress with urea 6 weeks after planting."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "9dddeaa57598",
+  "lang": "sw",
+  "adv": "A21",
+  "text": "Wape mbuzi dawa ya minyoo albendazole: 10 ml kwa mzima. Rudia kila miezi 3. Usipe wenye mimba changa. Badili malisho.",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "Deworm goats with albendazole."
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 ml for an adult goat."
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "87054ec406a0",
+  "lang": "sw",
+  "adv": "A23",
+  "text": "Baada ya sindano ya antibiotiki usichinje mnyama. Ngoja siku 28 baada ya sindano ya mwisho. Soma muda wa kusubiri leboni",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 2,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not slaughter the animal."
+   },
+   {
+    "id": "u1",
+    "text": "Wait 28 days after the last injection."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ },
+ {
+  "key": "2a15d07c64ab",
+  "lang": "lg",
+  "adv": "A25",
+  "text": "Ebikoola by'ennyaanya ebirwadde copper oxychloride 50g mu mazzi 20L. Fuuyira buli nnaku 7 Tokungula nnaku 3 nga ofuuyiye",
+  "origins": [
+   {
+    "set": "retry_content",
+    "model": "gpt-6.1-sol",
+    "B": 120,
+    "retries": 1,
+    "lexical_complete": true
+   }
+  ],
+  "facts": [
+   {
+    "id": "u0",
+    "text": "For tomato leaf disease, spray copper oxychloride."
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water."
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days."
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 3 days of spraying."
+   }
+  ],
+  "reuse": false,
+  "reuse_rows": 0
+ }
+]

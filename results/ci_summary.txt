@@ -1,0 +1,20 @@
+160 Exact vs GPT-6.1-sol prompt          silent failure     +0 [+0, +0] (n.s.) | +0 [+0, +0] (n.s.) | -8 [-15, -2]
+160 Exact vs GPT-5.5 prompt              silent failure     -2 [-5, +0] (n.s.) | +0 [+0, +0] (n.s.) | -12 [-20, -5]
+160 Exact vs Gemma 3 4B prompt           silent failure     -8 [-15, -2] | -67 [-78, -55] | -72 [-83, -60]
+160 Exact vs Qwen3.5 4B prompt           silent failure     -3 [-8, +0] (n.s.) | -58 [-70, -47] | -75 [-85, -63]
+160 GPT-6-luna retry vs prompt           silent failure     +2 [+0, +5] (n.s.) | +3 [+0, +8] (n.s.) | +27 [+17, +38]
+160 Exact vs Greedy                      optional coverage  +0.19 [+0.09, +0.29] | +0.38 [+0.27, +0.48] | +0.26 [+0.16, +0.37]
+160 Exact vs GPT-6.1-sol prompt          optional coverage  -0.10 [-0.20, -0.02] | +0.04 [-0.05, +0.14] (n.s.) | +0.09 [-0.02, +0.20] (n.s.)
+160 GPT-6.1-sol vs GPT-5.5 prompt        complete           +2 [+0, +5] (n.s.) | +0 [+0, +0] (n.s.) | +3 [-7, +13] (n.s.)
+160 GPT-6-astra vs GPT-6.1-sol prompt    complete           +0 [+0, +0] (n.s.) | -2 [-5, +0] (n.s.) | +3 [-3, +10] (n.s.)
+120 Hybrid vs prompt, GPT-5.5            silent failure     -2 [-5, +0] (n.s.) | -3 [-8, +0] (n.s.) | -20 [-30, -10]
+120 Hybrid vs prompt, GPT-5.5            complete           -5 [-12, +0] (n.s.) | +2 [+0, +5] (n.s.) | +12 [+3, +22]
+120 Hybrid vs exact, GPT-5.5             complete           +20 [+10, +30] | +35 [+23, +47] | +17 [+8, +27]
+main-table 'complete' 95% CI half-width: median 2.5 pts, max 13.3 pts
+McNemar exact, 160, Exact vs GPT-6.1-sol prompt, silent, en: A<B on 0, A>B on 0 advisories, p=1.0000
+McNemar exact, 160, Exact vs GPT-6.1-sol prompt, silent, sw: A<B on 0, A>B on 0 advisories, p=1.0000
+McNemar exact, 160, Exact vs GPT-6.1-sol prompt, silent, lg: A<B on 5, A>B on 0 advisories, p=0.0625
+McNemar exact, 160, Exact vs GPT-5.5 prompt, silent, en: A<B on 1, A>B on 0 advisories, p=1.0000
+McNemar exact, 160, Exact vs GPT-5.5 prompt, silent, sw: A<B on 0, A>B on 0 advisories, p=1.0000
+McNemar exact, 160, Exact vs GPT-5.5 prompt, silent, lg: A<B on 7, A>B on 0 advisories, p=0.0156
+exact binomial 95% upper bound for 0/60: 5.96%; for 0/57: 6.27%; 0/59: 6.06%

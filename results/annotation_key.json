@@ -1,0 +1,1781 @@
+{
+ "lg": {
+  "M001": {
+   "system": "gpt-6.1-sol",
+   "adv": "H16",
+   "part": "A"
+  },
+  "M002": {
+   "system": "gpt-6.1-sol",
+   "adv": "H13",
+   "part": "A"
+  },
+  "M003": {
+   "system": "audit",
+   "adv": "H16",
+   "label": "true_error",
+   "part": "A"
+  },
+  "M004": {
+   "system": "gpt-6.1-sol",
+   "adv": "H30",
+   "part": "A"
+  },
+  "M005": {
+   "system": "exact-gated",
+   "adv": "H04",
+   "part": "A"
+  },
+  "M006": {
+   "system": "exact-gated",
+   "adv": "H30",
+   "part": "A"
+  },
+  "M007": {
+   "system": "gpt-6.1-sol",
+   "adv": "A05",
+   "part": "A"
+  },
+  "M008": {
+   "system": "gpt-6.1-sol",
+   "adv": "H10",
+   "part": "A"
+  },
+  "M009": {
+   "system": "audit",
+   "adv": "A17",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M010": {
+   "system": "exact-gated",
+   "adv": "H07",
+   "part": "A"
+  },
+  "M011": {
+   "system": "exact-gated",
+   "adv": "H21",
+   "part": "A"
+  },
+  "M012": {
+   "system": "audit",
+   "adv": "A15",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M013": {
+   "system": "exact-gated",
+   "adv": "H02",
+   "part": "A"
+  },
+  "M014": {
+   "system": "exact-gated",
+   "adv": "A15",
+   "part": "A"
+  },
+  "M015": {
+   "system": "exact-gated",
+   "adv": "A05",
+   "part": "A"
+  },
+  "M016": {
+   "system": "gpt-6.1-sol",
+   "adv": "A12",
+   "part": "A"
+  },
+  "M017": {
+   "system": "gpt-6.1-sol",
+   "adv": "A14",
+   "part": "A"
+  },
+  "M018": {
+   "system": "exact-gated",
+   "adv": "A04",
+   "part": "A"
+  },
+  "M019": {
+   "system": "audit",
+   "adv": "A28",
+   "label": "true_error",
+   "part": "A"
+  },
+  "M020": {
+   "system": "exact-gated",
+   "adv": "H14",
+   "part": "A"
+  },
+  "M021": {
+   "system": "exact-gated",
+   "adv": "H05",
+   "part": "A"
+  },
+  "M022": {
+   "system": "exact-gated",
+   "adv": "A09",
+   "part": "A"
+  },
+  "M023": {
+   "system": "gpt-6.1-sol",
+   "adv": "A29",
+   "part": "A"
+  },
+  "M024": {
+   "system": "audit",
+   "adv": "H15",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M025": {
+   "system": "exact-gated",
+   "adv": "H01",
+   "part": "A"
+  },
+  "M026": {
+   "system": "gpt-6.1-sol",
+   "adv": "H08",
+   "part": "A"
+  },
+  "M027": {
+   "system": "exact-gated",
+   "adv": "A14",
+   "part": "A"
+  },
+  "M028": {
+   "system": "gpt-6.1-sol",
+   "adv": "A06",
+   "part": "A"
+  },
+  "M029": {
+   "system": "gpt-6.1-sol",
+   "adv": "H27",
+   "part": "A"
+  },
+  "M030": {
+   "system": "gpt-6.1-sol",
+   "adv": "A04",
+   "part": "A"
+  },
+  "M031": {
+   "system": "audit",
+   "adv": "H24",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M032": {
+   "system": "gpt-6.1-sol",
+   "adv": "H12",
+   "part": "A"
+  },
+  "M033": {
+   "system": "audit",
+   "adv": "H24",
+   "label": "true_error",
+   "part": "A"
+  },
+  "M034": {
+   "system": "gpt-6.1-sol",
+   "adv": "H14",
+   "part": "A"
+  },
+  "M035": {
+   "system": "exact-gated",
+   "adv": "A23",
+   "part": "A"
+  },
+  "M036": {
+   "system": "exact-gated",
+   "adv": "A24",
+   "part": "A"
+  },
+  "M037": {
+   "system": "gpt-6.1-sol",
+   "adv": "A19",
+   "part": "A"
+  },
+  "M038": {
+   "system": "exact-gated",
+   "adv": "A07",
+   "part": "A"
+  },
+  "M039": {
+   "system": "gpt-6.1-sol",
+   "adv": "A08",
+   "part": "A"
+  },
+  "M040": {
+   "system": "exact-gated",
+   "adv": "H29",
+   "part": "A"
+  },
+  "M041": {
+   "system": "audit",
+   "adv": "A08",
+   "label": "true_error",
+   "part": "A"
+  },
+  "M042": {
+   "system": "gpt-6.1-sol",
+   "adv": "A11",
+   "part": "A"
+  },
+  "M043": {
+   "system": "audit",
+   "adv": "H02",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M044": {
+   "system": "exact-gated",
+   "adv": "A28",
+   "part": "A"
+  },
+  "M045": {
+   "system": "gpt-6.1-sol",
+   "adv": "A16",
+   "part": "A"
+  },
+  "M046": {
+   "system": "gpt-6.1-sol",
+   "adv": "H25",
+   "part": "A"
+  },
+  "M047": {
+   "system": "exact-gated",
+   "adv": "H26",
+   "part": "A"
+  },
+  "M048": {
+   "system": "gpt-6.1-sol",
+   "adv": "A20",
+   "part": "A"
+  },
+  "M049": {
+   "system": "exact-gated",
+   "adv": "A20",
+   "part": "A"
+  },
+  "M050": {
+   "system": "audit",
+   "adv": "H21",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M051": {
+   "system": "gpt-6.1-sol",
+   "adv": "H19",
+   "part": "A"
+  },
+  "M052": {
+   "system": "exact-gated",
+   "adv": "H28",
+   "part": "A"
+  },
+  "M053": {
+   "system": "gpt-6.1-sol",
+   "adv": "H23",
+   "part": "A"
+  },
+  "M054": {
+   "system": "gpt-6.1-sol",
+   "adv": "A01",
+   "part": "A"
+  },
+  "M055": {
+   "system": "gpt-6.1-sol",
+   "adv": "A17",
+   "part": "A"
+  },
+  "M056": {
+   "system": "exact-gated",
+   "adv": "A18",
+   "part": "A"
+  },
+  "M057": {
+   "system": "gpt-6.1-sol",
+   "adv": "H03",
+   "part": "A"
+  },
+  "M058": {
+   "system": "exact-gated",
+   "adv": "H03",
+   "part": "A"
+  },
+  "M059": {
+   "system": "audit",
+   "adv": "A15",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M060": {
+   "system": "exact-gated",
+   "adv": "A22",
+   "part": "A"
+  },
+  "M061": {
+   "system": "audit",
+   "adv": "H12",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M062": {
+   "system": "gpt-6.1-sol",
+   "adv": "A24",
+   "part": "A"
+  },
+  "M063": {
+   "system": "exact-gated",
+   "adv": "A12",
+   "part": "A"
+  },
+  "M064": {
+   "system": "exact-gated",
+   "adv": "H08",
+   "part": "A"
+  },
+  "M065": {
+   "system": "gpt-6.1-sol",
+   "adv": "H28",
+   "part": "A"
+  },
+  "M066": {
+   "system": "gpt-6.1-sol",
+   "adv": "H04",
+   "part": "A"
+  },
+  "M067": {
+   "system": "exact-gated",
+   "adv": "H09",
+   "part": "A"
+  },
+  "M068": {
+   "system": "gpt-6.1-sol",
+   "adv": "H02",
+   "part": "A"
+  },
+  "M069": {
+   "system": "gpt-6.1-sol",
+   "adv": "A28",
+   "part": "A"
+  },
+  "M070": {
+   "system": "gpt-6.1-sol",
+   "adv": "H20",
+   "part": "A"
+  },
+  "M071": {
+   "system": "exact-gated",
+   "adv": "A17",
+   "part": "A"
+  },
+  "M072": {
+   "system": "gpt-6.1-sol",
+   "adv": "A02",
+   "part": "A"
+  },
+  "M073": {
+   "system": "audit",
+   "adv": "A18",
+   "label": "true_error",
+   "part": "A"
+  },
+  "M074": {
+   "system": "exact-gated",
+   "adv": "A13",
+   "part": "A"
+  },
+  "M075": {
+   "system": "audit",
+   "adv": "A04",
+   "label": "true_error",
+   "part": "A"
+  },
+  "M076": {
+   "system": "gpt-6.1-sol",
+   "adv": "H15",
+   "part": "A"
+  },
+  "M077": {
+   "system": "gpt-6.1-sol",
+   "adv": "H29",
+   "part": "A"
+  },
+  "M078": {
+   "system": "exact-gated",
+   "adv": "H06",
+   "part": "A"
+  },
+  "M079": {
+   "system": "gpt-6.1-sol",
+   "adv": "A18",
+   "part": "A"
+  },
+  "M080": {
+   "system": "gpt-6.1-sol",
+   "adv": "H06",
+   "part": "A"
+  },
+  "M081": {
+   "system": "exact-gated",
+   "adv": "H20",
+   "part": "A"
+  },
+  "M082": {
+   "system": "gpt-6.1-sol",
+   "adv": "A27",
+   "part": "A"
+  },
+  "M083": {
+   "system": "gpt-6.1-sol",
+   "adv": "A10",
+   "part": "A"
+  },
+  "M084": {
+   "system": "exact-gated",
+   "adv": "H22",
+   "part": "A"
+  },
+  "M085": {
+   "system": "exact-gated",
+   "adv": "A26",
+   "part": "A"
+  },
+  "M086": {
+   "system": "gpt-6.1-sol",
+   "adv": "H09",
+   "part": "A"
+  },
+  "M087": {
+   "system": "audit",
+   "adv": "H16",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M088": {
+   "system": "gpt-6.1-sol",
+   "adv": "H21",
+   "part": "A"
+  },
+  "M089": {
+   "system": "exact-gated",
+   "adv": "A16",
+   "part": "A"
+  },
+  "M090": {
+   "system": "gpt-6.1-sol",
+   "adv": "A26",
+   "part": "A"
+  },
+  "M091": {
+   "system": "gpt-6.1-sol",
+   "adv": "H07",
+   "part": "A"
+  },
+  "M092": {
+   "system": "gpt-6.1-sol",
+   "adv": "H11",
+   "part": "A"
+  },
+  "M093": {
+   "system": "audit",
+   "adv": "A28",
+   "label": "true_error",
+   "part": "A"
+  },
+  "M094": {
+   "system": "gpt-6.1-sol",
+   "adv": "H17",
+   "part": "A"
+  },
+  "M095": {
+   "system": "exact-gated",
+   "adv": "H11",
+   "part": "A"
+  },
+  "M096": {
+   "system": "audit",
+   "adv": "A25",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M097": {
+   "system": "gpt-6.1-sol",
+   "adv": "A13",
+   "part": "A"
+  },
+  "M098": {
+   "system": "gpt-6.1-sol",
+   "adv": "A03",
+   "part": "A"
+  },
+  "M099": {
+   "system": "gpt-6.1-sol",
+   "adv": "A30",
+   "part": "A"
+  },
+  "M100": {
+   "system": "audit",
+   "adv": "A15",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M101": {
+   "system": "gpt-6.1-sol",
+   "adv": "H24",
+   "part": "A"
+  },
+  "M102": {
+   "system": "gpt-6.1-sol",
+   "adv": "A23",
+   "part": "A"
+  },
+  "M103": {
+   "system": "audit",
+   "adv": "H01",
+   "label": "uncertain",
+   "part": "A"
+  },
+  "M104": {
+   "system": "exact-gated",
+   "adv": "A25",
+   "part": "A"
+  },
+  "M105": {
+   "system": "exact-gated",
+   "adv": "H17",
+   "part": "A"
+  },
+  "M106": {
+   "system": "gpt-6.1-sol",
+   "adv": "A09",
+   "part": "A"
+  },
+  "M107": {
+   "system": "exact-gated",
+   "adv": "A21",
+   "part": "A"
+  },
+  "M108": {
+   "system": "exact-gated",
+   "adv": "H27",
+   "part": "A"
+  },
+  "M109": {
+   "system": "exact-gated",
+   "adv": "A19",
+   "part": "A"
+  },
+  "M110": {
+   "system": "gpt-6.1-sol",
+   "adv": "H22",
+   "part": "A"
+  },
+  "M111": {
+   "system": "exact-gated",
+   "adv": "A01",
+   "part": "A"
+  },
+  "M112": {
+   "system": "exact-gated",
+   "adv": "A08",
+   "part": "A"
+  },
+  "M113": {
+   "system": "gpt-6.1-sol",
+   "adv": "H18",
+   "part": "A"
+  },
+  "M114": {
+   "system": "exact-gated",
+   "adv": "A06",
+   "part": "A"
+  },
+  "M115": {
+   "system": "exact-gated",
+   "adv": "H12",
+   "part": "A"
+  },
+  "M116": {
+   "system": "exact-gated",
+   "adv": "A30",
+   "part": "A"
+  },
+  "M117": {
+   "system": "gpt-6.1-sol",
+   "adv": "H01",
+   "part": "A"
+  },
+  "M118": {
+   "system": "exact-gated",
+   "adv": "A02",
+   "part": "A"
+  },
+  "M119": {
+   "system": "exact-gated",
+   "adv": "H16",
+   "part": "A"
+  },
+  "M120": {
+   "system": "gpt-6.1-sol",
+   "adv": "A22",
+   "part": "A"
+  },
+  "M121": {
+   "system": "exact-gated",
+   "adv": "H24",
+   "part": "A"
+  },
+  "M122": {
+   "system": "gpt-6.1-sol",
+   "adv": "H05",
+   "part": "A"
+  },
+  "M123": {
+   "system": "exact-gated",
+   "adv": "H18",
+   "part": "A"
+  },
+  "M124": {
+   "system": "gpt-6.1-sol",
+   "adv": "A21",
+   "part": "A"
+  },
+  "M125": {
+   "system": "gpt-6.1-sol",
+   "adv": "A25",
+   "part": "A"
+  },
+  "M126": {
+   "system": "exact-gated",
+   "adv": "H23",
+   "part": "A"
+  },
+  "M127": {
+   "system": "exact-gated",
+   "adv": "H10",
+   "part": "A"
+  },
+  "M128": {
+   "system": "exact-gated",
+   "adv": "A27",
+   "part": "A"
+  },
+  "M129": {
+   "system": "audit",
+   "adv": "H09",
+   "label": "true_error",
+   "part": "A"
+  },
+  "M130": {
+   "system": "exact-gated",
+   "adv": "H15",
+   "part": "A"
+  },
+  "M131": {
+   "system": "gpt-6.1-sol",
+   "adv": "A07",
+   "part": "A"
+  },
+  "M132": {
+   "system": "exact-gated",
+   "adv": "H25",
+   "part": "A"
+  },
+  "M133": {
+   "system": "exact-gated",
+   "adv": "H19",
+   "part": "A"
+  },
+  "M134": {
+   "system": "exact-gated",
+   "adv": "H13",
+   "part": "A"
+  },
+  "M135": {
+   "system": "gpt-6.1-sol",
+   "adv": "A15",
+   "part": "A"
+  },
+  "M136": {
+   "system": "exact-gated",
+   "adv": "A11",
+   "part": "A"
+  },
+  "M137": {
+   "system": "gpt-6.1-sol",
+   "adv": "H26",
+   "part": "A"
+  },
+  "M138": {
+   "system": "exact-ungated",
+   "adv": "A07",
+   "part": "B"
+  },
+  "M139": {
+   "system": "exact-ungated",
+   "adv": "H08",
+   "part": "B"
+  },
+  "M140": {
+   "system": "exact-ungated",
+   "adv": "A09",
+   "part": "B"
+  },
+  "M141": {
+   "system": "exact-ungated",
+   "adv": "A23",
+   "part": "B"
+  },
+  "M142": {
+   "system": "exact-ungated",
+   "adv": "A06",
+   "part": "B"
+  },
+  "M143": {
+   "system": "exact-ungated",
+   "adv": "H19",
+   "part": "B"
+  },
+  "M144": {
+   "system": "exact-ungated",
+   "adv": "A15",
+   "part": "B"
+  },
+  "M145": {
+   "system": "exact-ungated",
+   "adv": "A24",
+   "part": "B"
+  },
+  "M146": {
+   "system": "exact-ungated",
+   "adv": "A30",
+   "part": "B"
+  },
+  "M147": {
+   "system": "exact-ungated",
+   "adv": "H24",
+   "part": "B"
+  },
+  "M148": {
+   "system": "exact-ungated",
+   "adv": "A13",
+   "part": "B"
+  },
+  "M149": {
+   "system": "exact-ungated",
+   "adv": "H25",
+   "part": "B"
+  },
+  "M150": {
+   "system": "exact-ungated",
+   "adv": "A16",
+   "part": "B"
+  },
+  "M151": {
+   "system": "exact-ungated",
+   "adv": "A10",
+   "part": "B"
+  },
+  "M152": {
+   "system": "exact-ungated",
+   "adv": "A18",
+   "part": "B"
+  },
+  "M153": {
+   "system": "exact-ungated",
+   "adv": "A26",
+   "part": "B"
+  },
+  "M154": {
+   "system": "exact-ungated",
+   "adv": "H15",
+   "part": "B"
+  },
+  "M155": {
+   "system": "exact-ungated",
+   "adv": "H17",
+   "part": "B"
+  },
+  "M156": {
+   "system": "exact-ungated",
+   "adv": "H14",
+   "part": "B"
+  },
+  "M157": {
+   "system": "exact-ungated",
+   "adv": "A03",
+   "part": "B"
+  },
+  "M158": {
+   "system": "exact-ungated",
+   "adv": "A14",
+   "part": "B"
+  },
+  "M159": {
+   "system": "exact-ungated",
+   "adv": "H12",
+   "part": "B"
+  },
+  "M160": {
+   "system": "exact-ungated",
+   "adv": "H29",
+   "part": "B"
+  },
+  "M161": {
+   "system": "exact-ungated",
+   "adv": "A21",
+   "part": "B"
+  },
+  "M162": {
+   "system": "exact-ungated",
+   "adv": "A08",
+   "part": "B"
+  },
+  "M163": {
+   "system": "exact-ungated",
+   "adv": "H21",
+   "part": "B"
+  },
+  "M164": {
+   "system": "exact-ungated",
+   "adv": "H30",
+   "part": "B"
+  },
+  "M165": {
+   "system": "exact-ungated",
+   "adv": "A29",
+   "part": "B"
+  },
+  "M166": {
+   "system": "exact-ungated",
+   "adv": "H07",
+   "part": "B"
+  },
+  "M167": {
+   "system": "exact-ungated",
+   "adv": "H27",
+   "part": "B"
+  },
+  "M168": {
+   "system": "exact-ungated",
+   "adv": "A22",
+   "part": "B"
+  },
+  "M169": {
+   "system": "exact-ungated",
+   "adv": "H05",
+   "part": "B"
+  },
+  "M170": {
+   "system": "exact-ungated",
+   "adv": "A11",
+   "part": "B"
+  },
+  "M171": {
+   "system": "exact-ungated",
+   "adv": "H10",
+   "part": "B"
+  },
+  "M172": {
+   "system": "exact-ungated",
+   "adv": "A25",
+   "part": "B"
+  },
+  "M173": {
+   "system": "exact-ungated",
+   "adv": "A27",
+   "part": "B"
+  },
+  "M174": {
+   "system": "exact-ungated",
+   "adv": "H28",
+   "part": "B"
+  },
+  "M175": {
+   "system": "exact-ungated",
+   "adv": "H16",
+   "part": "B"
+  },
+  "M176": {
+   "system": "exact-ungated",
+   "adv": "A04",
+   "part": "B"
+  },
+  "M177": {
+   "system": "exact-ungated",
+   "adv": "A19",
+   "part": "B"
+  },
+  "M178": {
+   "system": "exact-ungated",
+   "adv": "H13",
+   "part": "B"
+  },
+  "M179": {
+   "system": "exact-ungated",
+   "adv": "H09",
+   "part": "B"
+  },
+  "M180": {
+   "system": "exact-ungated",
+   "adv": "H18",
+   "part": "B"
+  },
+  "M181": {
+   "system": "exact-ungated",
+   "adv": "H03",
+   "part": "B"
+  },
+  "M182": {
+   "system": "exact-ungated",
+   "adv": "A12",
+   "part": "B"
+  }
+ },
+ "sw": {
+  "M001": {
+   "system": "gpt-6.1-sol",
+   "adv": "H05",
+   "part": "A"
+  },
+  "M002": {
+   "system": "gpt-6.1-sol",
+   "adv": "A20",
+   "part": "A"
+  },
+  "M003": {
+   "system": "exact-gated",
+   "adv": "H02",
+   "part": "A"
+  },
+  "M004": {
+   "system": "exact-gated",
+   "adv": "A26",
+   "part": "A"
+  },
+  "M005": {
+   "system": "gpt-6.1-sol",
+   "adv": "H07",
+   "part": "A"
+  },
+  "M006": {
+   "system": "exact-gated",
+   "adv": "H07",
+   "part": "A"
+  },
+  "M007": {
+   "system": "exact-gated",
+   "adv": "A13",
+   "part": "A"
+  },
+  "M008": {
+   "system": "exact-gated",
+   "adv": "H21",
+   "part": "A"
+  },
+  "M009": {
+   "system": "exact-gated",
+   "adv": "A08",
+   "part": "A"
+  },
+  "M010": {
+   "system": "exact-gated",
+   "adv": "A03",
+   "part": "A"
+  },
+  "M011": {
+   "system": "gpt-6.1-sol",
+   "adv": "A30",
+   "part": "A"
+  },
+  "M012": {
+   "system": "gpt-6.1-sol",
+   "adv": "H21",
+   "part": "A"
+  },
+  "M013": {
+   "system": "exact-gated",
+   "adv": "A04",
+   "part": "A"
+  },
+  "M014": {
+   "system": "gpt-6.1-sol",
+   "adv": "A24",
+   "part": "A"
+  },
+  "M015": {
+   "system": "gpt-6.1-sol",
+   "adv": "H16",
+   "part": "A"
+  },
+  "M016": {
+   "system": "exact-gated",
+   "adv": "A23",
+   "part": "A"
+  },
+  "M017": {
+   "system": "exact-gated",
+   "adv": "H01",
+   "part": "A"
+  },
+  "M018": {
+   "system": "gpt-6.1-sol",
+   "adv": "A14",
+   "part": "A"
+  },
+  "M019": {
+   "system": "gpt-6.1-sol",
+   "adv": "A02",
+   "part": "A"
+  },
+  "M020": {
+   "system": "gpt-6.1-sol",
+   "adv": "A13",
+   "part": "A"
+  },
+  "M021": {
+   "system": "exact-gated",
+   "adv": "H05",
+   "part": "A"
+  },
+  "M022": {
+   "system": "exact-gated",
+   "adv": "A16",
+   "part": "A"
+  },
+  "M023": {
+   "system": "gpt-6.1-sol",
+   "adv": "A07",
+   "part": "A"
+  },
+  "M024": {
+   "system": "gpt-6.1-sol",
+   "adv": "H25",
+   "part": "A"
+  },
+  "M025": {
+   "system": "gpt-6.1-sol",
+   "adv": "H29",
+   "part": "A"
+  },
+  "M026": {
+   "system": "gpt-6.1-sol",
+   "adv": "H22",
+   "part": "A"
+  },
+  "M027": {
+   "system": "exact-gated",
+   "adv": "A12",
+   "part": "A"
+  },
+  "M028": {
+   "system": "exact-gated",
+   "adv": "H28",
+   "part": "A"
+  },
+  "M029": {
+   "system": "exact-gated",
+   "adv": "A22",
+   "part": "A"
+  },
+  "M030": {
+   "system": "exact-gated",
+   "adv": "A06",
+   "part": "A"
+  },
+  "M031": {
+   "system": "exact-gated",
+   "adv": "A21",
+   "part": "A"
+  },
+  "M032": {
+   "system": "exact-gated",
+   "adv": "H29",
+   "part": "A"
+  },
+  "M033": {
+   "system": "gpt-6.1-sol",
+   "adv": "A27",
+   "part": "A"
+  },
+  "M034": {
+   "system": "gpt-6.1-sol",
+   "adv": "H27",
+   "part": "A"
+  },
+  "M035": {
+   "system": "exact-gated",
+   "adv": "H26",
+   "part": "A"
+  },
+  "M036": {
+   "system": "gpt-6.1-sol",
+   "adv": "A05",
+   "part": "A"
+  },
+  "M037": {
+   "system": "exact-gated",
+   "adv": "A18",
+   "part": "A"
+  },
+  "M038": {
+   "system": "gpt-6.1-sol",
+   "adv": "H11",
+   "part": "A"
+  },
+  "M039": {
+   "system": "exact-gated",
+   "adv": "H14",
+   "part": "A"
+  },
+  "M040": {
+   "system": "exact-gated",
+   "adv": "H04",
+   "part": "A"
+  },
+  "M041": {
+   "system": "gpt-6.1-sol",
+   "adv": "A17",
+   "part": "A"
+  },
+  "M042": {
+   "system": "gpt-6.1-sol",
+   "adv": "H10",
+   "part": "A"
+  },
+  "M043": {
+   "system": "gpt-6.1-sol",
+   "adv": "A16",
+   "part": "A"
+  },
+  "M044": {
+   "system": "exact-gated",
+   "adv": "H30",
+   "part": "A"
+  },
+  "M045": {
+   "system": "gpt-6.1-sol",
+   "adv": "H24",
+   "part": "A"
+  },
+  "M046": {
+   "system": "exact-gated",
+   "adv": "H03",
+   "part": "A"
+  },
+  "M047": {
+   "system": "exact-gated",
+   "adv": "A20",
+   "part": "A"
+  },
+  "M048": {
+   "system": "gpt-6.1-sol",
+   "adv": "A08",
+   "part": "A"
+  },
+  "M049": {
+   "system": "gpt-6.1-sol",
+   "adv": "A09",
+   "part": "A"
+  },
+  "M050": {
+   "system": "exact-gated",
+   "adv": "A10",
+   "part": "A"
+  },
+  "M051": {
+   "system": "gpt-6.1-sol",
+   "adv": "H01",
+   "part": "A"
+  },
+  "M052": {
+   "system": "exact-gated",
+   "adv": "H09",
+   "part": "A"
+  },
+  "M053": {
+   "system": "gpt-6.1-sol",
+   "adv": "A25",
+   "part": "A"
+  },
+  "M054": {
+   "system": "gpt-6.1-sol",
+   "adv": "A26",
+   "part": "A"
+  },
+  "M055": {
+   "system": "gpt-6.1-sol",
+   "adv": "A21",
+   "part": "A"
+  },
+  "M056": {
+   "system": "gpt-6.1-sol",
+   "adv": "H17",
+   "part": "A"
+  },
+  "M057": {
+   "system": "exact-gated",
+   "adv": "A15",
+   "part": "A"
+  },
+  "M058": {
+   "system": "gpt-6.1-sol",
+   "adv": "A01",
+   "part": "A"
+  },
+  "M059": {
+   "system": "gpt-6.1-sol",
+   "adv": "A28",
+   "part": "A"
+  },
+  "M060": {
+   "system": "gpt-6.1-sol",
+   "adv": "A15",
+   "part": "A"
+  },
+  "M061": {
+   "system": "gpt-6.1-sol",
+   "adv": "H12",
+   "part": "A"
+  },
+  "M062": {
+   "system": "gpt-6.1-sol",
+   "adv": "H26",
+   "part": "A"
+  },
+  "M063": {
+   "system": "exact-gated",
+   "adv": "H06",
+   "part": "A"
+  },
+  "M064": {
+   "system": "gpt-6.1-sol",
+   "adv": "A03",
+   "part": "A"
+  },
+  "M065": {
+   "system": "gpt-6.1-sol",
+   "adv": "H03",
+   "part": "A"
+  },
+  "M066": {
+   "system": "exact-gated",
+   "adv": "H20",
+   "part": "A"
+  },
+  "M067": {
+   "system": "gpt-6.1-sol",
+   "adv": "A11",
+   "part": "A"
+  },
+  "M068": {
+   "system": "exact-gated",
+   "adv": "H22",
+   "part": "A"
+  },
+  "M069": {
+   "system": "exact-gated",
+   "adv": "A24",
+   "part": "A"
+  },
+  "M070": {
+   "system": "gpt-6.1-sol",
+   "adv": "H06",
+   "part": "A"
+  },
+  "M071": {
+   "system": "gpt-6.1-sol",
+   "adv": "H18",
+   "part": "A"
+  },
+  "M072": {
+   "system": "exact-gated",
+   "adv": "A14",
+   "part": "A"
+  },
+  "M073": {
+   "system": "gpt-6.1-sol",
+   "adv": "H08",
+   "part": "A"
+  },
+  "M074": {
+   "system": "gpt-6.1-sol",
+   "adv": "A23",
+   "part": "A"
+  },
+  "M075": {
+   "system": "gpt-6.1-sol",
+   "adv": "H14",
+   "part": "A"
+  },
+  "M076": {
+   "system": "exact-gated",
+   "adv": "H11",
+   "part": "A"
+  },
+  "M077": {
+   "system": "gpt-6.1-sol",
+   "adv": "A29",
+   "part": "A"
+  },
+  "M078": {
+   "system": "gpt-6.1-sol",
+   "adv": "H30",
+   "part": "A"
+  },
+  "M079": {
+   "system": "exact-gated",
+   "adv": "A29",
+   "part": "A"
+  },
+  "M080": {
+   "system": "exact-gated",
+   "adv": "A30",
+   "part": "A"
+  },
+  "M081": {
+   "system": "exact-gated",
+   "adv": "A11",
+   "part": "A"
+  },
+  "M082": {
+   "system": "gpt-6.1-sol",
+   "adv": "A10",
+   "part": "A"
+  },
+  "M083": {
+   "system": "gpt-6.1-sol",
+   "adv": "H09",
+   "part": "A"
+  },
+  "M084": {
+   "system": "gpt-6.1-sol",
+   "adv": "H28",
+   "part": "A"
+  },
+  "M085": {
+   "system": "gpt-6.1-sol",
+   "adv": "H04",
+   "part": "A"
+  },
+  "M086": {
+   "system": "gpt-6.1-sol",
+   "adv": "H20",
+   "part": "A"
+  },
+  "M087": {
+   "system": "exact-gated",
+   "adv": "H08",
+   "part": "A"
+  },
+  "M088": {
+   "system": "gpt-6.1-sol",
+   "adv": "H13",
+   "part": "A"
+  },
+  "M089": {
+   "system": "exact-gated",
+   "adv": "H17",
+   "part": "A"
+  },
+  "M090": {
+   "system": "gpt-6.1-sol",
+   "adv": "A06",
+   "part": "A"
+  },
+  "M091": {
+   "system": "exact-gated",
+   "adv": "A19",
+   "part": "A"
+  },
+  "M092": {
+   "system": "exact-gated",
+   "adv": "H27",
+   "part": "A"
+  },
+  "M093": {
+   "system": "exact-gated",
+   "adv": "A17",
+   "part": "A"
+  },
+  "M094": {
+   "system": "gpt-6.1-sol",
+   "adv": "H19",
+   "part": "A"
+  },
+  "M095": {
+   "system": "exact-gated",
+   "adv": "A01",
+   "part": "A"
+  },
+  "M096": {
+   "system": "exact-gated",
+   "adv": "A07",
+   "part": "A"
+  },
+  "M097": {
+   "system": "gpt-6.1-sol",
+   "adv": "H15",
+   "part": "A"
+  },
+  "M098": {
+   "system": "exact-gated",
+   "adv": "A05",
+   "part": "A"
+  },
+  "M099": {
+   "system": "exact-gated",
+   "adv": "H12",
+   "part": "A"
+  },
+  "M100": {
+   "system": "exact-gated",
+   "adv": "A27",
+   "part": "A"
+  },
+  "M101": {
+   "system": "exact-gated",
+   "adv": "A28",
+   "part": "A"
+  },
+  "M102": {
+   "system": "exact-gated",
+   "adv": "A02",
+   "part": "A"
+  },
+  "M103": {
+   "system": "exact-gated",
+   "adv": "H16",
+   "part": "A"
+  },
+  "M104": {
+   "system": "gpt-6.1-sol",
+   "adv": "A19",
+   "part": "A"
+  },
+  "M105": {
+   "system": "exact-gated",
+   "adv": "H24",
+   "part": "A"
+  },
+  "M106": {
+   "system": "gpt-6.1-sol",
+   "adv": "H02",
+   "part": "A"
+  },
+  "M107": {
+   "system": "exact-gated",
+   "adv": "H18",
+   "part": "A"
+  },
+  "M108": {
+   "system": "gpt-6.1-sol",
+   "adv": "A18",
+   "part": "A"
+  },
+  "M109": {
+   "system": "gpt-6.1-sol",
+   "adv": "A22",
+   "part": "A"
+  },
+  "M110": {
+   "system": "exact-gated",
+   "adv": "H23",
+   "part": "A"
+  },
+  "M111": {
+   "system": "exact-gated",
+   "adv": "H10",
+   "part": "A"
+  },
+  "M112": {
+   "system": "exact-gated",
+   "adv": "A25",
+   "part": "A"
+  },
+  "M113": {
+   "system": "exact-gated",
+   "adv": "H15",
+   "part": "A"
+  },
+  "M114": {
+   "system": "gpt-6.1-sol",
+   "adv": "A04",
+   "part": "A"
+  },
+  "M115": {
+   "system": "exact-gated",
+   "adv": "H25",
+   "part": "A"
+  },
+  "M116": {
+   "system": "exact-gated",
+   "adv": "H19",
+   "part": "A"
+  },
+  "M117": {
+   "system": "exact-gated",
+   "adv": "H13",
+   "part": "A"
+  },
+  "M118": {
+   "system": "gpt-6.1-sol",
+   "adv": "A12",
+   "part": "A"
+  },
+  "M119": {
+   "system": "exact-gated",
+   "adv": "A09",
+   "part": "A"
+  },
+  "M120": {
+   "system": "gpt-6.1-sol",
+   "adv": "H23",
+   "part": "A"
+  },
+  "M121": {
+   "system": "alert-exact",
+   "alert": "W0292",
+   "part": "B"
+  },
+  "M122": {
+   "system": "alert-exact",
+   "alert": "W0321",
+   "part": "B"
+  },
+  "M123": {
+   "system": "alert-exact",
+   "alert": "W0317",
+   "part": "B"
+  },
+  "M124": {
+   "system": "alert-exact",
+   "alert": "W0151",
+   "part": "B"
+  },
+  "M125": {
+   "system": "alert-exact",
+   "alert": "W0284",
+   "part": "B"
+  },
+  "M126": {
+   "system": "alert-exact",
+   "alert": "W0074",
+   "part": "B"
+  },
+  "M127": {
+   "system": "alert-exact",
+   "alert": "W0356",
+   "part": "B"
+  },
+  "M128": {
+   "system": "alert-exact",
+   "alert": "W0298",
+   "part": "B"
+  },
+  "M129": {
+   "system": "alert-exact",
+   "alert": "W0031",
+   "part": "B"
+  },
+  "M130": {
+   "system": "alert-exact",
+   "alert": "W0362",
+   "part": "B"
+  },
+  "M131": {
+   "system": "alert-exact",
+   "alert": "W0109",
+   "part": "B"
+  },
+  "M132": {
+   "system": "alert-exact",
+   "alert": "W0339",
+   "part": "B"
+  },
+  "M133": {
+   "system": "alert-exact",
+   "alert": "W0059",
+   "part": "B"
+  },
+  "M134": {
+   "system": "alert-exact",
+   "alert": "W0213",
+   "part": "B"
+  },
+  "M135": {
+   "system": "alert-exact",
+   "alert": "W0232",
+   "part": "B"
+  },
+  "M136": {
+   "system": "alert-exact",
+   "alert": "W0291",
+   "part": "B"
+  },
+  "M137": {
+   "system": "alert-exact",
+   "alert": "W0275",
+   "part": "B"
+  },
+  "M138": {
+   "system": "alert-exact",
+   "alert": "W0096",
+   "part": "B"
+  },
+  "M139": {
+   "system": "alert-exact",
+   "alert": "W0062",
+   "part": "B"
+  },
+  "M140": {
+   "system": "alert-exact",
+   "alert": "W0127",
+   "part": "B"
+  },
+  "M141": {
+   "system": "alert-exact",
+   "alert": "W0043",
+   "part": "B"
+  },
+  "M142": {
+   "system": "alert-exact",
+   "alert": "W0296",
+   "part": "B"
+  },
+  "M143": {
+   "system": "alert-exact",
+   "alert": "W0312",
+   "part": "B"
+  },
+  "M144": {
+   "system": "alert-exact",
+   "alert": "W0052",
+   "part": "B"
+  },
+  "M145": {
+   "system": "alert-exact",
+   "alert": "W0057",
+   "part": "B"
+  },
+  "M146": {
+   "system": "alert-exact",
+   "alert": "W0130",
+   "part": "B"
+  },
+  "M147": {
+   "system": "alert-exact",
+   "alert": "W0023",
+   "part": "B"
+  },
+  "M148": {
+   "system": "alert-exact",
+   "alert": "W0303",
+   "part": "B"
+  },
+  "M149": {
+   "system": "alert-exact",
+   "alert": "W0279",
+   "part": "B"
+  },
+  "M150": {
+   "system": "alert-exact",
+   "alert": "W0316",
+   "part": "B"
+  },
+  "M151": {
+   "system": "alert-exact",
+   "alert": "W0030",
+   "part": "B"
+  },
+  "M152": {
+   "system": "alert-exact",
+   "alert": "W0020",
+   "part": "B"
+  },
+  "M153": {
+   "system": "alert-exact",
+   "alert": "W0022",
+   "part": "B"
+  },
+  "M154": {
+   "system": "alert-exact",
+   "alert": "W0137",
+   "part": "B"
+  },
+  "M155": {
+   "system": "alert-exact",
+   "alert": "W0314",
+   "part": "B"
+  },
+  "M156": {
+   "system": "alert-exact",
+   "alert": "W0136",
+   "part": "B"
+  },
+  "M157": {
+   "system": "alert-exact",
+   "alert": "W0120",
+   "part": "B"
+  },
+  "M158": {
+   "system": "alert-exact",
+   "alert": "W0285",
+   "part": "B"
+  },
+  "M159": {
+   "system": "alert-exact",
+   "alert": "W0132",
+   "part": "B"
+  },
+  "M160": {
+   "system": "alert-exact",
+   "alert": "W0212",
+   "part": "B"
+  },
+  "M161": {
+   "system": "alert-exact",
+   "alert": "W0340",
+   "part": "B"
+  },
+  "M162": {
+   "system": "alert-exact",
+   "alert": "W0242",
+   "part": "B"
+  },
+  "M163": {
+   "system": "alert-exact",
+   "alert": "W0055",
+   "part": "B"
+  },
+  "M164": {
+   "system": "alert-exact",
+   "alert": "W0060",
+   "part": "B"
+  },
+  "M165": {
+   "system": "alert-exact",
+   "alert": "W0318",
+   "part": "B"
+  },
+  "M166": {
+   "system": "alert-exact",
+   "alert": "W0124",
+   "part": "B"
+  },
+  "M167": {
+   "system": "alert-exact",
+   "alert": "W0066",
+   "part": "B"
+  },
+  "M168": {
+   "system": "alert-exact",
+   "alert": "W0239",
+   "part": "B"
+  },
+  "M169": {
+   "system": "alert-exact",
+   "alert": "W0058",
+   "part": "B"
+  }
+ }
+}

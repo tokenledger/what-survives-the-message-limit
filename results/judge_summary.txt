@@ -1,0 +1,34 @@
+calibration cases: 70 (13 errors)
+claude-opus-5-5  acc=0.94 (61/65) catches-errors=0.85 (11/13) accepts-correct=0.96 (50/52) undecided=5/70 same-verdict-all-3-runs=61/70=0.87 runs present/parsed/with-verdict=210/210/210 of 210
+gpt-5.5          acc=0.88 (61/69) catches-errors=0.67 (8/12) accepts-correct=0.93 (53/57) undecided=1/70 same-verdict-all-3-runs=58/70=0.83 runs present/parsed/with-verdict=210/210/210 of 210
+gpt-6-astra      acc=0.91 (64/70) catches-errors=0.92 (12/13) accepts-correct=0.91 (52/57) undecided=0/70 same-verdict-all-3-runs=66/70=0.94 runs present/parsed/with-verdict=210/210/210 of 210
+gpt-6.1-sol      acc=0.90 (63/70) catches-errors=0.92 (12/13) accepts-correct=0.89 (51/57) undecided=0/70 same-verdict-all-3-runs=64/70=0.91 runs present/parsed/with-verdict=210/210/210 of 210
+sunflower-32b    acc=0.80 (41/51) catches-errors=0.00 (0/10) accepts-correct=1.00 (41/41) undecided=19/70 same-verdict-all-3-runs=35/70=0.50 runs present/parsed/with-verdict=210/204/155 of 210
+panel-all        acc=0.94 on 70/70 decided; catches-errors 12/13
+panel-GPT        acc=0.91 on 70/70 decided; catches-errors 12/13
+panel-open       acc=0.97 on 58/70 decided; catches-errors 2/13
+Fleiss kappa (ok/bad, 5 judges, 682 facts): 0.50
+Exact solver         lg n=59 panel-complete=0.83 any-fact-flagged=0.15 undecided=0.02 fluency=3.79
+Exact solver         sw n=60 panel-complete=0.98 any-fact-flagged=0.00 undecided=0.02 fluency=4.24
+Exact+gate (union)   lg n=57 panel-complete=0.96 any-fact-flagged=0.02 undecided=0.02 fluency=3.93
+Exact+gate (union)   sw n=60 panel-complete=0.98 any-fact-flagged=0.00 undecided=0.02 fluency=4.32
+GPT-6.1-sol prompt   lg n=60 panel-complete=0.98 any-fact-flagged=0.02 undecided=0.00 fluency=4.46
+GPT-6.1-sol prompt   sw n=60 panel-complete=0.98 any-fact-flagged=0.02 undecided=0.00 fluency=4.66
+Per-judge outcomes per all 60 advisories (B=160), TRUE majority of 3 runs per fact (ok: >=2 correct; bad: >=2 wrong/missing; else undecided).
+correct = all critical facts ok | incorrect = any fact bad | declared = referral sent (not judged) | undecided = sent, no fact bad, some fact without majority. 'cond' = correct / (sent messages with all 3 runs parsed).
+lexical-assembly             claude-opus-5-5  sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 39/60 incorrect 12 declared 1 undecided 8 | cond 39/59=66%
+lexical-assembly             gpt-5.5          sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 52/60 incorrect 6 declared 1 undecided 1 | cond 52/59=88%
+lexical-assembly             gpt-6-astra      sw: correct 58/60 incorrect 1 declared 0 undecided 1 | cond 58/60=97% || lg: correct 45/60 incorrect 13 declared 1 undecided 1 | cond 45/59=76%
+lexical-assembly             gpt-6.1-sol      sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 45/60 incorrect 12 declared 1 undecided 2 | cond 45/59=76%
+lexical-assembly             sunflower-32b    sw: correct 10/60 incorrect 1 declared 0 undecided 49 | cond 10/59=17% || lg: correct 17/60 incorrect 3 declared 1 undecided 39 | cond 17/58=29%
+semantic-filtered-assembly   claude-opus-5-5  sw: correct 60/60 incorrect 0 declared 0 undecided 0 | cond 60/60=100% || lg: correct 49/60 incorrect 4 declared 3 undecided 4 | cond 49/57=86%
+semantic-filtered-assembly   gpt-5.5          sw: correct 59/60 incorrect 1 declared 0 undecided 0 | cond 59/60=98% || lg: correct 55/60 incorrect 2 declared 3 undecided 0 | cond 55/57=96%
+semantic-filtered-assembly   gpt-6-astra      sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 55/60 incorrect 1 declared 3 undecided 1 | cond 55/57=96%
+semantic-filtered-assembly   gpt-6.1-sol      sw: correct 60/60 incorrect 0 declared 0 undecided 0 | cond 60/60=100% || lg: correct 54/60 incorrect 2 declared 3 undecided 1 | cond 54/57=95%
+semantic-filtered-assembly   sunflower-32b    sw: correct 6/60 incorrect 0 declared 0 undecided 54 | cond 6/24=25% || lg: correct 3/60 incorrect 0 declared 3 undecided 54 | cond 3/13=23%
+gpt61-freeform               claude-opus-5-5  sw: correct 60/60 incorrect 0 declared 0 undecided 0 | cond 60/60=100% || lg: correct 55/60 incorrect 3 declared 0 undecided 2 | cond 55/60=92%
+gpt61-freeform               gpt-5.5          sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 59/60 incorrect 1 declared 0 undecided 0 | cond 59/60=98%
+gpt61-freeform               gpt-6-astra      sw: correct 59/60 incorrect 1 declared 0 undecided 0 | cond 59/60=98% || lg: correct 58/60 incorrect 1 declared 0 undecided 1 | cond 58/60=97%
+gpt61-freeform               gpt-6.1-sol      sw: correct 58/60 incorrect 2 declared 0 undecided 0 | cond 58/60=97% || lg: correct 59/60 incorrect 1 declared 0 undecided 0 | cond 59/60=98%
+gpt61-freeform               sunflower-32b    sw: correct 20/60 incorrect 6 declared 0 undecided 34 | cond 20/60=33% || lg: correct 19/60 incorrect 4 declared 0 undecided 37 | cond 18/58=31%
+most-flagged words: [(('lg', 'binyeebwa'), 28), (('lg', 'busiige'), 24), (('sw', 'fanya'), 24), (('lg', 'obunnyogovu'), 22), (('lg', 'obulo'), 13), (('lg', 'kati'), 13), (('sw', 'nuo'), 13), (('lg', 'bakamye'), 12), (('lg', 'obutebe'), 12), (('lg', 'bannama'), 12), (('sw', 'dawa'), 12), (('sw', 'joto'), 12), (('sw', 'unafaa'), 12), (('sw', 'wanaokwama'), 12), (('sw', 'wacheze'), 12)]

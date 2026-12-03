@@ -1,0 +1,3965 @@
+[
+ {
+  "id": "H01",
+  "domain": "health",
+  "title": "ORS for diarrhoea, child under 2",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@ors",
+     "@stool"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@sachet",
+     "1@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Give 50 to 100 ml each time.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "50",
+     "100@ml"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children under 2 years.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@years"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Keep breastfeeding during diarrhoea.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@breastfeed"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Throw away mixed ORS after 24 hours.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "24@hours"
+    ]
+   },
+   {
+    "id": "u6",
+    "text": "ORS replaces water and salts the body loses.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H02",
+  "domain": "health",
+  "title": "ORS for diarrhoea, child 2 to 10",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Give ORS to a child with diarrhoea after each loose stool.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@ors",
+     "@stool"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 1 ORS sachet in 1 litre of clean water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@sachet",
+     "1@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Give 100 to 200 ml each time.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "100",
+     "200@ml"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This amount is for children aged 2 to 10 years.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2",
+     "10@years"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Keep giving food during diarrhoea.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@food"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "If the child vomits, wait 10 minutes and give slowly.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "10@minutes"
+    ]
+   },
+   {
+    "id": "u6",
+    "text": "ORS replaces water and salts the body loses.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H03",
+  "domain": "health",
+  "title": "Zinc, infant 2 to 6 months",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@zinc"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 mg of zinc once a day.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "10@mg"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "10@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies under 6 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6@months"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Dissolve the tablet in a little breast milk or clean water.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@breastfeed"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Zinc makes diarrhoea shorter and less severe.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H04",
+  "domain": "health",
+  "title": "Zinc, child 6 months to 5 years",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Give zinc to a child with diarrhoea.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@zinc"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 20 mg of zinc once a day.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "20@mg"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Continue for 10 days even after diarrhoea stops.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "10@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 6 months to 5 years.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6@months",
+     "5@years"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Also give ORS after each loose stool.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@ors"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Zinc protects against diarrhoea in the next months.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H05",
+  "domain": "health",
+  "title": "Malaria ACT, 5 to 14 kg",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT).",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@act"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet per dose.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@tablet"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@times",
+     "3@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 5 to 14 kg.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "5",
+     "14@kg"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Give each dose with milk or food.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@food"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Finish all 6 doses even if the child feels better.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "6"
+    ]
+   },
+   {
+    "id": "u6",
+    "text": "If the child vomits within 1 hour, repeat the dose.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "1@hours"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H06",
+  "domain": "health",
+  "title": "Malaria ACT, 15 to 24 kg",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT).",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@act"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets per dose.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@tablet"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@times",
+     "3@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a child weighing 15 to 24 kg.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "15",
+     "24@kg"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Give each dose with milk or food.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@food"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Finish all 6 doses even if the child feels better.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "6"
+    ]
+   },
+   {
+    "id": "u6",
+    "text": "Return to the clinic if fever continues after 3 days.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@clinic"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H07",
+  "domain": "health",
+  "title": "Malaria ACT, 25 to 34 kg",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT).",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@act"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 3 tablets per dose.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "3@tablet"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 doses a day for 3 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@times",
+     "3@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for a person weighing 25 to 34 kg.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "25",
+     "34@kg"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Take each dose with milk or food.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@food"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Finish all 6 doses even if you feel better.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "6"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H08",
+  "domain": "health",
+  "title": "Malaria ACT, 35 kg and above",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Treat confirmed malaria with artemether-lumefantrine (ACT).",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@act"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Take 4 tablets per dose.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "4@tablet"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Take 2 doses a day for 3 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@times",
+     "3@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for adults and anyone 35 kg or more.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "35@kg"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Take each dose with milk or food.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@food"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Finish all 24 tablets even if you feel better.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "24@tablet"
+    ]
+   },
+   {
+    "id": "u6",
+    "text": "Pregnant women should see a health worker first.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@pregnant"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H09",
+  "domain": "health",
+  "title": "Amoxicillin for pneumonia, 2 to 12 months",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@amoxicillin"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 250 mg per dose.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@tablet",
+     "250@mg"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@times",
+     "5@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for babies aged 2 to 12 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2",
+     "12@months"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Dissolve the tablet in a little clean water.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   },
+   {
+    "id": "u5",
+    "text": "Finish all doses even if the child improves.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": []
+   },
+   {
+    "id": "u6",
+    "text": "Return at once if the child cannot drink.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@drink"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H10",
+  "domain": "health",
+  "title": "Amoxicillin for pneumonia, 1 to 5 years",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Treat fast-breathing pneumonia with amoxicillin.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@amoxicillin"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 2 tablets of 250 mg per dose.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@tablet",
+     "250@mg"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Give 2 times a day for 5 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@times",
+     "5@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children aged 1 to 5 years.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1",
+     "5@years"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Finish all doses even if the child improves.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": []
+   },
+   {
+    "id": "u5",
+    "text": "Return at once if breathing gets harder.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@breathing"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H11",
+  "domain": "health",
+  "title": "Paracetamol for adult fever",
+  "units": [
+   {
+    "id": "u0",
+    "text": "For fever or pain in adults, take paracetamol.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@paracetamol"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Take 2 tablets of 500 mg per dose.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@tablet",
+     "500@mg"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Wait at least 6 hours between doses.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6@hours"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not take more than 4 doses in 24 hours.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "4",
+     "24@hours"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Drink plenty of water.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": [
+     "@water"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "See a health worker if fever lasts more than 2 days.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "2@days"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H12",
+  "domain": "health",
+  "title": "Iron and folic acid in pregnancy",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take iron and folic acid.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@iron",
+     "@pregnant"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet every day.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@tablet"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Continue every day until the baby is born.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@birth"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Take it with food to reduce stomach upset.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@food"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Black stool is normal with iron.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": [
+     "@stool"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "It prevents anaemia and protects the baby.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H13",
+  "domain": "health",
+  "title": "Vitamin A, 6 to 11 months",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to babies.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@vitamina"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give one dose of 100000 IU.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "100000"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "This dose is for babies aged 6 to 11 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6",
+     "11@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Get it free at the health centre.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@clinic"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Vitamin A protects eyes and fights infection.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H14",
+  "domain": "health",
+  "title": "Vitamin A, 12 to 59 months",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Give vitamin A to young children.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@vitamina"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 200000 IU per dose.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "200000"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This is for children aged 12 to 59 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "12",
+     "59@months"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Get it free at the health centre.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@clinic"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Vitamin A protects eyes and fights infection.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H15",
+  "domain": "health",
+  "title": "Deworming, children over 2",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Deworm children with albendazole.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@albendazole"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 1 tablet of 400 mg, chewed.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@tablet",
+     "400@mg"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 6 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "This dose is for children over 2 years.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@years"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Children aged 1 to 2 years get half the dose.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@half"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Wash hands after the toilet to prevent worms.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@hands"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H16",
+  "domain": "health",
+  "title": "Malaria prevention in pregnancy (SP)",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should take SP to prevent malaria.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@sp",
+     "@pregnant"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Take 3 tablets at once at the clinic.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "3@tablet"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Start from 13 weeks of pregnancy.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "13@weeks"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Repeat every month, at least 1 month apart.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@months"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Get at least 3 doses before birth.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "3"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Also sleep under a treated mosquito net.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@net"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H17",
+  "domain": "health",
+  "title": "Pregnancy danger signs",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Go to a health facility immediately if you are pregnant and have:",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@facility"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "bleeding from the vagina,",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@bleeding"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "severe headache or blurred vision,",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@headache"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "fever, or the baby moves less.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@fever"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Swelling of face or hands is also a danger sign.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@swelling"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Plan transport before labour.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@transport"
+    ]
+   },
+   {
+    "id": "u6",
+    "text": "Do not wait for the next visit.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H18",
+  "domain": "health",
+  "title": "Antenatal contacts",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Pregnant women should attend antenatal care.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@pregnant"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Make the first visit before 12 weeks of pregnancy.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "12@weeks"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Have at least 8 contacts before birth.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "8"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Bring your antenatal card each time.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@card"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Tests can find problems early.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   },
+   {
+    "id": "u5",
+    "text": "Ask about HIV testing at the first visit.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@hiv"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H19",
+  "domain": "health",
+  "title": "Early and exclusive breastfeeding",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Start breastfeeding within 1 hour of birth.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@breastfeed",
+     "1@hours"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give only breast milk, no water or other food.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@water"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Do this for the first 6 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Feed day and night, at least 8 times in 24 hours.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "8",
+     "24@hours"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "The first yellow milk protects the baby.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u5",
+    "text": "Continue breastfeeding up to 2 years.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "2@years"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H20",
+  "domain": "health",
+  "title": "Tetanus vaccine in pregnancy",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Pregnant women need the tetanus (Td) vaccine.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@tetanus"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Get 2 doses in the first pregnancy.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Space the doses at least 4 weeks apart.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "4@weeks"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "It protects the mother and newborn from tetanus.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Bring your card to check past doses.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@card"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H21",
+  "domain": "health",
+  "title": "Insecticide-treated nets",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Sleep under a treated mosquito net every night.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@net"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Children under 5 years must sleep under the net.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "5@years"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Pregnant women must sleep under the net.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@pregnant"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Tuck the net under the mattress.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Repair holes in the net.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u5",
+    "text": "Get a free net at the health centre.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@clinic"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H22",
+  "domain": "health",
+  "title": "Chlorine water treatment",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Treat drinking water with chlorine.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@chlorine",
+     "@water"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Add 1 cap of chlorine to 20 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1",
+     "20@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Wait 30 minutes before drinking.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "30@minutes"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Store water in a clean covered container.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "If water is cloudy, filter through cloth first.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@cloth"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H23",
+  "domain": "health",
+  "title": "Boiling drinking water",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Boil drinking water before use.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@boil"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Keep it at a rolling boil for 1 minute.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@minutes"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Let it cool covered and use within 24 hours.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "24@hours"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Use a clean cup to take water out.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@cup"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Boiled water prevents cholera and typhoid.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H24",
+  "domain": "health",
+  "title": "Measles vaccination",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Children need the measles vaccine.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@measles"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give the first dose at 9 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "9@months"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Give the second dose at 18 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "18@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "The vaccine is free at the health centre.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@clinic"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Bring the child health card.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@card"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H25",
+  "domain": "health",
+  "title": "Infant vaccines at 6, 10, 14 weeks",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Babies need polio and pentavalent vaccines.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@polio"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give doses at 6, 10 and 14 weeks of age.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6",
+     "10",
+     "14@weeks"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Mild fever after the vaccine is normal.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@fever"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Bring the child health card.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@card"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Vaccines are free.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H26",
+  "domain": "health",
+  "title": "Umbilical cord care",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Apply chlorhexidine to the baby's cord.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@chlorhexidine"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Apply once a day for 7 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the cord is red or has pus.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@facility"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Keep the cord clean and dry.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Do not put anything else on the cord.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H27",
+  "domain": "health",
+  "title": "TB treatment adherence",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Take your TB medicine every day.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@tb"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Continue for 6 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6@months"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Do not stop even when you feel better.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": []
+   },
+   {
+    "id": "u3",
+    "text": "Cover your mouth when coughing.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@cough"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Family members should be tested for TB.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H28",
+  "domain": "health",
+  "title": "HIV treatment adherence",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Take your HIV medicine every day.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@hiv"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Take 1 tablet at the same time each day.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@tablet"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Get a viral load test after 6 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "6@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not share your medicine.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Ask the clinic before stopping.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@clinic"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H29",
+  "domain": "health",
+  "title": "Handwashing",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Wash hands with soap and water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@soap",
+     "@hands"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Rub for at least 20 seconds.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "20@seconds"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Wash after the toilet and before eating.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@toilet"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Use a tippy tap to save water.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Handwashing prevents diarrhoea and cholera.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "H30",
+  "domain": "health",
+  "title": "Burn first aid",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Cool a burn under clean running water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@water"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Keep cooling for 20 minutes.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "20@minutes"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility if the burn is larger than the palm.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@facility"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not apply butter, oil or toothpaste.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Cover with a clean cloth.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@cloth"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your health worker for full instructions.",
+   "sw": "Muulize mhudumu wa afya maelekezo kamili.",
+   "lg": "Buuza omusawo akuwe ebiragiro byonna."
+  }
+ },
+ {
+  "id": "A01",
+  "domain": "agri",
+  "title": "Mancozeb on potato blight",
+  "units": [
+   {
+    "id": "u0",
+    "text": "For potato late blight, spray mancozeb.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@mancozeb",
+     "@potato"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "50@g",
+     "20@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days in wet weather.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days",
+     "@harvest"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Wear gloves and a mask when spraying.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@gloves"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Start spraying before the disease appears.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A02",
+  "domain": "agri",
+  "title": "Metalaxyl-mancozeb on tomato",
+  "units": [
+   {
+    "id": "u0",
+    "text": "For tomato blight, spray metalaxyl-mancozeb.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@metalaxyl",
+     "@tomato"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "50@g",
+     "20@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 14 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "14@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days",
+     "@harvest"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Wear gloves and a mask when spraying.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@gloves"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Remove and burn infected leaves.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A03",
+  "domain": "agri",
+  "title": "Lambda-cyhalothrin on cabbage",
+  "units": [
+   {
+    "id": "u0",
+    "text": "For cabbage caterpillars, spray lambda-cyhalothrin.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@lambda",
+     "@cabbage"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 ml in 20 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "10@ml",
+     "20@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Repeat after 14 days if pests return.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "14@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 7 days of spraying.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days",
+     "@harvest"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Wear gloves and a mask when spraying.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@gloves"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Spray early morning or evening.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A04",
+  "domain": "agri",
+  "title": "Cypermethrin on beans",
+  "units": [
+   {
+    "id": "u0",
+    "text": "For bean pests, spray cypermethrin.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@cypermethrin",
+     "@beans"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 15 ml in 20 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "15@ml",
+     "20@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Spray only when pests are seen.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": []
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 14 days of spraying.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "14@days",
+     "@harvest"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Wear gloves, mask and boots.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@gloves"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Keep children and animals away.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@children"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A05",
+  "domain": "agri",
+  "title": "Emamectin for fall armyworm",
+  "units": [
+   {
+    "id": "u0",
+    "text": "For fall armyworm in maize, spray emamectin benzoate.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@emamectin",
+     "@maize"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 10 g in 20 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "10@g",
+     "20@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Spray into the funnel of the plant.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@funnel"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Repeat after 7 days if larvae remain.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Spray early morning or evening.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u5",
+    "text": "Wear gloves and a mask when spraying.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@gloves"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A06",
+  "domain": "agri",
+  "title": "Fall armyworm scouting",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Check maize for fall armyworm.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@maize"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Check 2 times every week.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@weeks"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Act if more than 20% of plants are damaged.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "20@percent"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Look for holes and sawdust-like waste in the funnel.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@funnel"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Crush egg masses by hand.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u5",
+    "text": "Ask your extension officer before buying chemicals.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A07",
+  "domain": "agri",
+  "title": "Glyphosate weeding",
+  "units": [
+   {
+    "id": "u0",
+    "text": "To kill weeds before planting, spray glyphosate.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@glyphosate"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 200 ml in 20 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "200@ml",
+     "20@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Wait 7 days after spraying before planting.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not spray on crops.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Do not spray when windy.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@wind"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A08",
+  "domain": "agri",
+  "title": "Re-entry after spraying",
+  "units": [
+   {
+    "id": "u0",
+    "text": "After spraying pesticide, keep people out of the field.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@field"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Stay out for 24 hours.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "24@hours"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Children and animals must also stay out.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@children"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Put a sign at the field edge.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Wash spray clothes separately.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A09",
+  "domain": "agri",
+  "title": "Protective equipment",
+  "units": [
+   {
+    "id": "u0",
+    "text": "When mixing or spraying pesticide, wear protection:",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": []
+   },
+   {
+    "id": "u1",
+    "text": "gloves,",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@gloves"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "a face mask,",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@mask"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "and boots.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@boots"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Wash with soap after spraying.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@soap"
+    ]
+   },
+   {
+    "id": "u5",
+    "text": "Do not eat, drink or smoke while spraying.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A10",
+  "domain": "agri",
+  "title": "Pesticide storage",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Store pesticide locked away from children.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@children"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Keep it away from food.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@food"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Never use empty pesticide containers for water or food.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@container"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Keep it in the original labelled container.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@container"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Pierce and bury empty containers.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A11",
+  "domain": "agri",
+  "title": "Drying maize against aflatoxin",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Dry maize well before storage to prevent aflatoxin.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@maize"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 13% or below.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "13@percent"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Dry on a tarpaulin, not on bare ground.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@tarpaulin"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Store bags on pallets off the floor.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Sort out mouldy grains.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A12",
+  "domain": "agri",
+  "title": "Hermetic storage bags",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Store dry grain in hermetic (PICS) bags.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@pics"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Tie each of the 3 layers separately.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "3"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Grain can be stored for up to 12 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "12@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not use chemicals with these bags.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Check bags for holes before use.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A13",
+  "domain": "agri",
+  "title": "Coffee berry borer",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Control coffee berry borer by picking infested berries.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@coffee"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Pick every 2 weeks.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@weeks"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Boil or bury the picked berries.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@boil"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Pick up fallen berries too.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Prune to open the tree to light.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A14",
+  "domain": "agri",
+  "title": "Banana bacterial wilt",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Prevent banana wilt by removing the male bud.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@banana"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Use a forked stick, not a knife.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@stick"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Clean tools in 1 part bleach and 5 parts water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1",
+     "5@water"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Uproot and bury sick plants.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Use clean planting material.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A15",
+  "domain": "agri",
+  "title": "Cassava planting",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Plant cassava cuttings from healthy plants.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@cassava"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Cut pieces 25 cm long.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "25@cm"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Plant 1 m apart in each direction.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@m"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Use varieties resistant to brown streak.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Weed in the first 3 months.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "3@months"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A16",
+  "domain": "agri",
+  "title": "Maize planting spacing",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Plant maize in rows.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@maize"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Leave 75 cm between rows.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "75@cm"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Leave 60 cm between holes, with 2 seeds per hole.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "60@cm",
+     "2@seed"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Plant at the start of the rains.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@rain"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Use certified seed.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@seed"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A17",
+  "domain": "agri",
+  "title": "Fertiliser for maize",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Apply DAP fertiliser at planting.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@dap"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Use 1 bottle top per hole.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@bottletop"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Top dress with urea 6 weeks after planting.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@urea",
+     "6@weeks"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not let fertiliser touch the seed.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@seed"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Apply urea when the soil is moist.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A18",
+  "domain": "agri",
+  "title": "Bean spacing",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Plant beans in rows.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@beans"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Leave 50 cm between rows.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "50@cm"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Leave 10 cm between seeds.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "10@cm"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Weed twice before flowering.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Rotate beans with maize.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": [
+     "@maize"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A19",
+  "domain": "agri",
+  "title": "Tick control in cattle",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Spray cattle against ticks with amitraz.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@amitraz",
+     "@cattle"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 20 ml in 10 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "20@ml",
+     "10@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Spray the whole body including ears and tail.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Wear gloves when mixing.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@gloves"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A20",
+  "domain": "agri",
+  "title": "Newcastle vaccine for chickens",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Vaccinate chickens against Newcastle disease.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@newcastle"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Put 1 drop in one eye of each bird.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "1@drop"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "3@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Keep vaccine cool and out of the sun.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Use mixed vaccine within 2 hours.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "2@hours"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A21",
+  "domain": "agri",
+  "title": "Deworming goats",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Deworm goats with albendazole.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@albendazole",
+     "@goats"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Give 10 ml for an adult goat.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "10@ml"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Repeat every 3 months.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "3@months"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not deworm in early pregnancy.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@pregnant"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Rotate grazing areas.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A22",
+  "domain": "agri",
+  "title": "Milk withdrawal after antibiotic",
+  "units": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not sell or drink the milk.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@milk"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Wait 7 days after the last injection.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Throw the milk away during this time.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": []
+   },
+   {
+    "id": "u3",
+    "text": "Read the withdrawal time on the label.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Mark treated cows.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A23",
+  "domain": "agri",
+  "title": "Meat withdrawal after antibiotic",
+  "units": [
+   {
+    "id": "u0",
+    "text": "After an antibiotic injection, do not slaughter the animal.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@slaughter"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Wait 28 days after the last injection.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "28@days"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Read the withdrawal time on the label.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u3",
+    "text": "Keep a record of treatments.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A24",
+  "domain": "agri",
+  "title": "Rice harvest drainage",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Drain the rice field before harvest.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@rice"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Drain 2 weeks before harvest.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2@weeks"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Harvest when 80% of grains are yellow.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "80@percent"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Dry harvested paddy on a tarpaulin.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@tarpaulin"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Late harvest causes grain loss.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A25",
+  "domain": "agri",
+  "title": "Copper on tomato",
+  "units": [
+   {
+    "id": "u0",
+    "text": "For tomato leaf disease, spray copper oxychloride.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@copper",
+     "@tomato"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Mix 50 g in 20 litres of water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "50@g",
+     "20@litre"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Spray every 7 days.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "7@days"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Do not harvest within 3 days of spraying.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "3@days",
+     "@harvest"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Wash fruit before selling.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u5",
+    "text": "Wear gloves and a mask when spraying.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@gloves"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A26",
+  "domain": "agri",
+  "title": "Mixing pesticide safely",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Mix pesticide outside, never in the house.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": []
+   },
+   {
+    "id": "u1",
+    "text": "Use the mix the same day.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": []
+   },
+   {
+    "id": "u2",
+    "text": "Never mix 2 pesticides together.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "2"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Use clean water.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": [
+     "@water"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Measure with a marked cup, not a food cup.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@cup"
+    ]
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A27",
+  "domain": "agri",
+  "title": "Spray timing and weather",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Do not spray if rain is expected within 6 hours.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@rain",
+     "6@hours"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Do not spray in strong wind.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@wind"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Spray early morning or evening.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u3",
+    "text": "Bees are less active in the evening.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A28",
+  "domain": "agri",
+  "title": "Seed treatment",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Treat bean seed before planting.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@beans",
+     "@seed"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Use 10 g of seed dressing for 4 kg of seed.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "10@g",
+     "4@kg"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Never eat or feed treated seed.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@seed"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Wear gloves when treating seed.",
+    "critical": false,
+    "bundle": null,
+    "weight": 3,
+    "checks": [
+     "@gloves"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Plant treated seed the same day.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A29",
+  "domain": "agri",
+  "title": "Coffee drying",
+  "units": [
+   {
+    "id": "u0",
+    "text": "Dry coffee cherries on a tarpaulin or raised rack.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@coffee",
+     "@tarpaulin"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Dry until moisture is 12% or below.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "12@percent"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Never dry coffee on bare ground.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": []
+   },
+   {
+    "id": "u3",
+    "text": "Cover at night and when it rains.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": [
+     "@rain"
+    ]
+   },
+   {
+    "id": "u4",
+    "text": "Turn the cherries often.",
+    "critical": false,
+    "bundle": null,
+    "weight": 1,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ },
+ {
+  "id": "A30",
+  "domain": "agri",
+  "title": "Pesticide on skin",
+  "units": [
+   {
+    "id": "u0",
+    "text": "If pesticide gets on skin, wash with soap and water.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@soap"
+    ]
+   },
+   {
+    "id": "u1",
+    "text": "Wash for 15 minutes.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "15@minutes"
+    ]
+   },
+   {
+    "id": "u2",
+    "text": "Go to a health facility with the product label.",
+    "critical": true,
+    "bundle": "B1",
+    "weight": 0,
+    "checks": [
+     "@facility"
+    ]
+   },
+   {
+    "id": "u3",
+    "text": "Remove contaminated clothes.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   },
+   {
+    "id": "u4",
+    "text": "Do not induce vomiting.",
+    "critical": false,
+    "bundle": null,
+    "weight": 2,
+    "checks": []
+   }
+  ],
+  "fallback": {
+   "en": "Ask your extension officer before use.",
+   "sw": "Muulize afisa ugani kabla ya kutumia.",
+   "lg": "Buuza omukugu w'ebyobulimi nga tonnakozesa."
+  }
+ }
+]

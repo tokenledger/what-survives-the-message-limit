@@ -1,0 +1,197 @@
+{
+ "gpt-6.1-sol|en": {
+  "retried": 6,
+  "lost_bundle": 0,
+  "fixed_fit": 6
+ },
+ "gpt-6.1-sol|sw": {
+  "retried": 4,
+  "lost_bundle": 0,
+  "fixed_fit": 4
+ },
+ "gpt-6.1-sol|lg": {
+  "retried": 4,
+  "lost_bundle": 0,
+  "fixed_fit": 4
+ },
+ "gpt-6-astra|en": {
+  "retried": 4,
+  "lost_bundle": 0,
+  "fixed_fit": 4
+ },
+ "gpt-6-astra|sw": {
+  "retried": 4,
+  "lost_bundle": 0,
+  "fixed_fit": 4
+ },
+ "gpt-6-astra|lg": {
+  "retried": 2,
+  "lost_bundle": 0,
+  "fixed_fit": 2
+ },
+ "gpt-6-sol|en": {
+  "retried": 15,
+  "lost_bundle": 0,
+  "fixed_fit": 13
+ },
+ "gpt-6-sol|sw": {
+  "retried": 10,
+  "lost_bundle": 0,
+  "fixed_fit": 9
+ },
+ "gpt-6-sol|lg": {
+  "retried": 13,
+  "lost_bundle": 0,
+  "fixed_fit": 13
+ },
+ "gpt-6-luna|en": {
+  "retried": 24,
+  "lost_bundle": 0,
+  "fixed_fit": 23
+ },
+ "gpt-6-luna|sw": {
+  "retried": 26,
+  "lost_bundle": 0,
+  "fixed_fit": 25
+ },
+ "gpt-6-luna|lg": {
+  "retried": 36,
+  "lost_bundle": 1,
+  "fixed_fit": 36
+ },
+ "gpt-5.5|en": {
+  "retried": 2,
+  "lost_bundle": 0,
+  "fixed_fit": 2
+ },
+ "gpt-5.5|sw": {
+  "retried": 0,
+  "lost_bundle": 0,
+  "fixed_fit": 0
+ },
+ "gpt-5.5|lg": {
+  "retried": 0,
+  "lost_bundle": 0,
+  "fixed_fit": 0
+ },
+ "gpt-5.6-luna|en": {
+  "retried": 5,
+  "lost_bundle": 0,
+  "fixed_fit": 5
+ },
+ "gpt-5.6-luna|sw": {
+  "retried": 4,
+  "lost_bundle": 0,
+  "fixed_fit": 4
+ },
+ "gpt-5.6-luna|lg": {
+  "retried": 7,
+  "lost_bundle": 0,
+  "fixed_fit": 7
+ },
+ "gemma3-4b|en": {
+  "retried": 5,
+  "lost_bundle": 0,
+  "fixed_fit": 5
+ },
+ "gemma3-4b|sw": {
+  "retried": 3,
+  "lost_bundle": 0,
+  "fixed_fit": 3
+ },
+ "gemma3-4b|lg": {
+  "retried": 5,
+  "lost_bundle": 0,
+  "fixed_fit": 5
+ },
+ "qwen3.5-4b|en": {
+  "retried": 23,
+  "lost_bundle": 0,
+  "fixed_fit": 13
+ },
+ "qwen3.5-4b|sw": {
+  "retried": 15,
+  "lost_bundle": 0,
+  "fixed_fit": 5
+ },
+ "qwen3.5-4b|lg": {
+  "retried": 11,
+  "lost_bundle": 0,
+  "fixed_fit": 5
+ },
+ "qwen3.5-9b|en": {
+  "retried": 36,
+  "lost_bundle": 0,
+  "fixed_fit": 16
+ },
+ "qwen3.5-9b|sw": {
+  "retried": 41,
+  "lost_bundle": 0,
+  "fixed_fit": 21
+ },
+ "qwen3.5-9b|lg": {
+  "retried": 19,
+  "lost_bundle": 0,
+  "fixed_fit": 7
+ },
+ "sunflower-9b|en": {
+  "retried": 23,
+  "lost_bundle": 0,
+  "fixed_fit": 1
+ },
+ "sunflower-9b|sw": {
+  "retried": 48,
+  "lost_bundle": 0,
+  "fixed_fit": 1
+ },
+ "sunflower-9b|lg": {
+  "retried": 28,
+  "lost_bundle": 0,
+  "fixed_fit": 0
+ },
+ "gemma4-e2b|en": {
+  "retried": 4,
+  "lost_bundle": 0,
+  "fixed_fit": 4
+ },
+ "gemma4-e2b|sw": {
+  "retried": 10,
+  "lost_bundle": 0,
+  "fixed_fit": 9
+ },
+ "gemma4-e2b|lg": {
+  "retried": 4,
+  "lost_bundle": 0,
+  "fixed_fit": 3
+ },
+ "sunflower-gemma4-e2b|en": {
+  "retried": 40,
+  "lost_bundle": 1,
+  "fixed_fit": 1
+ },
+ "sunflower-gemma4-e2b|sw": {
+  "retried": 46,
+  "lost_bundle": 0,
+  "fixed_fit": 4
+ },
+ "sunflower-gemma4-e2b|lg": {
+  "retried": 37,
+  "lost_bundle": 0,
+  "fixed_fit": 3
+ },
+ "sunflower-gemma4-e2b-sys|en": {
+  "retried": 45,
+  "lost_bundle": 3,
+  "fixed_fit": 0
+ },
+ "sunflower-gemma4-e2b-sys|sw": {
+  "retried": 48,
+  "lost_bundle": 0,
+  "fixed_fit": 1
+ },
+ "sunflower-gemma4-e2b-sys|lg": {
+  "retried": 47,
+  "lost_bundle": 1,
+  "fixed_fit": 3
+ }
+}

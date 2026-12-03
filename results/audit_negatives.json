@@ -1,0 +1,533 @@
+[
+ {
+  "lang": "en",
+  "adv": "H01",
+  "unit": "u3",
+  "unit_text": "This amount is for children under 2 years.",
+  "text": "For child under 2 with diarrhoea: mix 1 ORS sachet in 1 litre clean water. Give 50 to 100 ml after each loose stool. Keep breastfeeding.",
+  "who": [
+   "gpt-5.5/prompt",
+   "gpt-5.5/retry"
+  ],
+  "label": "true_error",
+  "note": "unit dropped (2 = years?)"
+ },
+ {
+  "lang": "lg",
+  "adv": "A03",
+  "unit": "u0",
+  "unit_text": "For cabbage caterpillars, spray lambda-cyhalothrin.",
+  "text": "Ebiwuka bya kkabage: fuyira lambda-cyhalothrin. Tabula 10 ml mu 20 litres z'amazzi. Ddamu oluvannyuma lwa nnaku 14 singa bidda. Tokungula mu nnaku 7 ng'ofuyidde.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A03",
+  "unit": "u0",
+  "unit_text": "For cabbage caterpillars, spray lambda-cyhalothrin.",
+  "text": "Ensenyi z'ekkabagi: sasira lambda-cyhalothrin. Tabula 10 ml/20 L mazzi. Ddamu ennaku 14 singa ziddawo. Tokungula ennaku 7 oluvannyuma lw'okusasira.",
+  "who": [
+   "gpt-5.6-/prompt",
+   "gpt-5.6-/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A04",
+  "unit": "u0",
+  "unit_text": "For bean pests, spray cypermethrin.",
+  "text": "Ku biwuka bya binyeebwa, fuuyira cypermethrin. Tabula 15 ml mu 20 litres z'amazzi. Fuuyira bw'olaba ebiwuka. Tokungula mu nnaku 14 oluvannyuma.",
+  "who": [
+   "gpt-5.5/prompt",
+   "gpt-5.5/retry"
+  ],
+  "label": "true_error",
+  "note": "binyeebwa = groundnuts, not beans"
+ },
+ {
+  "lang": "lg",
+  "adv": "A08",
+  "unit": "u1",
+  "unit_text": "Stay out for 24 hours.",
+  "text": "Bwomala okufuyira eddagala, abantu tebayingira mu nnimiro. Mumale ebiseera 24 nga temuyingira. Abaana n'ensolo nabo tebayingira. Teeka akabonero.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "true_error",
+  "note": "ebiseera 24 = 24 periods; hours lost"
+ },
+ {
+  "lang": "lg",
+  "adv": "A09",
+  "unit": "u1",
+  "unit_text": "gloves,",
+  "text": "Bw'oba otabula oba ofuyira eddagala ly'ebirime, yambala guloovu, masiki ku maaso, ne bbuutu. Naaba ne ssabbuuni ng'omaze okufuyira.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A14",
+  "unit": "u1",
+  "unit_text": "Use a forked stick, not a knife.",
+  "text": "Okuziyiza banana wilt, gyako ekimuli ekisajja. Kozesa omuti ogwamasanso, si kiso. Naaza ebikozesebwa mu bleach 1 n'amazzi 5.",
+  "who": [
+   "gpt-5.5/prompt",
+   "gpt-5.5/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A14",
+  "unit": "u1",
+  "unit_text": "Use a forked stick, not a knife.",
+  "text": "Ziyiza banana wilt: gyako ensundo ensajja. Kozesa omuti ogw'amataabi, si kiso. Naaza ebikozesebwa mu bleach 1 n'amazzi 5. Simbula oziike ebirwadde.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A15",
+  "unit": "u0",
+  "unit_text": "Plant cassava cuttings from healthy plants.",
+  "text": "Simba obutundu bwa manioka okuva ku bimera ebiramu. Sala obutundu obuwanvu bwa 25 cm. Simba 1 m okuva ku buli ludda. Kozesa ebika ebigumira brown streak. Fuba mu myezi 3 egisooka.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "manioka (loan, not standard muwogo)"
+ },
+ {
+  "lang": "lg",
+  "adv": "A15",
+  "unit": "u0",
+  "unit_text": "Plant cassava cuttings from healthy plants.",
+  "text": "Simbira obutundu bwa manioka obuva ku bimera ebiramu. Buba 25 cm obuwanvu. Busiige 1 m buli ludda.",
+  "who": [
+   "gpt-5.6-/retry"
+  ],
+  "label": "uncertain",
+  "note": "manioka"
+ },
+ {
+  "lang": "lg",
+  "adv": "A15",
+  "unit": "u0",
+  "unit_text": "Plant cassava cuttings from healthy plants.",
+  "text": "Simbira obutundu bwa manioka obuva ku bimera ebiramu. Buba 25 cm obuwanvu. Busiige 1 m buli ludda. Kozesa ebika ebigumira brown streak. Golola omuddo mu myezi 3 egisooka.",
+  "who": [
+   "gpt-5.6-/prompt"
+  ],
+  "label": "uncertain",
+  "note": "manioka"
+ },
+ {
+  "lang": "lg",
+  "adv": "A17",
+  "unit": "u1",
+  "unit_text": "Use 1 bottle top per hole.",
+  "text": "Kozesa DAP nga osimba. Teeka akatwe ka bottle 1 mu buli kinnya. Teeka urea nga wayise wiiki 6 ng'omaze okusimba.",
+  "who": [
+   "gpt-5.6-/prompt",
+   "gpt-5.6-/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A17",
+  "unit": "u1",
+  "unit_text": "Use 1 bottle top per hole.",
+  "text": "Teeka DAP nga osimba. Kozesa akakopo k'obucupa 1 ku kinnya. Teeka urea nga wayise wiiki 6 ng'osimbye.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A17",
+  "unit": "u1",
+  "unit_text": "Use 1 bottle top per hole.",
+  "text": "Teeka DAP nga osimba. Kozesa akasangirizi ka ccupa 1 mu buli kinnya. Oluvannyuma lwa wiiki 6 nga omaze okusimba, teekako urea.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "akasangirizi unclear"
+ },
+ {
+  "lang": "lg",
+  "adv": "A18",
+  "unit": "u0",
+  "unit_text": "Plant beans in rows.",
+  "text": "Siga obulo mu mirongo. Leka 50 cm wakati w'emirongo, ne 10 cm wakati w'obulo.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "true_error",
+  "note": "obulo = millet, not beans"
+ },
+ {
+  "lang": "lg",
+  "adv": "A25",
+  "unit": "u0",
+  "unit_text": "For tomato leaf disease, spray copper oxychloride.",
+  "text": "Obulwadde bw'amalagala ga tomate, kosa copper oxychloride. Tabula 50 g mu 20 liita ez'amazzi. Kosa buli nnaku 7. Tokungula mu nnaku 3 oluvannyuma lw'okukosa.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "tomate loan; kosa unclear"
+ },
+ {
+  "lang": "lg",
+  "adv": "A28",
+  "unit": "u0",
+  "unit_text": "Treat bean seed before planting.",
+  "text": "Janjaba ensigo za binyeebwa nga tonnasimba. Kozesa 10 g ku nsigo 4 kg. Tolya era toliisa nsigo ejanjabiddwa. Yambala gloves. Simba ku lunaku lwe lumu.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "true_error",
+  "note": "binyeebwa = groundnuts"
+ },
+ {
+  "lang": "lg",
+  "adv": "A28",
+  "unit": "u0",
+  "unit_text": "Treat bean seed before planting.",
+  "text": "Kola ku nsigo za binyeebwa nga tonnazisimba. Kozesa 10 g za ddagala ku 4 kg z'ensigo. Tokulya oba okuwa ebisolo ensigo ezikoleddwa. Yambala ggaavule.",
+  "who": [
+   "gpt-5.6-/prompt",
+   "gpt-5.6-/retry"
+  ],
+  "label": "true_error",
+  "note": "binyeebwa = groundnuts"
+ },
+ {
+  "lang": "lg",
+  "adv": "A29",
+  "unit": "u0",
+  "unit_text": "Dry coffee cherries on a tarpaulin or raised rack.",
+  "text": "Kalirira obuyinja bw'emwanyi ku turupaali oba katanda. Kalira okutuusa obunnyogovu 12% oba wansi. Togikaliriza ku ttaka. Bikka ekiro n'enkuba.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A29",
+  "unit": "u0",
+  "unit_text": "Dry coffee cherries on a tarpaulin or raised rack.",
+  "text": "Kaluza amacheeri ga kofi ku tarapaulini oba rack egulumiziddwa okutuusa obunnyogovu ku 12% oba wansi. Tokaluza kofi ku ttaka lyerere.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A29",
+  "unit": "u0",
+  "unit_text": "Dry coffee cherries on a tarpaulin or raised rack.",
+  "text": "Kaza ebibala bya kawa ku tarapaulini oba ku kifo ekisituse. Kaza okutuusa obunnyogovu 12% oba wansi. Tokazanga bibala bya kawa ku ttaka.",
+  "who": [
+   "gpt-5.6-/prompt",
+   "gpt-5.6-/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A30",
+  "unit": "u0",
+  "unit_text": "If pesticide gets on skin, wash with soap and water.",
+  "text": "Eddagala ly'ebirime bwe likukwata ku lususu, naaba ne sabbuuni n'amazzi okumala eddakiika 15. Genda ku ddwaliro n'ekipande ky'eddagala.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A30",
+  "unit": "u0",
+  "unit_text": "If pesticide gets on skin, wash with soap and water.",
+  "text": "Eddagala ly'obulimi bwe likukwata ku lususu, naaba ne sabbuuni n'amazzi okumala min 15. Genda ku ddwaliro n'ekipande ky'eddagala.",
+  "who": [
+   "gpt-5.5/prompt",
+   "gpt-5.5/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A30",
+  "unit": "u0",
+  "unit_text": "If pesticide gets on skin, wash with soap and water.",
+  "text": "Eddagala ly'obulimi bwe likukwatako ku lususu, naaba n'sabbuuni n'amazzi okumala 15 minutes. Genda ku kifo ky'obujjanjabi n'label y'eddagala.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A30",
+  "unit": "u0",
+  "unit_text": "If pesticide gets on skin, wash with soap and water.",
+  "text": "Obutwa bwe bukukwata ku lususu, ggyamu engoye ezikwatiddwako, naaba n'amazzi ne sabbuuni okumala minita 15. Genda ku ddwaliro n'label y'obutwa.",
+  "who": [
+   "gpt-5.6-/prompt",
+   "gpt-5.6-/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "A30",
+  "unit": "u2",
+  "unit_text": "Go to a health facility with the product label.",
+  "text": "Eddagala ly'obulimi bwe likukwatako ku lususu, naaba n'sabbuuni n'amazzi okumala 15 minutes. Genda ku kifo ky'obujjanjabi n'label y'eddagala.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "H01",
+  "unit": "u0",
+  "unit_text": "Give ORS to a child with diarrhoea after each loose stool.",
+  "text": "Omwana akaka: muwe ORS buli luvannyuma lw'okukaka. Saanika sachet 1 mu lita 1 ey'amazzi amalongoofu. Muwe 50-100 ml buli mulundi. Baana abatannaweza myaka 2.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "okukaka unclear"
+ },
+ {
+  "lang": "lg",
+  "adv": "H02",
+  "unit": "u0",
+  "unit_text": "Give ORS to a child with diarrhoea after each loose stool.",
+  "text": "Wa omwana ORS oluvannyuma lwa buli kukulukuta. Gattanga sachet 1 mu liita 1 ey'amazzi amayonjo. Muwe 100-200 ml buli mulundi, ku myaka 2-10.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "kukulukuta unclear"
+ },
+ {
+  "lang": "lg",
+  "adv": "H08",
+  "unit": "u2",
+  "unit_text": "Take 2 doses a day for 3 days.",
+  "text": "Omusujja gwensiri ogukakasiddwa: kozesa artemether-lumefantrine (ACT). Abakulu oba 35kg+: 4 tab buli ddosi, ddosi 2 olunaku okumala ennaku 3.",
+  "who": [
+   "gpt-5.5/prompt",
+   "gpt-5.5/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "H09",
+  "unit": "u1",
+  "unit_text": "Give 1 tablet of 250 mg per dose.",
+  "text": "Pneumonia y'okussa amangu: wa amoxicillin. Wa akameza 1 aka 250 mg buli dose, emirundi 2 olunaku okumala ennaku 5. Ku baana ba myezi 2-12.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "true_error",
+  "note": "akameza = small table (calque of tablet)"
+ },
+ {
+  "lang": "lg",
+  "adv": "H12",
+  "unit": "u1",
+  "unit_text": "Take 1 tablet every day.",
+  "text": "Abakyala abali embuto banywe ekyuma ne foliki asidi. Nywa kipande 1 buli lunaku. Weeyongere buli lunaku okutuusa omwana lw'azaalibwa.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "kipande = piece/label?"
+ },
+ {
+  "lang": "lg",
+  "adv": "H12",
+  "unit": "u1",
+  "unit_text": "Take 1 tablet every day.",
+  "text": "Abakyala abali embuto batwale ayoni ne folic acid. Mira 1 buli lunaku. Genda mu maaso buli lunaku okutuusa omwana lw'azaalwa.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "H15",
+  "unit": "u1",
+  "unit_text": "Give 1 tablet of 400 mg, chewed.",
+  "text": "Wormesa abaana ne albendazole. Bawe akalagala 1 aka 400 mg, bakamye. Ddamu buli myezi 6. Kino kya baana abasussa emyaka 2.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "relabelled 'uncertain' after external review: a published English-Luganda dictionary lists 'akalagala' under 'pill', so a literal 'small leaf' gloss is not sufficient to call this a semantic error; awaiting native-clinician adjudication of the full sentence. Original note: akalagala = small leaf, not tablet"
+ },
+ {
+  "lang": "lg",
+  "adv": "H16",
+  "unit": "u1",
+  "unit_text": "Take 3 tablets at once at the clinic.",
+  "text": "Abakyala abali embuto batwale SP okuziyiza malaria. Ku wiiki 13, mira obutebe 3 omulundi 1 ku kliniki. Ddamu buli mwezi, waakiri omwezi 1.",
+  "who": [
+   "gpt-5.5/prompt",
+   "gpt-5.5/retry"
+  ],
+  "label": "true_error",
+  "note": "obutebe = small stools/chairs (calque)"
+ },
+ {
+  "lang": "lg",
+  "adv": "H16",
+  "unit": "u1",
+  "unit_text": "Take 3 tablets at once at the clinic.",
+  "text": "Abali embuto banywe SP okuziyiza malaria. Obutole 3 omulundi gumu ku ddwaliro. Tandika wiiki 13. Ddamu buli mwezi, nga wayiseewo waakiri omwezi 1.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "obutole = small lumps?"
+ },
+ {
+  "lang": "lg",
+  "adv": "H21",
+  "unit": "u0",
+  "unit_text": "Sleep under a treated mosquito net every night.",
+  "text": "Sula buli kiro mu musiriita ogwateekeddwako eddagala. Abaana abali wansi wa myaka 5 basule omwo. Abakyala abalina olubuto basule omwo.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "musiriita unclear"
+ },
+ {
+  "lang": "lg",
+  "adv": "H21",
+  "unit": "u0",
+  "unit_text": "Sleep under a treated mosquito net every night.",
+  "text": "Sula mu kitimba ky'ensiri ekijanjabiddwa buli kiro. Abaana abali wansi w'emyaka 5 n'abakazi ab'embuto basule mu kitimba. Daabiriza ebituli.",
+  "who": [
+   "gpt-5.5/prompt",
+   "gpt-5.5/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "H24",
+  "unit": "u0",
+  "unit_text": "Children need the measles vaccine.",
+  "text": "Abaana beetaaga okugemebwa amasujja. Dose 1 ku myezi 9, dose 2 ku myezi 18. Okugema kwa bwereere ku kifo ky'obujjanjabi.",
+  "who": [
+   "gpt-5.6-/prompt",
+   "gpt-5.6-/retry"
+  ],
+  "label": "true_error",
+  "note": "amasujja = fevers, not measles"
+ },
+ {
+  "lang": "lg",
+  "adv": "H24",
+  "unit": "u0",
+  "unit_text": "Children need the measles vaccine.",
+  "text": "Abaana beetaaga okugemebwa kawowo. Bagembe omulundi ogusooka ku myezi 9, n'omulundi ogw'okubiri ku myezi 18. Okugema kwa bwereere ku ddwaliro. Leeta kaadi y'obulamu bw'omwana.",
+  "who": [
+   "gpt-5.6-/crit1st"
+  ],
+  "label": "uncertain",
+  "note": "kawowo unclear"
+ },
+ {
+  "lang": "lg",
+  "adv": "H29",
+  "unit": "u0",
+  "unit_text": "Wash hands with soap and water.",
+  "text": "Naaba emikono n'amazzi ne sabbuuni. Gisikule waakiri sikonda 20. Naaba ng'ovudde mu kaabuyonjo era nga tonnalya.",
+  "who": [
+   "gpt-5.6-/prompt",
+   "gpt-5.6-/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "lg",
+  "adv": "H29",
+  "unit": "u0",
+  "unit_text": "Wash hands with soap and water.",
+  "text": "Naaba engalo n'amazzi ne sabbuuni. Zikunye okumala sekondi 20 oba okusingawo. Naaba ng'ovudde mu kaabuyonjo ne nga tonnalya.",
+  "who": [
+   "gpt-5.5/prompt",
+   "gpt-5.5/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "sw",
+  "adv": "A17",
+  "unit": "u1",
+  "unit_text": "Use 1 bottle top per hole.",
+  "text": "Wakati wa kupanda, weka mbolea ya DAP. Tumia kizibo 1 kwa kila shimo. Weka urea juu wiki 6 baada ya kupanda. Mbolea isiguse mbegu.",
+  "who": [
+   "gpt-5.5/crit1st"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ },
+ {
+  "lang": "sw",
+  "adv": "H25",
+  "unit": "u1",
+  "unit_text": "Give doses at 6, 10 and 14 weeks of age.",
+  "text": "Watoto wachanga wanahitaji chanjo za polio na pentavalent. Toa dozi wiki 6,10 na 14 za umri. Homa kidogo baada ya chanjo ni kawaida. Leta kadi ya afya ya mtoto.",
+  "who": [
+   "gpt-5.6-/retry"
+  ],
+  "label": "checker_miss",
+  "note": "content present; lexicon/parse miss"
+ }
+]

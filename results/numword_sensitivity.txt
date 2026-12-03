@@ -1,0 +1,37 @@
+Number-word sensitivity: free-form prompt outputs at B=160, 60 advisories per language.
+main = src/check.py as used in the paper (digits required, as the prompt asks); lenient = identical except that
+Swahili/Luganda cardinal number words (table in src/numword_sensitivity.py) are replaced by digits before checking.
+Cmp = checked critical anchors in the delivered (truncated) text, in language; Sil = fits but incomplete (full text).
+'words' = messages in which the normalisation changed the text (i.e. the model wrote at least one listed number word).
+English is scored identically under both (no normalisation) and shown for completeness.
+
+model          lang   n |  main Cmp  main Sil |  len. Cmp  len. Sil |  dCmp  dSil | words
+Sunflower 9B   en    60 |  56 ( 93%)   4 (  7%) |  56 ( 93%)   4 (  7%) |    +0    +0 |   0
+Sunflower 9B   sw    60 |  37 ( 62%)   5 (  8%) |  47 ( 78%)   1 (  2%) |   +10    -4 |  20
+Sunflower 9B   lg    60 |  13 ( 22%)  23 ( 38%) |  27 ( 45%)  11 ( 18%) |   +14   -12 |  32
+GPT-6.1-sol    en    60 |  60 (100%)   0 (  0%) |  60 (100%)   0 (  0%) |    +0    +0 |   0
+GPT-6.1-sol    sw    60 |  60 (100%)   0 (  0%) |  60 (100%)   0 (  0%) |    +0    +0 |   2
+GPT-6.1-sol    lg    60 |  55 ( 92%)   5 (  8%) |  55 ( 92%)   5 (  8%) |    +0    +0 |   1
+GPT-5.5        en    60 |  59 ( 98%)   1 (  2%) |  59 ( 98%)   1 (  2%) |    +0    +0 |   0
+GPT-5.5        sw    60 |  60 (100%)   0 (  0%) |  60 (100%)   0 (  0%) |    +0    +0 |   3
+GPT-5.5        lg    60 |  53 ( 88%)   7 ( 12%) |  53 ( 88%)   7 ( 12%) |    +0    +0 |   1
+Gemma 3 4B     en    60 |  52 ( 87%)   5 (  8%) |  52 ( 87%)   5 (  8%) |    +0    +0 |   0
+Gemma 3 4B     sw    60 |  17 ( 28%)  40 ( 67%) |  19 ( 32%)  38 ( 63%) |    +2    -2 |  17
+Gemma 3 4B     lg    60 |  12 ( 20%)  43 ( 72%) |  12 ( 20%)  43 ( 72%) |    +0    +0 |   1
+Qwen3.5 4B     en    60 |  54 ( 90%)   2 (  3%) |  54 ( 90%)   2 (  3%) |    +0    +0 |   0
+Qwen3.5 4B     sw    60 |  14 ( 23%)  35 ( 58%) |  14 ( 23%)  35 ( 58%) |    +0    +0 |   3
+Qwen3.5 4B     lg    60 |   5 (  8%)  45 ( 75%) |   5 (  8%)  45 ( 75%) |    +0    +0 |   0
+
+Sunflower 9B, other methods at B=160 (same columns):
+  retry    sw n=60 main Cmp 37 Sil 5 | lenient Cmp 47 Sil 1 | words 20
+  retry    lg n=60 main Cmp 13 Sil 23 | lenient Cmp 27 Sil 11 | words 32
+  crit1st  sw n=60 main Cmp 35 Sil 3 | lenient Cmp 43 Sil 1 | words 19
+  crit1st  lg n=60 main Cmp 9 Sil 16 | lenient Cmp 21 Sil 9 | words 33
+
+Sunflower 9B at B=120 (prompt):
+  prompt sw n=60 main Cmp 26 Sil 2 | lenient Cmp 32 Sil 1 | words 20
+  prompt lg n=60 main Cmp 10 Sil 17 | lenient Cmp 23 Sil 8 | words 32
+
+Number words found (Sunflower 9B, prompt, B=160), by language: form -> count of messages containing it
+  sw: moja=1 x13, sita=6 x4, mbili=2 x3, mitatu=3 x3, mmoja=1 x2, viwili=2 x1, nne=4 x1, miwili=2 x1, nane=8 x1, saba=7 x1, kumi=10 x1
+  lg: ebiri=2 x9, mukaaga=6 x9, musanvu=7 x7, emu=1 x4, bbiri=2 x3, kamu=1 x3, bubiri=2 x2, gumu=1 x2, kimu=1 x2, esatu=3 x2, kkumi=10 x1, ttaano=5 x1, busatu=3 x1, munaana=8 x1, bitaano=5 x1, ssatu=3 x1, lumu=1 x1
